@@ -16,9 +16,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # "4.1" resolves to whatever ruby/setup-ruby ships for 4.1 —
-        # 4.1.0-preview2 until ruby-builder publishes 4.1.0, then 4.1.0.
-        ruby: ["3.4", "4.1"]
+        # Ruby 4.1.0 is pinned (the GA release): ruby/setup-ruby v1.350.0
+        # (ruby/setup-ruby#996) is the first release carrying it — a floating
+        # "4.1" resolved to 4.1.0-preview2 before that.
+        ruby: ["3.4", "4.1.0"]
     steps:
       - uses: actions/checkout@v7
       - name: Set up Ruby
