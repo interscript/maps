@@ -1,0 +1,212 @@
+system "BGN-PCGN:uig-Arab:Latn:2023" {
+
+metadata {
+  authority_id bgnpcgn
+  id 2023
+  language iso-639-2:uig
+  source_script Arab
+  destination_script Latn
+  name "Romanization of Uyghur (BGN/PCGN 2023)"
+  url https://geonames.nga.mil/geonames/GNSSearch/GNSDocs/romanization/ROMANIZATION_OF_UYGHUR.pdf
+  creation_date 2023
+  confirmation_date 2023
+  description {    BGN/PCGN 2023 Romanization Agreement for Uyghur
+    (geographic names in the Uyghur Perso-Arabic script). The agreement
+    reflects the New Uyghur Latin Romanization System (NUL), published
+    by the Xinjiang Language and Writing Systems Committee on 11
+    January 2008, which is based on the Latin Script for Uyghur (LSU).
+    Uyghur is fully alphabetic: all vowels are written.
+  }
+
+  notes {
+    note "The letters of Table 1 (consonants): ب b; پ p; ت t; ج j; چ ch;
+    خ x; د d; ر r; ز z; ژ zh; س s; ش sh; غ gh; ف f; ق q; ك k; گ g; ڭ ng;
+    ل l; م m; ن n; ھ h; ۋ w; ي y. Table 2 (vowels): ا a; ې ë; ە e; ى i;
+    و o; ۆ ö; ۇ u; ۈ ü. Word-initial vowels are preceded by the carrier
+    ئ (hamzah); the initial hamzah is not romanized."
+
+    note "Note 3b. In Arabic or Persian loanwords the hamzah separates
+    two vowels in succession and is romanized with an apostrophe
+    (’ U+2019): مۇئەللىم mu’ellim, سائەت sa’et. This map renders every
+    non-initial ئ as ’."
+
+    note "Note 2 (apostrophe at phonological breaks: syllable-final
+    consonant + vowel-initial syllable, and n+g, n+gh, z+h — e.g.
+    Qizil’awat, Bash’egim, Qosh’ögüz, Len’ger, Qamchilan’ghan, Ez’her)
+    is a syllabic/lexical rule that a letter map cannot derive; the
+    apostrophe insertion is not implemented."
+
+    note "Note 5. The ligature ﻻ represents ل followed by (hamzah-carrier)
+    ا and is romanized la: Korla. The presentation-form ligatures are
+    mapped to la; the decomposed sequence ل + ئا falls out of the hamzah
+    and vowel rules."
+
+    note "The source document's printed Unicode column for the ە (e)
+    row reads 0647, but the glyph shown and the Uyghur letter is ە
+    U+06D5 (ARABIC LETTER AE); the consonant h is ھ U+06BE (the table's
+    FBAA = HEH DOACHASHMEE ISOLATED FORM). This map follows the glyphs."
+
+    note "The source document's text layer renders letters in Unicode
+    presentation forms; those are normalized to the base codepoints
+    before this map applies."
+
+    note "Numerals: Uyghur letters for numbers are romanized as words
+    (nöl, bir, ikki, üch, töt, besh, alte, yette, sekkiz, toqquz, on);
+    digits are left as-is. Proper-noun capitalisation is lexical and is
+    not applied (the map leaves case untouched)."
+  }
+}
+
+tests {
+  # Table 1 consonant examples (lower-cased; the table's proper-noun
+  # capitals are lexical)
+   "بۇلاقتاغ" ->  "bulaqtagh"
+   "باركۆل" ->  "barköl"
+   "پوسكام" ->  "poskam"
+   "پىچان" ->  "pichan"
+   "تەڭرىتاغ" ->  "tengritagh"
+   "تۇرپان" ->  "turpan"
+   "جىمسار" ->  "jimsar"
+   "جەرەنبۇلاق" ->  "jerenbulaq"
+   "چاقىلىق" ->  "chaqiliq"
+   "چەرچەن" ->  "cherchen"
+   "خوشۇت" ->  "xoshut"
+   "خوتەن" ->  "xoten"
+   "داۋانكارىز" ->  "dawankariz"
+   "دۆربىلجىن" ->  "dörbiljin"
+   "يارغۇل" ->  "yarghul"
+   "روشەنباغ" ->  "roshenbagh"
+   "زارات" ->  "zarat"
+   "زەرەپشان" ->  "zerepshan"
+   "ژانىر" ->  "zhanir"
+   "ژورنال" ->  "zhornal"
+   "سايباغ" ->  "saybagh"
+   "ساغان" ->  "saghan"
+   "شايار" ->  "shayar"
+   "شىخەنزە" ->  "shixenze"
+   "مايتاغ" ->  "maytagh"
+   "غۇلجا" ->  "ghulja"
+   "فۇكاڭ" ->  "fukang"
+   "فەگاشان" ->  "fegashan"
+   "قورغاس" ->  "qorghas"
+   "قاغىلىق" ->  "qaghiliq"
+   "كەلپىن" ->  "kelpin"
+   "كورلا" ->  "korla"
+   "گۇچۇڭ" ->  "guchung"
+   "گۇما" ->  "guma"
+   "داۋانچىڭ" ->  "dawanching"
+   "يېڭىسار" ->  "yëngisar"
+   "لوپنۇر" ->  "lopnur"
+   "مارالبېشى" ->  "maralbëshi"
+   "ماناس" ->  "manas"
+   "نىلقا" ->  "nilqa"
+   "نىيە" ->  "niye"
+   "قاراھوجا" ->  "qarahoja"
+   "ئىدكاھ" ->  "idkah"
+   "پەيزىۋات" ->  "peyziwat"
+   "ئالاتاۋ" ->  "alataw"
+   "يېڭىشەھەر" ->  "yëngisheher"
+   "يەكەن" ->  "yeken"
+  # Table 2 vowel examples
+   "ئالتاي" ->  "altay"
+   "ئارال" ->  "aral"
+   "ئېرىقبويى" ->  "ëriqboyi"
+   "يېڭىيەر" ->  "yëngiyer"
+   "ئەينىۋات" ->  "eyniwat"
+   "مەكىت" ->  "mekit"
+   "ئىۋىرغول" ->  "iwirghol"
+   "تارىم" ->  "tarim"
+   "ئورقۇ" ->  "orqu"
+   "ئونسۇ" ->  "onsu"
+   "چۆچەك" ->  "chöchek"
+   "كۆكدالا" ->  "kökdala"
+   "ئۇلۇغچات" ->  "ulughchat"
+   "ئۇچتۇرپان" ->  "uchturpan"
+   "بۈگۈر" ->  "bügür"
+   "ئۈرۈمچى" ->  "ürümchi"
+  # Table 3 numerals (spelled out)
+   "نۆل" ->  "nöl"
+   "بىر" ->  "bir"
+   "ئىككى" ->  "ikki"
+   "ئۈچ" ->  "üch"
+   "تۆت" ->  "töt"
+   "بەش" ->  "besh"
+   "ئالتە" ->  "alte"
+   "يەتتە" ->  "yette"
+   "سەككىز" ->  "sekkiz"
+   "توققۇز" ->  "toqquz"
+   "ئون" ->  "on"
+  # Note 3a: word-initial hamzah is not romanized
+   "ئۇيغۇر" ->  "uyghur"
+  # Note 3b: medial hamzah -> ’
+   "مۇئەللىم" ->  "mu’ellim"
+   "سائەت" ->  "sa’et"
+  # Note 4: consonant doubling
+   "نۇرمۇھەممەت" ->  "nurmuhemmet"
+  # Note 5: the ligature ﻻ -> la
+   "ﻻ" ->  "la"
+  # Note 2 (not implemented; the mechanical output is shown computed):
+  #  - source: قىزىلئاۋات, expected: Qizil’awat (mechanical: qizil’awat)
+  #  - source: باشئەگىم, expected: Bash’egim (mechanical: bash’egim)
+  #  - source: قوشئۆگۈز, expected: Qosh’ögüz (mechanical: qosh’ögüz)
+  #  - source: لەنگەر, expected: Len’ger (mechanical: lenger)
+  #  - source: قامچىلانغان, expected: Qamchilan’ghan (mechanical: qamchilan’ghan)
+  #  - source: ئەزھەر, expected: Ez’her (mechanical: ez’her)
+}
+
+stage main {
+  parallel {
+    # word-initial hamzah-carrier: not romanized
+    sub {
+      from boundary + "ئ"
+      to ""
+    }
+    # medial hamzah: apostrophe (’ U+2019)
+    sub "ئ" "’"
+
+    # Table 1 — consonants
+    sub "ب" "b"
+    sub "پ" "p"
+    sub "ت" "t"
+    sub "ج" "j"
+    sub "چ" "ch"
+    sub "خ" "x"
+    sub "د" "d"
+    sub "ر" "r"
+    sub "ز" "z"
+    sub "ژ" "zh"
+    sub "س" "s"
+    sub "ش" "sh"
+    sub "غ" "gh"
+    sub "ف" "f"
+    sub "ق" "q"
+    sub "ك" "k"
+    sub "گ" "g"
+    sub "ڭ" "ng"
+    sub "ل" "l"
+    sub "م" "m"
+    sub "ن" "n"
+    sub "ھ" "h"
+    sub "ۋ" "w"
+    sub "ي" "y"
+
+    # Table 2 — vowels
+    sub "ا" "a"
+    sub "ې" "ë"
+    sub "ە" "e"
+    sub "ى" "i"
+    sub "و" "o"
+    sub "ۆ" "ö"
+    sub "ۇ" "u"
+    sub "ۈ" "ü"
+
+    # Note 5 — the lam-alef ligature (presentation forms)
+    sub "ﻻ" "la"
+    sub "ﻼ" "la"
+
+    # tatweel (kashida) is not part of the letters
+    sub "ـ" ""
+  }
+}
+
+}
