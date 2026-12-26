@@ -3,7 +3,7 @@
 The BGN/PCGN romanization systems are joint standards of the United
 States Board on Geographic Names (BGN) and the Permanent Committee on
 Geographical Names for British Official Use (PCGN). The Interscript
-corpus implements 55 BGN/PCGN maps across 41 language codes. Four of
+corpus implements 56 BGN/PCGN maps across 42 language codes. Four of
 those codes, namely `deu`, `fao`, `isl`, and `sme`, are Roman-script
 spelling conventions rather than conversions from another script.
 
@@ -52,6 +52,7 @@ spelling conventions rather than conversions from another script.
 |Turkmen |tuk |`bgnpcgn-tuk-Cyrl-Latn-1979`, `bgnpcgn-tuk-Cyrl-Latn-1993`
 |Ukrainian |ukr |`bgnpcgn-ukr-Cyrl-Latn-1965`, `bgnpcgn-ukr-Cyrl-Latn-2019`
 |Urdu |urd |`bgnpcgn-urd-Arab-Latn-2007`
+|Uyghur |uig |`bgnpcgn-uig-Arab-Latn-2023`
 |Uzbek |uzb |`bgnpcgn-uzb-Cyrl-Latn-1979`, `bgnpcgn-uzb-Cyrl-Latn-2000`
 |===
 
