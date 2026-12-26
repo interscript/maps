@@ -16,8 +16,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # "4.1" resolves to whatever ruby/setup-ruby ships for 4.1 —
-        # 4.1.0-preview2 until ruby-builder publishes 4.1.0, then 4.1.0.
+        # "4.1" resolves to the released Ruby 4.1.0 since ruby/setup-ruby
+        # v1.350.0 (ruby/setup-ruby#996); before that it was 4.1.0-preview2.
         ruby: ["3.4", "4.1"]
     steps:
       - uses: actions/checkout@v7
