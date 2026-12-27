@@ -1,0 +1,525 @@
+system "VAR:pan-Arab:Guru:malik-2006" {
+
+metadata {
+  authority_id var
+  id malik-2006
+  language iso-639-2:pan
+  source_script Arab
+  destination_script Guru
+  name "Punjabi Machine Transliteration (PMT): Shahmukhi to Gurmukhi (Malik, 2006)"
+  url https://aclanthology.org/P06-1143.pdf
+  creation_date 2006
+  description {    M. G. Abbas Malik, "Punjabi Machine Transliteration"
+    (COLING/ACL 2006, P06-1143): the rule-based Punjabi Machine
+    Transliteration (PMT) system between the Shahmukhi (Arabic script)
+    and Gurmukhi scripts — the character mapping tables 1-3, 5-7 and the
+    dependency rules of section 4.6. The system is deterministic and
+    needs no lexicon; its one requirement is that the input carries the
+    necessary diacritical marks (zabar, zer, pesh, shadda, sukun). The
+    paper reports 98.95% word accuracy on 45,420 words of fully
+    diacritized text.
+  }
+
+  notes {
+    note "Vowels. Table 3 gives an independent Gurmukhi vowel for a
+    word-initial Shahmukhi vowel and a dependent vowel sign (matra) for
+    the vowel of a consonant. Zabar (َ) is the inherent vowel and leaves
+    no sign; zer (ِ) is sihari (ਿ); pesh (ُ) is aunkar (ੁ). A following
+    choti yeh, baree yeh or vav lengthens them: zer+yeh and word-final
+    yeh give bihari (ੀ); pesh+vav gives dulainkar (ੂ); yeh and baree yeh
+    give hora (ੇ); zabar+yeh gives kanaura (ੈ); vav gives onkara (ੋ);
+    zabar+vav gives dulonekara (ੌ); alef after a consonant gives kanna
+    (ਾ). In Table 8 yeh followed by alef gives sihari plus independent
+    ਆ (والیاں → ਵਾਲਿਆਂ). A vav or yeh that carries its own vowel mark
+    or a sukun is the consonant ਵ / ਯ, as in دَوْا."
+
+    note "Shadda (ّ) doubles the following consonant and becomes addak
+    (ੱ) placed before it (section 4.6). The paper excepts ع ن ں و ہ ھ
+    ی ے and treats them 'separately' without publishing the rule; on
+    those letters the shadda is dropped."
+
+    note "Aspirates. The ten frequent aspirates of Table 1 are single
+    Gurmukhi letters. The six rarer ones (رھ ڑھ لھ مھ نھ وھ) follow the
+    general Table 2 mapping of HEH-DOACHASHMEE — the sub-joined PAIREEN
+    HAAHAA (੍ਹ), e.g. ڑھ → ੜ੍ਹ as in پڑھولا → ਪੜ੍ਹੋਲਾ (section 4.3)."
+
+    note "Hamza. The paper's hamza is a place holder between vowels:
+    hamza+yeh → ਈ, hamza+baree yeh → ਏ, hamza+zer → ਇ, hamza+pesh → ਉ,
+    otherwise ਇ. The paper prints one hamza glyph; this map applies the
+    rules to both the standalone hamza (ء) and the hamza on a yeh seat
+    (ئ), the spelling of its own example آسائش → ਆਸਾਇਸ਼."
+
+    note "Noon. Table 2 maps ن to ਨ and noon ghunna (ں) to bindi (ਂ).
+    The paper says noon is handled by a dependency rule it does not
+    publish; its example پنجابی → ਪੰਜਾਬੀ shows noon before a consonant
+    as the nasal sign tippi (ੰ U+0A70), and its Table 8 token
+    والیاں → ਵਾਲਿਆਂ shows noon ghunna as bindi after a long vowel.
+    This map follows the Gurmukhi distribution the two examples show:
+    noon before a consonant takes bindi after a long vowel sign and
+    tippi elsewhere, noon ghunna takes bindi, and a noon that carries a
+    sukun is the consonant ਨ."
+
+    note "Table 6 (diacritics). Shadda → addak. The tanwin marks are
+    appended as the Gurmukhi of the table — fathatan (ً) → ਨ, dammatan
+    (ٌ) → ੂਨ, kasratan (ٍ) → ਿਨ; the superscript alef (ٰ) → kanna (ਾ);
+    every other mark of the table (including sukun and the small high
+    taa when it is not part of the retroflex lam or noon) maps to
+    nothing."
+
+    note "The retroflex lateral and nasal of Table 2 are printed as lam
+    and noon with a small high taa: لؕ [ɭ] → ਲ਼ and نؕ [ɳ] → ਣ. Both the
+    decomposed spelling and the precomposed ݨ are accepted."
+
+    note "Table 2 prints the number 35 twice (rows 34 and 35) and has 39
+    numbered rows; both rows 35 are encoded here."
+
+    note "Table 7 maps the Eastern Arabic-Indic digits (٠-٩) to the
+    Gurmukhi digits (੦-੯), the Arabic comma (،) to ',' and the Arabic
+    question mark (؟) to '?', and the Urdu full stop (۔) to danda (।).
+    Row 13 of the table maps ':' to ';'; the colon is common to both
+    scripts and this is read as a typographical error — it is left
+    unchanged here."
+
+    note "The example اَمیرِی → ਅਮੀਰੀ is printed without the zer that
+    the paper's own i rule (consonant + zer + yeh) requires; this map
+    follows the rule, so اَمِیرِی → ਅਮੀਰੀ and the printed spelling would
+    give ਅਮੇਰੀ."
+
+    note "Not encodable from the paper: the Gurmukhi sub-joins PAIREEN
+    VAAVAA and RAARAA (Sanskrit loan words only, no rule given); the
+    Sangam transliterator (W14-5135) infers the vowels of undiacritized
+    text from a trigram model and dictionaries, whereas this map
+    implements only the deterministic PMT rules — undiacritized
+    Shahmukhi cannot be transliterated unambiguously. Unicode
+    presentation forms (the lam-alef ligature etc.) are not covered; the
+    paper's text is base-codepoint Shahmukhi."
+  }
+}
+
+aliases {
+  # The consonant letters of Tables 1 and 2 that a vowel sign or a
+  # following vav/yeh attaches to, plus HEH-DOACHASHMEE (the second half
+  # of an aspirate) and the small high taa of the retroflex lam/noon.
+  pm_cons = any("بتپٹثجچحخدڈذرڑزژسشصضطظعغفقکگلمنھہؕ")
+
+  # The consonants the shadda rule applies to: pm_cons minus ع ن ہ (the
+  # paper's exception list) and minus ھ and the small high taa.
+  pm_shadda_cons = any("بتپٹثجچحخدڈذرڑزژسشصضطظغفقکگلم")
+
+  # The consonants before which a noon is a bindi: pm_cons minus ھ (the
+  # aspirate marker: نھ is the aspirated ਨ੍ਹ) and the small high taa.
+  pm_noon_cons = any("بتپٹثجچحخدڈذرڑزژسشصضطظعغفقکگلمنہ")
+
+  # The Gurmukhi long-vowel signs and independent vowels: a nasal after
+  # one of them takes bindi (ਂ), elsewhere tippi (ੰ).
+  pm_long_vowel = any("ਾੀੇੈੋੌਆਈਏਐਓਔ")
+}
+
+tests {
+  # Table 4 — the vowel analysis examples
+  "آدمی" ->  "ਆਦਮੀ"
+  "جاونؕا" ->  "ਜਾਵਣਾ"
+  "اجّ" ->  "ਅੱਜ"
+  "ایدھر" ->  "ਏਧਰ"
+  "میرا" ->  "ਮੇਰਾ"
+  "سارے" ->  "ਸਾਰੇ"
+  "اَےہ" ->  "ਐਹ"
+  "مَیل" ->  "ਮੈਲ"
+  "ہَے" ->  "ਹੈ"
+  "اِکّو" ->  "ਇੱਕੋ"
+  "بارِش" ->  "ਬਾਰਿਸ਼"
+  "اِیتَر" ->  "ਈਤਰ"
+  "اَمِیرِی" ->  "ਅਮੀਰੀ"
+  "پنجابی" ->  "ਪੰਜਾਬੀ"
+  "اُدّھر" ->  "ਉੱਧਰ"
+  "مُلّ" ->  "ਮੁੱਲ"
+  "اُردُو" ->  "ਉਰਦੂ"
+  "صُورَت" ->  "ਸੂਰਤ"
+  "اوچھاڑ" ->  "ਓਛਾੜ"
+  "پڑھولا" ->  "ਪੜ੍ਹੋਲਾ"
+  "اَوڑا" ->  "ਔੜਾ"
+  "مَوت" ->  "ਮੌਤ"
+  # Section 4.2 — the hamza example
+  "آسائِش" ->  "ਆਸਾਇਸ਼"
+  # Table 8 — the worked token
+  "والیاں" ->  "ਵਾਲਿਆਂ"
+  # noon with a sukun before a consonant is still the nasal sign
+  "آنَنْد" ->  "ਆਨੰਦ"
+  # Table 1 — the ten frequent aspirates
+  "بھ" ->  "ਭ"
+  "پھ" ->  "ਫ"
+  "تھ" ->  "ਥ"
+  "ٹھ" ->  "ਠ"
+  "جھ" ->  "ਝ"
+  "چھ" ->  "ਛ"
+  "دھ" ->  "ਧ"
+  "ڈھ" ->  "ਢ"
+  "کھ" ->  "ਖ"
+  "گھ" ->  "ਘ"
+  # Table 2 — the non-aspirated consonants
+  "ب" ->  "ਬ"
+  "پ" ->  "ਪ"
+  "ت" ->  "ਤ"
+  "ٹ" ->  "ਟ"
+  "ث" ->  "ਸ"
+  "ج" ->  "ਜ"
+  "چ" ->  "ਚ"
+  "ح" ->  "ਹ"
+  "خ" ->  "ਖ਼"
+  "د" ->  "ਦ"
+  "ڈ" ->  "ਡ"
+  "ذ" ->  "ਜ਼"
+  "ر" ->  "ਰ"
+  "ڑ" ->  "ੜ"
+  "ز" ->  "ਜ਼"
+  "ژ" ->  "ਜ਼"
+  "س" ->  "ਸ"
+  "ش" ->  "ਸ਼"
+  "ص" ->  "ਸ"
+  "ض" ->  "ਜ਼"
+  "ط" ->  "ਤ"
+  "ظ" ->  "ਜ਼"
+  "ع" ->  "ਅ"
+  "غ" ->  "ਗ਼"
+  "ف" ->  "ਫ਼"
+  "ق" ->  "ਕ"
+  "ک" ->  "ਕ"
+  "گ" ->  "ਗ"
+  "ل" ->  "ਲ"
+  "لؕ" ->  "ਲ਼"
+  "م" ->  "ਮ"
+  "ن" ->  "ਨ"
+  "نؕ" ->  "ਣ"
+  "ݨ" ->  "ਣ"
+  "ں" ->  "ਂ"
+  "و" ->  "ਵ"
+  "ہ" ->  "ਹ"
+  "ھ" ->  "੍ਹ"
+  "ی" ->  "ਯ"
+  "ے" ->  "ਯ"
+  # Table 3 — the vowels, independent and dependent
+  "اَ" ->  "ਅ"
+  "آ" ->  "ਆ"
+  "اِ" ->  "ਇ"
+  "اِی" ->  "ਈ"
+  "اُ" ->  "ਉ"
+  "اُو" ->  "ਊ"
+  "اے" ->  "ਏ"
+  "اَے" ->  "ਐ"
+  "او" ->  "ਓ"
+  "اَو" ->  "ਔ"
+  "بَ" ->  "ਬ"
+  "بِ" ->  "ਬਿ"
+  "بِی" ->  "ਬੀ"
+  "بُ" ->  "ਬੁ"
+  "بُو" ->  "ਬੂ"
+  "بے" ->  "ਬੇ"
+  "بَے" ->  "ਬੈ"
+  "بو" ->  "ਬੋ"
+  "بَو" ->  "ਬੌ"
+  "ئ" ->  "ਇ"
+  # Table 1 — the six rarer aspirates (PAIREEN HAAHAA)
+  "رھ" ->  "ਰ੍ਹ"
+  "ڑھ" ->  "ੜ੍ਹ"
+  "لھ" ->  "ਲ੍ਹ"
+  "مھ" ->  "ਮ੍ਹ"
+  "نھ" ->  "ਨ੍ਹ"
+  "وھ" ->  "ਵ੍ਹ"
+  # Table 6 — tanwin and superscript alef
+  "بً" ->  "ਬਨ"
+  "بٌ" ->  "ਬੂਨ"
+  "بٍ" ->  "ਬਿਨ"
+  "بٰ" ->  "ਬਾ"
+  # Table 7 — digits and punctuation
+  "٠١٢٣٤٥٦٧٨٩" ->  "੦੧੨੩੪੫੬੭੮੯"
+  "،" ->  ","
+  "؟" ->  "?"
+  "۔" ->  "।"
+}
+
+stage main {
+  # Section 4.6 — shadda doubles the following consonant: addak before it.
+  sub {
+    from capture(pm_shadda_cons) + "ّ"
+    to "ੱ" + ref(1)
+  }
+
+  # Table 3 rows 1-10 — the independent vowels (word-initial alef).
+  sub {
+    from "اِی"
+    to "ਈ"
+    before boundary
+    not_after any("َُِْ")
+  }
+  sub {
+    from "اِ"
+    to "ਇ"
+    before boundary
+  }
+  sub {
+    from "اُو"
+    to "ਊ"
+    before boundary
+  }
+  sub {
+    from "اُ"
+    to "ਉ"
+    before boundary
+  }
+  sub {
+    from any(["اَے", "اَی"])
+    to "ਐ"
+    before boundary
+    not_after any("َُِْ")
+  }
+  sub {
+    from "اَو"
+    to "ਔ"
+    before boundary
+    not_after any("َُِْ")
+  }
+  sub {
+    from "اَ"
+    to "ਅ"
+    before boundary
+  }
+  sub {
+    from any(["اے", "ای"])
+    to "ਏ"
+    before boundary
+    not_after any("َُِْ")
+  }
+  sub {
+    from "او"
+    to "ਓ"
+    before boundary
+    not_after any("َُِْ")
+  }
+  # Alef madda — the long vowel [ɑ] of Table 3 row 2.
+  sub "آ" "ਆ"
+  # Table 4 — a bare word-initial alef is the vowel [ə].
+  sub {
+    from "ا"
+    to "ਅ"
+    before boundary
+  }
+
+  # Section 4.6 — the hamza rules.
+  sub "ئی" "ਈ"
+  sub "ئے" "ਏ"
+  sub "ئِ" "ਇ"
+  sub "ئُ" "ਉ"
+  sub "ءی" "ਈ"
+  sub "ءے" "ਏ"
+  sub "ءِ" "ਇ"
+  sub "ءُ" "ਉ"
+
+  # Table 3 rows 13-19 and Table 4 — the long vowels of a consonant.
+  sub {
+    from "ِی"
+    to "ੀ"
+    not_after any("َُِْ")
+  }
+  sub {
+    from "َے"
+    to "ੈ"
+    not_after any("َُِْ")
+  }
+  sub {
+    from "َی"
+    to "ੈ"
+    not_after any("َُِْ")
+  }
+  sub {
+    from "ُو"
+    to "ੂ"
+    not_after any("َُِْ")
+  }
+  sub {
+    from "َو"
+    to "ੌ"
+    not_after any("َُِْ")
+  }
+  # Table 8 — yeh after a consonant and followed by alef: sihari and the
+  # independent ਆ.
+  sub {
+    from "یا"
+    to "ਿਆ"
+    before pm_cons
+  }
+
+  # A vav or yeh carrying its own vowel mark or a sukun is a consonant.
+  sub {
+    from "و"
+    to "ਵ"
+    after any("َُِْ")
+  }
+  sub {
+    from "ی"
+    to "ਯ"
+    after any("َُِْ")
+  }
+  sub {
+    from "ے"
+    to "ਯ"
+    after any("َُِْ")
+  }
+
+  # Table 4 — vav after a consonant is [o]; yeh is [i] at the end of a
+  # word and [e] elsewhere; baree yeh is [e].
+  sub {
+    from "و"
+    to "ੋ"
+    before pm_cons
+  }
+  sub {
+    from "ی"
+    to "ੀ"
+    before pm_cons
+    after boundary
+  }
+  sub {
+    from "ی"
+    to "ੇ"
+    before pm_cons
+  }
+  sub {
+    from "ے"
+    to "ੇ"
+    before pm_cons
+  }
+
+  # Table 4 — alef after a consonant or a vowel is kanna [ɑ].
+  sub "ا" "ਾ"
+
+  # Table 2 — noon before a consonant (with or without a sukun) is a
+  # nasal sign: bindi after a long vowel, tippi elsewhere (the paper's
+  # example پنجابی → ਪੰਜਾਬੀ). A noon that carries a vowel mark, or
+  # ends the word, is the consonant ਨ.
+  sub {
+    from "ن" + maybe("ْ")
+    to "ਂ"
+    after pm_noon_cons
+    before pm_long_vowel
+  }
+  sub {
+    from "ن" + maybe("ْ")
+    to "ੰ"
+    after pm_noon_cons
+  }
+  sub "ں" "ਂ"
+
+  # Table 3 rows 11, 12, 14 — the short vowels of a consonant: zabar is
+  # the inherent vowel, zer is sihari, pesh is aunkar.
+  sub "ِ" "ਿ"
+  sub "ُ" "ੁ"
+  sub "َ" ""
+
+  # Table 6 — the tanwin marks and the superscript alef.
+  sub "ً" "ਨ"
+  sub "ٌ" "ੂਨ"
+  sub "ٍ" "ਿਨ"
+  sub "ٰ" "ਾ"
+
+  # Table 2 rows 30 and 33 — the retroflex lam and noon.
+  sub "لؕ" "ਲ਼"
+  sub "نؕ" "ਣ"
+  sub "ݨ" "ਣ"
+
+  # Table 1 — the ten frequent aspirates.
+  sub "بھ" "ਭ"
+  sub "پھ" "ਫ"
+  sub "تھ" "ਥ"
+  sub "ٹھ" "ਠ"
+  sub "جھ" "ਝ"
+  sub "چھ" "ਛ"
+  sub "دھ" "ਧ"
+  sub "ڈھ" "ਢ"
+  sub "کھ" "ਖ"
+  sub "گھ" "ਘ"
+
+
+  # Table 2 — the non-aspirated consonants. HEH-DOACHASHMEE is the
+  # PAIREEN HAAHAA of the six rarer aspirates.
+  parallel {
+    sub "ب" "ਬ"
+    sub "پ" "ਪ"
+    sub "ت" "ਤ"
+    sub "ٹ" "ਟ"
+    sub "ث" "ਸ"
+    sub "ج" "ਜ"
+    sub "چ" "ਚ"
+    sub "ح" "ਹ"
+    sub "خ" "ਖ਼"
+    sub "د" "ਦ"
+    sub "ڈ" "ਡ"
+    sub "ذ" "ਜ਼"
+    sub "ر" "ਰ"
+    sub "ڑ" "ੜ"
+    sub "ز" "ਜ਼"
+    sub "ژ" "ਜ਼"
+    sub "س" "ਸ"
+    sub "ش" "ਸ਼"
+    sub "ص" "ਸ"
+    sub "ض" "ਜ਼"
+    sub "ط" "ਤ"
+    sub "ظ" "ਜ਼"
+    sub "ع" "ਅ"
+    sub "غ" "ਗ਼"
+    sub "ف" "ਫ਼"
+    sub "ق" "ਕ"
+    sub "ک" "ਕ"
+    sub "گ" "ਗ"
+    sub "ل" "ਲ"
+    sub "م" "ਮ"
+    sub "ن" "ਨ"
+    sub "ھ" "੍ਹ"
+    sub "ہ" "ਹ"
+    sub "ء" "ਇ"
+    sub "ئ" "ਇ"
+    sub "ی" "ਯ"
+    sub "ے" "ਯ"
+    sub "و" "ਵ"
+
+    # Table 6 — every other diacritical mark maps to nothing.
+    sub "ً" ""
+    sub "ٌ" ""
+    sub "ٍ" ""
+    sub "َ" ""
+    sub "ُ" ""
+    sub "ِ" ""
+    sub "ّ" ""
+    sub "ْ" ""
+    sub "ٓ" ""
+    sub "ٔ" ""
+    sub "ٕ" ""
+    sub "ٖ" ""
+    sub "ٗ" ""
+    sub "٘" ""
+    sub "ٙ" ""
+    sub "ٚ" ""
+    sub "ٛ" ""
+    sub "ٜ" ""
+    sub "ٝ" ""
+    sub "ٞ" ""
+    sub "ٟ" ""
+    sub "ؕ" ""
+
+    # Table 7 — digits and punctuation.
+    sub "٠" "੦"
+    sub "١" "੧"
+    sub "٢" "੨"
+    sub "٣" "੩"
+    sub "٤" "੪"
+    sub "٥" "੫"
+    sub "٦" "੬"
+    sub "٧" "੭"
+    sub "٨" "੮"
+    sub "٩" "੯"
+    sub "،" ","
+    sub "؟" "?"
+    sub "۔" "।"
+  }
+}
+
+}
