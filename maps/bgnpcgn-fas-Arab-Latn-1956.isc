@@ -65,6 +65,18 @@ metadata {
   }
 }
 
+tests {
+  # Character-table rows from the map's parallel block (unpointed
+  # spellings: the map romanizes the letters it lists).
+   "پارس" ->  "pars"
+   "تهران" ->  "thran"
+   "بغداد" ->  "bghdad"
+   "مشهد" ->  "mshhd"
+   "اصفهان" ->  "asfhan"
+   "كابل" ->  "kabl"
+}
+
+
 # This map has been partially converted by the bin/maps_v1_to_v2 script
 # The section below requires human attention. Remember to remove this
 # comment and move the converted map to 'maps/' directory. Please also

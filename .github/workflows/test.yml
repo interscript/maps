@@ -52,6 +52,27 @@ jobs:
             exit 1 if failures.any?
           '
 
+      - name: Every system map carries embedded tests
+        run: |
+          cd ../interscript
+          ruby -Ilib -e '
+            require "interscript"
+            require "interscript/isc"
+            empty = []
+            total = 0
+            Dir.glob("../maps/maps/*.isc").sort.each do |path|
+              total += 1
+              tree = Interscript::Isc::Parser.parse(File.read(path), filename: File.basename(path))
+              doc = Interscript::Isc::DocumentBuilder.build(tree, filename: File.basename(path))
+              empty << File.basename(path) if Array(doc[:tests]).empty?
+            end
+            if empty.any?
+              STDERR.puts "System maps with zero embedded tests (#{empty.size}): #{empty.join(", ")}"
+              exit 1
+            end
+            puts "All #{total} system maps carry embedded tests"
+          '
+
   isc-parse-ts:
     name: All .isc files parse (TS)
     runs-on: ubuntu-latest
