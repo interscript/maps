@@ -18,6 +18,18 @@ metadata {
   }
 }
 
+tests {
+  # Rows from the map's run target (iso-ell-Grek-Latn-843-1997-t1),
+  # whose table the ELOT 743 transliteration system reuses.
+   "ΑΘΗΝΑ" ->  "ATHĪNA"
+   "μπαμπάκι" ->  "mpampáki"
+   "νταντά" ->  "ntantá"
+   "Γκαμπόν" ->  "Gkampón"
+   "υιός" ->  "yiós"
+   "κογξ" ->  "kogx"
+}
+
+
 # This map has been partially converted by the bin/maps_v1_to_v2 script
 # The section below requires human attention. Remember to remove this
 # comment and move the converted map to 'maps/' directory. Please also

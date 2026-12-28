@@ -16,6 +16,18 @@ metadata {
   }
 }
 
+tests {
+  # Rows from the map's run target (alalc-ukr-Cyrl-Latn-1997), whose
+  # table the 2011 edition reuses.
+   "Автономна Республіка Крим" ->  "Avtonomna Respublika Krym"
+   "Висунь" ->  "Vysunʹ"
+   "Долинське" ->  "Dolynsʹke"
+   "Дубище" ->  "Dubyshche"
+   "Єнакієве" ->  "I͡enakii͡eve"
+   "Кожанка" ->  "Koz͡hanka"
+}
+
+
 # This map has been partially converted by the bin/maps_v1_to_v2 script
 # The section below requires human attention. Remember to remove this
 # comment and move the converted map to 'maps/' directory. Please also
