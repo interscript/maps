@@ -104,3 +104,31 @@ jobs:
         run: |
           ruby scripts/maps-yaml-to-json.rb
           ruby -rjson -ryaml -e 'data = JSON.parse(File.read("interscript-maps.json")); yaml = YAML.safe_load(File.read("interscript-maps.yaml"), aliases: true); abort "interscript-maps.json != interscript-maps.yaml" unless data == yaml'
+
+  invertibility-ledger:
+    name: Invertibility ledger covers every map and is byte-stable
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Ledger keys equal corpus map stems
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          stems = sorted(p.stem for p in Path("maps").glob("*.isc"))
+          ledger = json.loads(
+              Path("docs/coverage/invertibility-ledger.json").read_text(encoding="utf-8")
+          )
+          missing = sorted(set(stems) - set(ledger))
+          extra = sorted(set(ledger) - set(stems))
+          if missing or extra:
+              raise SystemExit(
+                  f"ledger keys diverge from corpus stems: missing={missing} extra={extra}"
+              )
+          print(f"ledger keys match all {len(stems)} corpus map stems")
+          PY
+      - name: Regenerate the ledger and require byte stability
+        run: |
+          python3 tools/invertibility_ledger.py
+          git diff --exit-code -- docs/coverage/invertibility-ledger.json
