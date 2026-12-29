@@ -1,29 +1,82 @@
 = Invertibility ledger (A2, phase 1)
 
-Generated 2026-10-21T02:12:23Z by scripts/invertibility_probe.rb against runtime
-3.2.0 over the live maps corpus. Raw data: ledger.json.
+Static ledger: ../coverage/invertibility-ledger.json, regenerated 2026-12-30
+(HKT) by tools/invertibility_ledger.py over the maps 3.3.3 corpus (459
+systems). Probe ledger: ledger.json, generated 2026-11-21T03:33:32Z by
+scripts/invertibility_probe.rb against runtime 3.7.4 over 454 maps measured
+with embedded tests.
+
+== Static invertibility ledger
+
+tools/invertibility_ledger.py parses every system map in maps/ and the shared
+libraries in libs/, resolves ISC v2 imports (`dependency` + `use`/`run`,
+including `override`), and unions each system's effective rules:
+
+* compact and block `sub` rules, rules from used rulesets and run stages,
+  `when` option variants, and finite `any` / `maybe` / `capture` / alias
+  expansions contribute literal (source, target) pairs;
+* context rules (before/after/not_before/not_after constraints, zero-width
+  anchors, `ref`, string functions, unbounded sets or patterns, `some`) are
+  counted in `context_rules` but not resolved into pairs.
+
+Stage and sequence order is not simulated: the analysis is an
+order-insensitive static union.
+
+Tally over 459 systems:
+
+[cols="2,1"]
+|===
+|verdict |systems
+|LOSSLESS_ONE_TO_ONE |64
+|LOSSY_MANY_TO_ONE |392
+|CONTEXT_ONLY |3
+|===
+
+674,037 literal pairs and 7,380 context rules were extracted; 238 systems
+carry at least one context rule. Examples:
+
+* LOSSLESS_ONE_TO_ONE: alalc-mkd-Cyrl-Latn-2013 (64 pairs, 8 context rules),
+  bgnpcgn-isl-Latn-Latn-1964 (4 pairs, 2 context rules),
+  din-hye-Armn-Latn-32706-2010 (77 pairs).
+* LOSSY_MANY_TO_ONE: alalc-amh-Ethi-Latn-1997 (`h` from both ህ and ኅ),
+  bgnpcgn-tha-Thai-Latn-2002 (`a` from ะ, ั, า, ๅ),
+  acadsin-zho-Hani-Latn-2002 (409 merged targets and 5,081 sources with
+  multiple targets, e.g. 㐬 with 6).
+* CONTEXT_ONLY: bgnpcgn-fao-Latn-Latn-1964 (8 pairs, 2 one-to-many),
+  bgnpcgn-fao-Latn-Latn-1968 (8 pairs, 2 one-to-many),
+  masm-mon-Latn-Cyrl-5217-2012 (80 pairs, 4 one-to-many).
+
+Distinguishing examples are recorded in ../coverage/invertibility-ledger.json
+(`many_to_one_examples` and `one_to_many_examples`, up to six per entry).
 
 == Round-trip: explicit authority reverse pairs
 
 [cols="4,3,2,2"]
 |===
 |map |reverse |tests |round-trip
+|alalc-zho-Latn-Latn-2012 |alalc-zho-Latn-Latn-2012 |38 |3/38 (LOSSY)
 |bgnpcgn-deu-Latn-Latn-2000 |bgnpcgn-deu-Latn-Latn-2000 |5 |0/5 (LOSSY)
 |bgnpcgn-fao-Latn-Latn-1964 |bgnpcgn-fao-Latn-Latn-1964 |2 |1/2 (LOSSY)
 |bgnpcgn-fao-Latn-Latn-1968 |bgnpcgn-fao-Latn-Latn-1968 |2 |1/2 (LOSSY)
 |bgnpcgn-isl-Latn-Latn-1964 |bgnpcgn-isl-Latn-Latn-1964 |4 |0/4 (LOSSY)
 |bgnpcgn-isl-Latn-Latn-1968 |bgnpcgn-isl-Latn-Latn-1968 |4 |0/4 (LOSSY)
 |bgnpcgn-sme-Latn-Latn-1984 |bgnpcgn-sme-Latn-Latn-1984 |10 |8/10 (LOSSY)
+|icao-mul-Latn-Latn-2015 |icao-mul-Latn-Latn-2015 |29 |0/29 (LOSSY)
 |masm-mon-Cyrl-Latn-5217-2012 |masm-mon-Latn-Cyrl-5217-2012 |35 |31/35 (LOSSY)
 |masm-mon-Latn-Cyrl-5217-2012 |masm-mon-Cyrl-Latn-5217-2012 |37 |37/37 (lossless)
 |var-ara-Arab-Arab-rababa |var-ara-Arab-Arab-rababa |3 |2/3 (LOSSY)
 |var-kor-Hang-Hang-jamo |var-kor-Hang-Hang-jamo |1 |0/1 (LOSSY)
 |===
 
-Phase-1 verdict: of 10 explicit authority reverse pairs, 1 round-trip losslessly on the forward map's own embedded tests; 9 are lossy. Distinguishing examples are in ledger.json.
+Of 12 explicit authority reverse pairs, 1 round-trips losslessly on the
+forward map's own embedded tests; 11 are lossy. Distinguishing examples are
+in ledger.json.
 
 == Injectivity probe (embedded test inputs)
 
-39 of 278 probed maps map two or more of their OWN test inputs to the same output — an upper-bound witness against invertibility (case merger, digraph collapse, diacritic stripping). Full data in ledger.json.
+140 of 454 probed maps map two or more of their OWN test inputs to the same
+output — an upper-bound witness against invertibility (case merger, digraph
+collapse, diacritic stripping). Full data in ledger.json.
 
-Phase 2 (pending): reverse-map generation for provably bijective systems (grammar-derived, then validated), per the A2 WO acceptance.
+Phase 2 (pending): reverse-map generation for provably bijective systems
+(grammar-derived, then validated), per the A2 WO acceptance.
