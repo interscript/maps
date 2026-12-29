@@ -4,6 +4,7 @@
 # creates and pushes a git tag, which conflicts with the existing v* tags
 # this repo cuts for the maps release artifacts.
 task :build do
+  sh "ruby scripts/maps-yaml-to-json.rb"
   sh "gem build interscript-maps.gemspec"
   mkdir_p "pkg"
   mv Dir["interscript-maps-*.gem"].sort.last, "pkg/"

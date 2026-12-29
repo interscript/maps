@@ -24,6 +24,7 @@ Gem::Specification.new do |spec|
       "maps/**/*",
       "maps-staging/**/*",
       "interscript-maps.yaml",
+      "interscript-maps.json",
       "README*",
       "LICENSE*",
       "*.gemspec"
