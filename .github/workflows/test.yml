@@ -91,3 +91,16 @@ jobs:
           npm run build
       - name: Parse all .isc files
         run: npx -y tsx scripts/parse-isc.mjs ../interscript-ts
+
+  maps-yaml-json:
+    name: interscript-maps.json projection matches the yaml
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+      - name: Generate and compare the JSON projection
+        run: |
+          ruby scripts/maps-yaml-to-json.rb
+          ruby -rjson -ryaml -e 'data = JSON.parse(File.read("interscript-maps.json")); yaml = YAML.safe_load(File.read("interscript-maps.yaml"), aliases: true); abort "interscript-maps.json != interscript-maps.yaml" unless data == yaml'

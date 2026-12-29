@@ -21,5 +21,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.4"
+      - run: ruby scripts/maps-yaml-to-json.rb
       - run: gem build interscript-maps.gemspec
       - uses: rubygems/release-gem@v1
