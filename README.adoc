@@ -4,7 +4,7 @@ image:https://github.com/interscript/maps/actions/workflows/test.yml/badge.svg["
 == Introduction
 
 This repository is the single source of truth for Interscript's
-transliteration corpus: 300 authority-backed script conversion systems
+transliteration corpus: 459 authority-backed script conversion systems
 encoded in the "Interoperable Script Conversion" language (`.isc`).
 
 Interscript turns the world's transliteration standards from paper
@@ -56,21 +56,11 @@ link:docs/coverage/README.adoc[docs/coverage/README.adoc].
 
 === Held standards not yet encoded
 
-Fifteen deterministic tables are held but not yet encoded. Each is a
+Five deterministic tables are held but not yet encoded. Each is a
 complete table with its own example rows; none needs training data to
 encode:
 
-* **ODNI / ICS 630-01** — Kurdish (Annex G: Perso-Arabic to Latin for
-  personal names, no diacritics) and Chinese (Annex D: not a
-  Han-character romanizer, but an IC standard for names already
-  written in Hanyu Pinyin, with Wade-Giles and Yale conversion
-  appendices).
-* **DIN** — 31635 (Arabic, Ottoman Turkish, Persian, Kurdish, Urdu),
-  31636 (Hebrew), 32706 (Armenian), 32708 (Japanese), and 1460-2
-  (non-Slavic Cyrillic).
-* **BSI** — BS 2979:1958 (Cyrillic and Greek) and PD 6505:1982
-  (Korean romanization).
-* **BGN/PCGN** — Burmese, Hebrew, Khmer, Lao, Shan, and Inuktitut.
+* **BGN/PCGN** — Burmese, Hebrew, Khmer, Lao, and Shan.
 
 === Not doing: neural models for five languages
 
