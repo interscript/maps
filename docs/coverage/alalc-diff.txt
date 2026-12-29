@@ -6,94 +6,100 @@ Name -> code transcription: table names resolved to ISO 639 codes;
 each gap encoding must re-verify against the table document itself
 (refs/alalc/1997 + loc.gov) before encoding.
 
-Encoded tables: 30  |  GAP tables: 47  |
-corpus alalc maps: 55 (several tables carry multiple
+Encoded tables: 67  |  GAP tables: 11  |
+corpus alalc maps: 93 (several tables carry multiple
 script/year variants; some tables span multiple codes).
+Of the 11 gap tables, 8 have no map, Inuktitut and Syriac are
+covered by non-ALA-LC maps, and Non-Slavic Languages is a
+collective table. The 92 ALA-LC guide PDFs are held in the
+private-references collection (alalc/alalc-<lang>.pdf); the public
+collection holds one table document, alalc/1997/mongolia.pdf.
 
 == Encoded
 
 * Amharic -> alalc-amh-Ethi-Latn-1997, alalc-amh-Ethi-Latn-2011
 * Arabic -> alalc-ara-Arab-Latn-1997
+* Armenian -> alalc-hye-Armn-Latn-2022
 * Assamese -> alalc-asm-Deva-Latn-1997, alalc-asm-Deva-Latn-2012
 * Azerbaijani -> alalc-aze-Arab-Latn-1997, alalc-aze-Cyrl-Latn-1997
+* Balinese -> alalc-ban-Bali-Latn-2025
+* Batak -> alalc-btk-Batk-Latn-2012
 * Belarusian -> alalc-bel-Cyrl-Latn-1997
 * Bengali -> alalc-ben-Beng-Latn-1997, alalc-ben-Beng-Latn-2017
 * Bulgarian -> alalc-bul-Cyrl-Latn-1997
+* Burmese -> alalc-mya-Mymr-Latn-2011
+* Cham -> alalc-cjm-Cham-Latn-2015
+* Cherokee -> alalc-chr-Cher-Latn-2012
+* Chinese -> alalc-zho-Hani-Latn-2012, alalc-zho-Latn-Latn-2012
+* Church Slavic -> alalc-chu-Cyrl-Latn-2022
+* Coptic -> alalc-cop-Copt-Latn-2014
+* Deseret -> alalc-und-Dsrt-Latn-2016
 * Divehi -> alalc-div-Thaa-Latn-1997, alalc-div-Thaa-Latn-2012
 * Georgian -> alalc-kat-Geok-Latn-1997, alalc-kat-Geok-Latn-2011, alalc-kat-Geor-Latn-1997, alalc-kat-Geor-Latn-2011
 * Greek -> alalc-ell-Grek-Latn-1997, alalc-ell-Grek-Latn-2010
 * Gujarati -> alalc-guj-Gujr-Latn-1997, alalc-guj-Gujr-Latn-2011
 * Hindi -> alalc-hin-Deva-Latn-1997, alalc-hin-Deva-Latn-2011
+* Japanese -> alalc-jpn-Hrkt-Latn-2022
+* Javanese, Sundanese, and Madurese -> alalc-jav-Java-Latn-2012
+* Jawi-Pegon -> alalc-jav-Arab-Latn-2012
+* Judeo-Arabic -> alalc-jba-Hebr-Latn-2011
 * Kannada -> alalc-kan-Kana-Latn-1997, alalc-kan-Kana-Latn-2011
+* Kazakh (in Arabic script) -> alalc-kaz-Arab-Latn-2012
+* Khmer -> alalc-khm-Khmr-Latn-2013
 * Korean -> alalc-kor-Hang-Latn-1997
-* Macedonian -> alalc-mkd-Cyrl-Latn-1997, alalc-mkd-Cyrl-Latn-2013
+* Kurdish -> alalc-kur-Arab-Latn-2012
+* Ladino -> alalc-lad-Hebr-Latn-2025
+* Lao -> alalc-lao-Laoo-Latn-2012
+* Lepcha -> alalc-lep-Lepc-Latn-2012
+* Limbu -> alalc-lif-Limb-Latn-2011
+* Macedonian -> alalc-mkd-Cyrl-Latn-2013
+* Malay (in Jawi-Arabic script) -> alalc-zsm-Arab-Latn-2011
 * Malayalam -> alalc-mal-Mlym-Latn-1997, alalc-mal-Mlym-Latn-2012
+* Manchu -> alalc-mnc-Mong-Latn-2012
+* Manipuri, Modern (Meitei script) -> alalc-mni-Mtei-Latn-2022
 * Marathi -> alalc-mar-Deva-Latn-1997, alalc-mar-Deva-Latn-2011
 * Mongolian -> alalc-mon-Cyrl-Latn-1997
+* Moroccan Tamazight -> alalc-zgh-Tfng-Latn-2012
 * Odia (Oriya) -> alalc-ori-Orya-Latn-1997, alalc-ori-Orya-Latn-2011
+* Ottoman Turkish -> alalc-ota-Arab-Latn-1997
 * Pali -> alalc-pli-Deva-Latn-2012
 * Panjabi -> alalc-pan-Guru-Latn-1997, alalc-pan-Guru-Latn-2011
 * Persian -> alalc-fas-Arab-Latn-1997
+* Pushto -> alalc-pus-Arab-Latn-2013
 * Russian -> alalc-rus-Cyrl-Latn-1997, alalc-rus-Cyrl-Latn-2012
+* Rusyn, Carpatho-Rusyn -> alalc-rue-Cyrl-Latn-2013
 * Sanskrit and Prakrit -> alalc-pra-Deva-Latn-2012, alalc-san-Deva-Latn-2012
-* Serbian -> alalc-srp-Cyrl-Latn-1997, alalc-srp-Cyrl-Latn-2013
+* Santali (in Ol script) -> alalc-sat-Olck-Latn-2017
+* Serbian -> alalc-mkd-Cyrl-Latn-1997, alalc-srp-Cyrl-Latn-1997, alalc-srp-Cyrl-Latn-2013
+* Shan -> alalc-shn-Shan-Latn-2012
+* Sindhi -> alalc-snd-Arab-Latn-2024
 * Sinhalese -> alalc-sin-Sinh-Latn-1997, alalc-sin-Sinh-Latn-2011
+* Tamashek -> alalc-tmh-Tfng-Latn-2013
 * Tamil -> alalc-tam-Taml-Latn-1997, alalc-tam-Taml-Latn-2011
 * Telugu -> alalc-tel-Telu-Latn-1997, alalc-tel-Telu-Latn-2011
+* Thai -> alalc-tha-Thai-Latn-2011
+* Tibetan -> alalc-bod-Tibt-Latn-2015
 * Tigrinya -> alalc-tir-Ethi-Latn-1997, alalc-tir-Ethi-Latn-2011
+* Uighur -> alalc-uig-Arab-Latn-2015
 * Ukrainian -> alalc-ukr-Cyrl-Latn-1997, alalc-ukr-Cyrl-Latn-2011
+* Urdu -> alalc-urd-Arab-Latn-2013
+* Vai -> alalc-vai-Vaii-Latn-2010
 
-== GAP systems (official tables with no corpus encoding)
+== GAP tables (official tables with no corpus encoding)
 
-* Armenian -> hye, arm
-* Balinese -> ban
-* Batak -> btk
-* Burmese -> mya
-* Cham -> cjm
-* Cherokee -> chr
-* Chinese -> zho, chi
-* Church Slavic -> chu
-* Coptic -> cop
-* Deseret -> deseret
+* ADLaM Script Fula Language -> ful, ff
 * Hebrew and Yiddish -> heb, yid
-* Inuktitut -> iku
-* Japanese -> jpn
-* Javanese, Sundanese, and Madurese -> jav, sun, mad
-* Jawi-Pegon -> msa, jawi-pegon
-* Judeo-Arabic -> jrb
+* Inuktitut -> iku (covered by bgnpcgn-iu-Cans-Latn-2013, a non-ALA-LC map)
 * Kashmiri -> kas
-* Kazakh (in Arabic script) -> kaz
-* Khmer -> khm
-* Kurdish -> kur
-* Ladino -> lad
-* Lao -> lao
-* Lepcha -> lep
-* Limbu -> lif
-* Malay (in Jawi-Arabic script) -> msa, zlm
-* Manchu -> mnc
 * Mandekan languages (in N'ko script) -> man
-* Manipuri, Modern (Meitei script) -> mni
 * Moplah -> mop
-* Moroccan Tamazight -> shi
-* Non-Slavic Languages (in Cyrillic Script) -> cyr-nonslavic
-* Ottoman Turkish -> ota
-* Pushto -> pus
+* Non-Slavic Languages (in Cyrillic Script) -> meta (collective table: language-specific rules, no single romanization)
 * Romanian (in Cyrillic script) -> ron
-* Rusyn, Carpatho-Rusyn -> ruc
-* Santali (in Ol script) -> sat
-* Shan -> shn
-* Sindhi -> snd
-* Syriac -> syr
-* Tamashek -> tmh
-* Thai -> tha
-* Tibetan -> bod, tib
+* Syriac -> syr (covered by bgnpcgn-syc-Syrc-Latn-2011, a non-ALA-LC map)
 * Tod-Oirat-Old Kalmyk -> xal
-* Uighur -> uig
-* Urdu -> urd
 * Uzbek -> uzb
-* Vai -> vai
 
-Each gap row is an encoding work item: transcribe the ALA-LC table
-document in full, encode as `alalc-<code>-<Src>-Latn-<year>`, embed
-the table's own test rows, and note script requirements beyond the
-basic Latin target.
+Each gap row without a map is an encoding work item: transcribe the
+ALA-LC table document in full, encode as `alalc-<code>-<Src>-Latn-<year>`,
+embed the table's own test rows, and note script requirements beyond
+the basic Latin target.

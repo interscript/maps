@@ -71,9 +71,10 @@ bad-quality one; the deterministic maps are still in scope.
 
 === Source documents not held
 
-Some verified maps have no archived source document in the project:
-most ALA-LC tables (one table document is held of the 78 in the
-catalogue), most ISO standards (only ISO 9, ISO 9984 and ISO/TR 11941
+Some verified maps have no archived source document in the public
+collection: most ALA-LC tables (one table document is held there of the
+78 in the catalogue; the private-references collection holds 92 ALA-LC
+guide PDFs), most ISO standards (only ISO 9, ISO 9984 and ISO/TR 11941
 are held), and the UN/UNGEGN schedules. These are archival gaps, not
 encoding gaps.
 

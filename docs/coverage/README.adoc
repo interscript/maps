@@ -379,13 +379,19 @@ also in the collection, including Hebrew (1962), Burmese (1970), Khmer
 
 The official catalogue of 78 ALA-LC romanization tables is captured in
 `alalc-roman.html`, and differences against the corpus are recorded in
-`alalc-diff.txt`. The collection contains one table document,
-`alalc/1997/mongolia.pdf`. The corpus contains 55 ALA-LC maps, whose
-source tables are not in the collection. Encoding the 47 catalog
-systems that are not in the corpus requires acquisition of their table
-documents. Several of those systems overlap languages represented under
-other authorities, including Burmese, Khmer, Lao, Shan, Hebrew, Pashto,
-Thai, Urdu, Uyghur, Uzbek, and Kurdish.
+`alalc-diff.txt`. The public collection contains one table document,
+`alalc/1997/mongolia.pdf`; the private-references collection holds 92
+ALA-LC guide PDFs (`alalc/alalc-<lang>.pdf`), from which the newer
+batches were encoded. The corpus contains 93 ALA-LC maps covering 67 of
+the 78 catalogued tables. Two further tables are covered by non-ALA-LC
+maps: Inuktitut by `bgnpcgn-iu-Cans-Latn-2013` and Syriac by
+`bgnpcgn-syc-Syrc-Latn-2011`. The Non-Slavic Languages (in Cyrillic
+script) table is a collective table of language-specific rules with no
+single romanization. Eight tables remain without a map: ADLaM Script
+Fula Language (2023), Hebrew and Yiddish (2011), Kashmiri (2012),
+Mandekan languages (in N'ko script) (2026), Moplah (2012), Romanian (in
+Cyrillic script) (2014), Tod-Oirat-Old Kalmyk (2012), and Uzbek (2017),
+listed in `alalc-diff.txt`.
 
 == ICAO
 
