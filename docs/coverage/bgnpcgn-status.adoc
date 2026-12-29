@@ -3,7 +3,7 @@
 The BGN/PCGN romanization systems are joint standards of the United
 States Board on Geographic Names (BGN) and the Permanent Committee on
 Geographical Names for British Official Use (PCGN). The Interscript
-corpus implements 56 BGN/PCGN maps across 42 language codes. Four of
+corpus implements 71 BGN/PCGN maps across 57 language codes. Four of
 those codes, namely `deu`, `fao`, `isl`, and `sme`, are Roman-script
 spelling conventions rather than conversions from another script.
 
@@ -13,9 +13,11 @@ spelling conventions rather than conversions from another script.
 |===
 |Language |ISO 639-3 |Maps in the corpus
 
+|Adyghe |ady |`bgnpcgn-ady-Cyrl-Latn-2012`
 |Amharic |amh |`bgnpcgn-amh-Ethi-Latn-1967`
 |Arabic |ara |`bgnpcgn-ara-Arab-Latn-1956`
 |Armenian |arm |`bgnpcgn-arm-Armn-Latn-1981`
+|Avar |av, ava |`bgnpcgn-av-Cyrl-Latn-2011`, `bgnpcgn-ava-Cyrl-Latn-2011`
 |Azerbaijani |aze |`bgnpcgn-aze-Cyrl-Latn-1993`
 |Bashkir |bak |`bgnpcgn-bak-Cyrl-Latn-2007`
 |Baluchi |bal |`bgnpcgn-bal-Arab-Latn-2008`
@@ -23,19 +25,25 @@ spelling conventions rather than conversions from another script.
 |Bulgarian |bul |`bgnpcgn-bul-Cyrl-Latn-1952`, `bgnpcgn-bul-Cyrl-Latn-2013`
 |Chechen |che |`bgnpcgn-che-Cyrl-Latn-2008`
 |Chinese |zho |`bgnpcgn-zho-Hans-Latn-1979`
+|Chuvash |cv, chv |`bgnpcgn-cv-Cyrl-Latn-2011`, `bgnpcgn-chv-Cyrl-Latn-2011`
 |Dari |prs |`bgnpcgn-prs-Arab-Latn-2007`, `bgnpcgn-prs-Arab-Latn-yaghoubi`
 |Dhivehi (Maldivian) |div |`bgnpcgn-div-Thaa-Latn-1972`, `bgnpcgn-div-Thaa-Latn-1988`
+|Dzongkha |dzo |`bgnpcgn-dzo-Tibt-Latn-2010`
 |Faroese |fao |`bgnpcgn-fao-Latn-Latn-1964`, `bgnpcgn-fao-Latn-Latn-1968`
 |Georgian |kat |`bgnpcgn-kat-Geor-Latn-1981`, `bgnpcgn-kat-Geor-Latn-2009`
 |German |deu |`bgnpcgn-deu-Latn-Latn-2000`
 |Greek |ell |`bgnpcgn-ell-Grek-Latn-1962`, `bgnpcgn-ell-Grek-Latn-1996`
 |Icelandic |isl |`bgnpcgn-isl-Latn-Latn-1964`, `bgnpcgn-isl-Latn-Latn-1968`
+|Inuktitut |iu |`bgnpcgn-iu-Cans-Latn-2013`
 |Japanese |jpn |`bgnpcgn-jpn-Hrkt-Latn-1976`
+|Kabardian |kbd |`bgnpcgn-kbd-Cyrl-Latn-2011`
+|Karachay-Balkar |krc |`bgnpcgn-krc-Cyrl-Latn-2008`
 |Kazakh |kaz |`bgnpcgn-kaz-Cyrl-Latn-1979`
 |Korean |kor |`bgnpcgn-kor-Hang-Latn-kn-1945`, `bgnpcgn-kor-Hang-Latn-rok-2011`, `bgnpcgn-kor-Kore-Latn-rok-2011`
 |Kurdish |kur |`bgnpcgn-kur-Arab-Latn-2007`
 |Kyrgyz |kir |`bgnpcgn-kir-Cyrl-Latn-1979`
 |Macedonian |mkd |`bgnpcgn-mkd-Cyrl-Latn-1981`, `bgnpcgn-mkd-Cyrl-Latn-2013`
+|Modern Syriac |syr, syc |`bgnpcgn-syr-Syrc-Latn-2011`, `bgnpcgn-syc-Syrc-Latn-2011`
 |Mongolian |mon |`bgnpcgn-mon-Cyrl-Latn-1964`
 |Nepali |nep |`bgnpcgn-nep-Deva-Latn-2011`
 |Pashto |pus |`bgnpcgn-pus-Arab-Latn-1968`
@@ -45,15 +53,18 @@ spelling conventions rather than conversions from another script.
 |Russian |rus |`bgnpcgn-rus-Cyrl-Latn-1947`
 |Serbian |srp |`bgnpcgn-srp-Cyrl-Latn-1962`, `bgnpcgn-srp-Cyrl-Latn-2005`
 |Northern Sami |sme |`bgnpcgn-sme-Latn-Latn-1984`
+|Ossetian |os, oss |`bgnpcgn-os-Cyrl-Latn-2009`, `bgnpcgn-oss-Cyrl-Latn-2009`
 |Tajik |tgk |`bgnpcgn-tgk-Cyrl-Latn-1994`
 |Tatar |tat |`bgnpcgn-tat-Cyrl-Latn-2007`
 |Thai |tha |`bgnpcgn-tha-Thai-Latn-2002`
 |Tigrinya |tir |`bgnpcgn-tir-Ethi-Latn-2007`
 |Turkmen |tuk |`bgnpcgn-tuk-Cyrl-Latn-1979`, `bgnpcgn-tuk-Cyrl-Latn-1993`
+|Udmurt |udm |`bgnpcgn-udm-Cyrl-Latn-2011`
 |Ukrainian |ukr |`bgnpcgn-ukr-Cyrl-Latn-1965`, `bgnpcgn-ukr-Cyrl-Latn-2019`
 |Urdu |urd |`bgnpcgn-urd-Arab-Latn-2007`
 |Uyghur |uig |`bgnpcgn-uig-Arab-Latn-2023`
 |Uzbek |uzb |`bgnpcgn-uzb-Cyrl-Latn-1979`, `bgnpcgn-uzb-Cyrl-Latn-2000`
+|Yakut |sah |`bgnpcgn-sah-Cyrl-Latn-2012`
 |===
 
 == Reference tables without a map in the corpus
@@ -66,22 +77,11 @@ for them.
 |===
 |Language |ISO 639-3
 
-|Adyghe |ady
-|Avar |av
 |Burmese |mya
-|Chuvash |cv
-|Dzongkha |dzo
 |Hebrew |heb
-|Inuktitut |iu
-|Kabardian |kbd
-|Karachay-Balkar |krc
 |Khmer |khm
 |Lao |lao
-|Modern Syriac |syr
-|Ossetian |os
 |Shan |shn
-|Udmurt |udm
-|Yakut |sah
 |===
 
 The collection also contains the 2012 revision of the Kurdish system,

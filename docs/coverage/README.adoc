@@ -26,10 +26,10 @@ revisions of Annexes J and M.
 |A |Arabic |`odni-ara-Arab-Latn-2004`, `odni-ara-Arab-Latn-2015`
 |B |Belarusian |`odni-bel-Cyrl-Latn-2015`
 |C |Chechen |`odni-che-Cyrl-Latn-2015`
-|D |Chinese |None
+|D |Chinese |`odni-zho-Hani-Latn-2015`
 |E |Georgian |`odni-kat-Geor-Latn-2015`
 |F |Hindi and Urdu |`odni-hin-Deva-Latn-2004`, `odni-hin-Deva-Latn-2015`, `odni-urd-Arab-Latn-2015`
-|G |Kurdish |None
+|G |Kurdish |`odni-kur-Arab-Latn-2011`
 |H |Macedonian |`odni-mkd-Cyrl-Latn-2005`, `odni-mkd-Cyrl-Latn-2015`
 |I |Pashto |`odni-pus-Arab-Latn-2011`
 |J |Persian and Dari |`odni-fas-Arab-Latn-2004`, `odni-fas-Arab-Latn-2015`, `odni-prs-Arab-Latn-2004`, `odni-prs-Arab-Latn-2015`
@@ -48,38 +48,44 @@ revisions of Annexes J and M.
 |W |Korean |`odni-kor-Hang-Latn-2015`
 |===
 
-Twenty-one of the 23 language annexes have maps in the corpus. The
-Chinese annex (D) and the Kurdish annex (G) do not.
+All 23 language annexes have maps in the corpus.
 
 === Chinese annex
 
 Annex D applies to personal names already rendered in Hanyu Pinyin and
 standardises that rendering: surname capitalization, omission of the
 umlaut on u, spacing, and apostrophes. The annex assumes the pinyin
-form and does not supply a lexicon for the conversion of Han characters
-to pinyin. Its appendices are Appendix A, the IC transliteration table;
-Appendix B, conversion tables from Wade-Giles, Yale, and Mandarin
-Phonetic to pinyin; and Appendix C, a list of common Chinese surnames. A
-pinyin normalisation map and Latn-to-Latn conversion maps can be
-encoded from the annex. A Han-to-pinyin map requires a character
-lexicon, and the corpus provides `bgnpcgn-zho-Hans-Latn-1979` for that
-conversion.
+form and does not supply a general lexicon for the conversion of Han
+characters to pinyin; its character data is the Appendix C list of
+common Chinese surnames (116 printed entries over 115 distinct
+characters). The corpus's `odni-zho-Hani-Latn-2015` encodes the
+character-level rules: the Appendix C surname table, the umlaut fold
+(u for ü), the apostrophe prohibition and the word-initial
+capitalization of each name part. Given-name characters are not mapped —
+they must already be in pinyin orthography. Appendices A (the IC
+transliteration table) and B (the conversion table from Wade-Giles,
+Yale and Mandarin Phonetic to pinyin) are preserved in
+`tools/ics-630-01-annexd.json`. A Han-to-pinyin map requires a
+character lexicon, and the corpus provides `bgnpcgn-zho-Hans-Latn-1979`
+for that conversion.
 
 === Kurdish annex
 
 Annex G is a Perso-Arabic (Sorani) to Latin table for personal names.
 The table uses the 26 Latin letters and the apostrophe, without
-diacritics. The corpus's `bgnpcgn-kur-Arab-Latn-2007` implements a
-different authority and does not substitute for the annex.
+diacritics. The corpus's `odni-kur-Arab-Latn-2011` implements the
+annex, including the substitutions and remarks printed in the annex
+(Remarks A to K); `bgnpcgn-kur-Arab-Latn-2007` implements a different
+authority and does not substitute for the annex.
 
 == ODNI reference folder
 
 The folder contains documents for Arabic, Belarusian, Bulgarian,
 Farsi/Persian and Dari, Hindi/Urdu, Korean, Kurdish, Macedonian,
-Pashto, Serbian, and Ukrainian. The corpus provides ODNI maps for ten of
-the eleven languages. The Kurdish document is the same table as Annex G
-and has no map in the corpus. The Chinese annex is in the ICS 630-01
-collection.
+Pashto, Serbian, and Ukrainian. The corpus provides ODNI maps for all
+eleven languages, including `odni-kur-Arab-Latn-2011` for the Kurdish
+document (the same table as Annex G). The Chinese annex is in the ICS
+630-01 collection and is encoded as `odni-zho-Hani-Latn-2015`.
 
 == DIN
 
@@ -87,19 +93,19 @@ collection.
 |===
 |Standard |Title |Maps in the corpus
 
-|DIN 1460-2:2011 |Romanization of Cyrillic alphabets, Part 2: non-Slavic languages |None
-|DIN 31635:2011 |Romanization of the Arabic alphabet for Arabic, Ottoman Turkish, Persian, Kurdish, and Urdu |None
-|DIN 31636:2018 |Romanization of the Hebrew alphabet |None
-|DIN 32706:2010 |Romanization of the Armenian alphabet |None
+|DIN 1460-2:2011 |Romanization of Cyrillic alphabets, Part 2: non-Slavic languages |62 maps: `din-ab-Cyrl-Latn-1460-2-2011` to `din-yrk-Cyrl-Latn-1460-2-2011` (57 language codes; 10 are `-sN` Tabelle 1 row variants)
+|DIN 31635:2011 |Romanization of the Arabic alphabet for Arabic, Ottoman Turkish, Persian, Kurdish, and Urdu |`din-ara-Arab-Latn-31635-2011`, `din-fas-Arab-Latn-31635-2011`, `din-kur-Arab-Latn-31635-2011`, `din-urd-Arab-Latn-31635-2011`
+|DIN 31636:2018 |Romanization of the Hebrew alphabet |`din-heb-Hebr-Latn-31636-2018`, `din-yid-Hebr-Latn-31636-2018`
+|DIN 32706:2010 |Romanization of the Armenian alphabet |`din-hye-Armn-Latn-32706-2010`
 |DIN 32707:2010 |Romanization of the Georgian alphabet |`din-kat-Geor-Latn-32707-2010`
-|DIN 32708:2014 |Romanization of Japanese |None
+|DIN 32708:2014 |Romanization of Japanese |`din-jpn-Hrkt-Latn-32708-2014`
 |DIN 33903:2016 |Romanization of Tamil |`din-tam-Taml-Latn-33903-2016`
 |DIN 33904:2018 |Transliteration of Devanagari |`din-hin-Deva-Latn-33904-2018`, `din-mar-Deva-Latn-33904-2018`, `din-nep-Deva-Latn-33904-2018`, `din-pli-Deva-Latn-33904-2018`, `din-pra-Deva-Latn-33904-2018`, `din-san-Deva-Latn-33904-2018`
 |===
 
-Five of the eight DIN standards in the collection have no map in the
-corpus. The corpus also contains `din-grc-Grek-Latn-31634-2011-t1`,
-which implements DIN 31634 for Greek; that standard is not in the
+All eight DIN standards in the collection have maps in the corpus.
+The corpus also contains `din-grc-Grek-Latn-31634-2011-t1`, which
+implements DIN 31634 for Greek; that standard is not in the
 collection.
 
 == ISO
@@ -353,7 +359,7 @@ document.
 |Standard |Title |Maps in the corpus
 
 |BS 2979:1958 |Transliteration of Cyrillic and Greek characters |`bsi-rus-Cyrl-Latn-2979-1958`, `bsi-ukr-Cyrl-Latn-1958`, `bsi-bel-Cyrl-Latn-1958`, `bsi-bul-Cyrl-Latn-1958`, `bsi-srp-Cyrl-Latn-1958`, `bsi-mkd-Cyrl-Latn-1958`, `bsi-chu-Cyrl-Latn-1958`, `bsi-ell-Grek-Latn-1958`, `bsi-ron-Cyrl-Latn-1958`
-|PD 6505:1982 |Guide to the romanization of Korean |None
+|PD 6505:1982 |Guide to the romanization of Korean |`bsi-kor-Kore-Latn-6505-1982`, `bsi-kor-Kore-Latn-6505-1982-t8`
 |===
 
 == BGN/PCGN
@@ -421,11 +427,9 @@ as a letter map.
 
 == Reference tables not yet encoded
 
-Twenty-five reference tables in the collection have no map in the
-corpus: two ICS annexes, five DIN standards, two BSI standards, and
-sixteen BGN/PCGN systems. The BGN/PCGN systems are listed in
-`bgnpcgn-status.adoc`; the others are listed in their authority
-sections above.
+Five reference tables in the collection have no map in the corpus: the
+BGN/PCGN systems for Burmese, Hebrew, Khmer, Lao, and Shan, listed in
+`bgnpcgn-status.adoc`.
 
 == Neural model coverage
 
