@@ -1,8 +1,8 @@
 = Invertibility ledger (A2, phase 1)
 
 Static ledger: ../coverage/invertibility-ledger.json, regenerated 2026-12-30
-(HKT) by tools/invertibility_ledger.py over the maps 3.3.3 corpus (459
-systems). Probe ledger: ledger.json, generated 2026-11-21T03:33:32Z by
+(HKT) by tools/invertibility_ledger.py over the current corpus (464
+systems: maps 3.3.3 plus the five BGN/PCGN maps). Probe ledger: ledger.json, generated 2026-11-21T03:33:32Z by
 scripts/invertibility_probe.rb against runtime 3.7.4 over 454 maps measured
 with embedded tests.
 
@@ -22,17 +22,17 @@ including `override`), and unions each system's effective rules:
 Stage and sequence order is not simulated: the analysis is an
 order-insensitive static union.
 
-Tally over 459 systems:
+Tally over 464 systems:
 
 [cols="2,1"]
 |===
 |verdict |systems
 |LOSSLESS_ONE_TO_ONE |64
-|LOSSY_MANY_TO_ONE |392
+|LOSSY_MANY_TO_ONE |397
 |CONTEXT_ONLY |3
 |===
 
-674,037 literal pairs and 7,380 context rules were extracted; 238 systems
+675,991 literal pairs and 8,286 context rules were extracted; 243 systems
 carry at least one context rule. Examples:
 
 * LOSSLESS_ONE_TO_ONE: alalc-mkd-Cyrl-Latn-2013 (64 pairs, 8 context rules),

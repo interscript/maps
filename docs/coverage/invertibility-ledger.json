@@ -4004,6 +4004,47 @@
   "one_to_many_examples": {},
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "bgnpcgn-heb-Hebr-Latn-1962": {
+  "system": "BGN-PCGN:heb-Hebr:Latn:1962",
+  "file": "bgnpcgn-heb-Hebr-Latn-1962.isc",
+  "pairs": 132,
+  "context_rules": 56,
+  "many_to_one": 17,
+  "many_to_one_examples": {
+   "": [
+    "ְ",
+    "ּ",
+    "ֽ",
+    "ֿ"
+   ],
+   "a": [
+    "ֲ",
+    "ַ",
+    "ָ"
+   ],
+   "e": [
+    "ֱ",
+    "ֵ",
+    "ֵי",
+    "ֶ"
+   ],
+   "f": [
+    "ף",
+    "פ"
+   ],
+   "h": [
+    "ה",
+    "הּ"
+   ],
+   "i": [
+    "ִ",
+    "ִי"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "bgnpcgn-isl-Latn-Latn-1964": {
   "system": "BGN-PCGN:isl-Latn:Latn:1964",
   "file": "bgnpcgn-isl-Latn-Latn-1964.isc",
@@ -4160,6 +4201,45 @@
    "’’": [
     "Ъ",
     "ъ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "bgnpcgn-khm-Khmr-Latn-1972": {
+  "system": "BGN-PCGN:khm-Khmr:Latn:1972",
+  "file": "bgnpcgn-khm-Khmr-Latn-1972.isc",
+  "pairs": 411,
+  "context_rules": 209,
+  "many_to_one": 72,
+  "many_to_one_examples": {
+   "": [
+    "឵",
+    "ា",
+    "ិ",
+    "ី"
+   ],
+   "aô": [
+    "ឩ",
+    "ឱ",
+    "ឲ"
+   ],
+   "ch": [
+    "ច",
+    "ជ"
+   ],
+   "chh": [
+    "ឆ",
+    "ឈ"
+   ],
+   "chhiĕ": [
+    "េឆៀ",
+    "េឈៀ"
+   ],
+   "chhé": [
+    "េឆ",
+    "េឈ"
    ]
   },
   "one_to_many": 0,
@@ -4382,6 +4462,46 @@
   },
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "bgnpcgn-lao-Laoo-Latn-1966": {
+  "system": "BGN-PCGN:lao-Laoo:Latn:1966",
+  "file": "bgnpcgn-lao-Laoo-Latn-1966.isc",
+  "pairs": 1119,
+  "context_rules": 109,
+  "many_to_one": 325,
+  "many_to_one_examples": {
+   "": [
+    "ອ",
+    "ະ",
+    "ັ",
+    "າ"
+   ],
+   "a": [
+    "ອະ",
+    "ອັ",
+    "ອາ"
+   ],
+   "ai": [
+    "ໃອ",
+    "ໄອ"
+   ],
+   "ao": [
+    "ອາວ",
+    "ເອາ"
+   ],
+   "ba": [
+    "ບະ",
+    "ບັ",
+    "ບາ"
+   ],
+   "bai": [
+    "ໃບ",
+    "ໄບ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "bgnpcgn-mkd-Cyrl-Latn-1981": {
   "system": "BGN-PCGN:mkd-Cyrl:Latn:1981",
   "file": "bgnpcgn-mkd-Cyrl-Latn-1981.isc",
@@ -4418,6 +4538,49 @@
   },
   "one_to_many": 0,
   "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "bgnpcgn-mya-Mymr-Latn-1970": {
+  "system": "BGN-PCGN:mya-Mymr:Latn:1970",
+  "file": "bgnpcgn-mya-Mymr-Latn-1970.isc",
+  "pairs": 236,
+  "context_rules": 488,
+  "many_to_one": 48,
+  "many_to_one_examples": {
+   "": [
+    "ံ",
+    "့",
+    "း",
+    "္"
+   ],
+   "a": [
+    "ါ",
+    "ာ"
+   ],
+   "aaw": [
+    "အေါ",
+    "အေါ်",
+    "အော",
+    "အော်"
+   ],
+   "an": [
+    "န်",
+    "မ်",
+    "ံ"
+   ],
+   "at": [
+    "တ်",
+    "ပ်"
+   ],
+   "aw": [
+    "ဩ",
+    "၊"
+   ]
+  },
+  "one_to_many": 1,
+  "one_to_many_examples": {
+   "ံ": 2
+  },
   "verdict": "LOSSY_MANY_TO_ONE"
  },
  "bgnpcgn-nep-Deva-Latn-2011": {
@@ -4812,6 +4975,42 @@
    "Ö": [
     "Ѳ",
     "Ө"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "bgnpcgn-shn-Shan-Latn-2011": {
+  "system": "BGN-PCGN:shn-Shan:Latn:2011",
+  "file": "bgnpcgn-shn-Shan-Latn-2011.isc",
+  "pairs": 56,
+  "context_rules": 44,
+  "many_to_one": 9,
+  "many_to_one_examples": {
+   "e": [
+    "ေ",
+    "ဵ"
+   ],
+   "y": [
+    "ျ",
+    ""
+   ],
+   "ö": [
+    "",
+    ""
+   ],
+   "öy": [
+    "",
+    ""
+   ],
+   "ü": [
+    "",
+    ""
+   ],
+   "ā": [
+    "ၢ",
+    "ႃ"
    ]
   },
   "one_to_many": 0,

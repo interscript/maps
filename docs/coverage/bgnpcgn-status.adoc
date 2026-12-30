@@ -3,7 +3,7 @@
 The BGN/PCGN romanization systems are joint standards of the United
 States Board on Geographic Names (BGN) and the Permanent Committee on
 Geographical Names for British Official Use (PCGN). The Interscript
-corpus implements 71 BGN/PCGN maps across 57 language codes. Four of
+corpus implements 76 BGN/PCGN maps across 62 language codes. Four of
 those codes, namely `deu`, `fao`, `isl`, and `sme`, are Roman-script
 spelling conventions rather than conversions from another script.
 
@@ -23,6 +23,7 @@ spelling conventions rather than conversions from another script.
 |Baluchi |bal |`bgnpcgn-bal-Arab-Latn-2008`
 |Belarusian |bel |`bgnpcgn-bel-Cyrl-Latn-1979`
 |Bulgarian |bul |`bgnpcgn-bul-Cyrl-Latn-1952`, `bgnpcgn-bul-Cyrl-Latn-2013`
+|Burmese |mya |`bgnpcgn-mya-Mymr-Latn-1970`
 |Chechen |che |`bgnpcgn-che-Cyrl-Latn-2008`
 |Chinese |zho |`bgnpcgn-zho-Hans-Latn-1979`
 |Chuvash |cv, chv |`bgnpcgn-cv-Cyrl-Latn-2011`, `bgnpcgn-chv-Cyrl-Latn-2011`
@@ -33,15 +34,18 @@ spelling conventions rather than conversions from another script.
 |Georgian |kat |`bgnpcgn-kat-Geor-Latn-1981`, `bgnpcgn-kat-Geor-Latn-2009`
 |German |deu |`bgnpcgn-deu-Latn-Latn-2000`
 |Greek |ell |`bgnpcgn-ell-Grek-Latn-1962`, `bgnpcgn-ell-Grek-Latn-1996`
+|Hebrew |heb |`bgnpcgn-heb-Hebr-Latn-1962`
 |Icelandic |isl |`bgnpcgn-isl-Latn-Latn-1964`, `bgnpcgn-isl-Latn-Latn-1968`
 |Inuktitut |iu |`bgnpcgn-iu-Cans-Latn-2013`
 |Japanese |jpn |`bgnpcgn-jpn-Hrkt-Latn-1976`
 |Kabardian |kbd |`bgnpcgn-kbd-Cyrl-Latn-2011`
 |Karachay-Balkar |krc |`bgnpcgn-krc-Cyrl-Latn-2008`
 |Kazakh |kaz |`bgnpcgn-kaz-Cyrl-Latn-1979`
+|Khmer |khm |`bgnpcgn-khm-Khmr-Latn-1972`
 |Korean |kor |`bgnpcgn-kor-Hang-Latn-kn-1945`, `bgnpcgn-kor-Hang-Latn-rok-2011`, `bgnpcgn-kor-Kore-Latn-rok-2011`
 |Kurdish |kur |`bgnpcgn-kur-Arab-Latn-2007`
 |Kyrgyz |kir |`bgnpcgn-kir-Cyrl-Latn-1979`
+|Lao |lao |`bgnpcgn-lao-Laoo-Latn-1966`
 |Macedonian |mkd |`bgnpcgn-mkd-Cyrl-Latn-1981`, `bgnpcgn-mkd-Cyrl-Latn-2013`
 |Modern Syriac |syr, syc |`bgnpcgn-syr-Syrc-Latn-2011`, `bgnpcgn-syc-Syrc-Latn-2011`
 |Mongolian |mon |`bgnpcgn-mon-Cyrl-Latn-1964`
@@ -52,6 +56,7 @@ spelling conventions rather than conversions from another script.
 |Rusyn |rue |`bgnpcgn-rue-Cyrl-Latn-2016`
 |Russian |rus |`bgnpcgn-rus-Cyrl-Latn-1947`
 |Serbian |srp |`bgnpcgn-srp-Cyrl-Latn-1962`, `bgnpcgn-srp-Cyrl-Latn-2005`
+|Shan |shn |`bgnpcgn-shn-Shan-Latn-2011`
 |Northern Sami |sme |`bgnpcgn-sme-Latn-Latn-1984`
 |Ossetian |os, oss |`bgnpcgn-os-Cyrl-Latn-2009`, `bgnpcgn-oss-Cyrl-Latn-2009`
 |Tajik |tgk |`bgnpcgn-tgk-Cyrl-Latn-1994`
@@ -69,25 +74,16 @@ spelling conventions rather than conversions from another script.
 
 == Reference tables without a map in the corpus
 
-The project's reference collection contains complete BGN/PCGN tables
-for the following systems, and the corpus does not yet provide a map
-for them.
-
-[cols="1,1",options="header"]
-|===
-|Language |ISO 639-3
-
-|Burmese |mya
-|Hebrew |heb
-|Khmer |khm
-|Lao |lao
-|Shan |shn
-|===
+Every complete BGN/PCGN table in the project's reference collection now
+has a map in the corpus. The five systems that were pending are
+represented by `bgnpcgn-mya-Mymr-Latn-1970`, `bgnpcgn-heb-Hebr-Latn-1962`,
+`bgnpcgn-khm-Khmr-Latn-1972`, `bgnpcgn-lao-Laoo-Latn-1966`, and
+`bgnpcgn-shn-Shan-Latn-2011`; the Hebrew and Khmer maps are in addition
+to the ICAO 9303 Hebrew map and the Khmer neural model, neither of
+which substitutes for a BGN/PCGN rule map.
 
 The collection also contains the 2012 revision of the Kurdish system,
-while the corpus implements the 2007 edition. The corpus represents
-Hebrew through the ICAO 9303 map and Khmer through a neural model;
-neither substitutes for a BGN/PCGN rule map.
+while the corpus implements the 2007 edition.
 
 == Neural model coverage
 

@@ -1,0 +1,932 @@
+system "BGN-PCGN:khm-Khmr:Latn:1972" {
+
+metadata {
+  authority_id bgnpcgn
+  id 1972
+  language iso-639-2:khm
+  source_script Khmr
+  destination_script Latn
+  name "Romanization of Khmer (Cambodian) (BGN/PCGN 1972)"
+  url https://www.gov.uk/government/publications/romanization-systems
+  creation_date 1972
+  confirmation_date 2017-10
+  description {    BGN/PCGN 1972 Agreement for the romanization of Khmer (Cambodian).
+    This system is based on the modified 1959 Service Géographique Khmère (SGK)
+    system; the distinctions between the systems are listed at the end of the source
+    text. While most Cambodian toponyms consist of Khmer lexical items, word
+    division is not generally indicated, and Khmer diacritical marks are often
+    omitted.
+
+    Transcribed from ROMANIZATION OF KHMER (CAMBODIAN) (BGN/PCGN 1972 Agreement;
+    checked for validity and accuracy October 2017), held in
+    interscript-references/bgn-pcgn. The PDF text layer garbles the subscript
+    consonant glyphs and several two-part vowel glyphs (legacy font codes); they
+    were identified from the rendered pages and the Unicode Khmer block.
+
+    The Romanization columns show lowercase forms; uppercase and lowercase are
+    applied as appropriate by the caller. This map outputs lower case.
+  }
+
+    notes {
+    note "Consonant characters and subscript consonant forms (table transcription, rows 1-22; columns: â series / ô series; Romanization). 1. ក / គ -> k; 2. ខ / ឃ -> kh; 3. ង -> ng; 4. ច / ជ -> ch; 5. ឆ / ឈ -> chh; 6. ញ -> nh; 7. ដ / ឌ -> d; 8. ឋ / ឍ -> th; 9. ថ / ធ -> th; 10. ណ / ន -> n; 11. ត / ទ -> t; 12. ប -> b, p (note 3); 13. ព -> p; 14. ផ / ភ -> ph; 15. ម -> m; 16. យ -> y; 17. រ -> r; 18. ឡ / ល -> l; 19. វ -> v; 20. ស -> s; 21. ហ -> h; 22. អ -> ’ (note 4). Each consonant has a corresponding subscript form (foot) written with COENG (U+17D2), except ឡ (no subscript form, romanized l). Subscript forms usually represent ដ (d) and ធ (th) rather than ត (t) and ឋ (th). The subscript form usually determines the series of the following vocalic nucleus; the base consonant determines the series only when the subscript is a weak consonant (ង, ញ, ណ, ន, ម -> ng, nh, n, n, m; or យ, រ, ល, វ -> y, r, l, v) and the base consonant is not one of these weak consonants."
+
+    note "Vowel characters (table transcription, rows 1-22; columns: Normal â series / Normal ô series; Shortened â series / Shortened ô series). 1. (inherent) â / ô; shortened ◌◌់ á / ó; 2. ◌ា a / éa; shortened ◌ា ◌់ and ◌័◌ ă / eă, oă (note 5); 3. ឥ ĕ; ◌ិ ĕ / ĭ; 4. ឦ ei; ◌ី ei / i; 5. ◌ឹ œ̆ / œ̆; 6. ◌ឺ œ / œ; 7. ឧ ŏ, ŭ (note 9); ◌ុ ŏ / ŭ; 8. ◌ូ o / u; 9. ◌ួ uŏ / uŏ; 10. េ◌ើ aeu / eu; 11. េ◌ឿ œă / œă; 12. េ◌ៀ iĕ / iĕ; 13. េ◌ é / é; 14. ឯ ê; ែ◌ ê / ê; 15. ឰ ai; ៃ◌ ai / ey; 16. ឱ (ឲ) aô; េ◌ោ aô / oŭ; 17. ឳ au; េ◌ៅ au / ŏu; 18. ឪ âu; 19. ឫ rœ̆; 20. ឬ rœ; 21. ឭ lœ̆; 22. ឮ lœ."
+
+    note "Vowel characters with anusvara or visarga (table transcription; â series / ô series). 1. ◌ុ◌ំ om / ŭm; 2. ◌ំ âm / um; 3. ◌ំ៵ ăm / ŏâm; 4. ◌ះ ăh / eăh; 5. ◌ុ◌ះ ŏh / ŭh; 6. េ◌◌ះ éh / éh; 7. េ◌៵ះ aôh / ŏăh; 8. ◌ំ៵ង ăng / eăng."
+    note "Diacritical marks (table transcription). 1. ◌៊ (see notes 2, 3); 2. ◌៉ (see notes 2, 3); 3. ◌់ (note 5); 4. ◌៌ (note 6); 5. ◌៏ (note 7); 6. ◌៍ (note 8). Numerals: ០ ១ ២ ៣ ៤ ៥ ៦ ៧ ៨ ៩ -> 0 1 2 3 4 5 6 7 8 9."
+
+    note "Note 1. The symbol ◌ represents any Khmer consonant character or consonant character plus “foot”. The symbol → means “is romanized”."
+    note "Note 2. The Khmer diacritical mark ◌៊ written above ◌ of the â series, except ប (b,p) and ប (ba), changes it to the ô series: ហ៊឵ង -> héang (see also Note 3). The diacritical mark ◌៉ written above ◌ of the ô series changes it to the â series: ញ៉ង -> nhâng. (These marks are frequently omitted in Khmer writing, particularly in words of Indic provenance.)"
+    note "Note 3. The combination ប plus ា is written បា -> ba. The latter character is a graphic device designed to prevent confusion with ហ -> hâ. The characters ប and បា with the diacritical mark ◌៉ are romanized as p in the â series, rather than as b in the ô series: ប៉ង -> pâng. The characters ប and បា when accompanied by a subscript form are also romanized as p in the â series, although the Khmer diacritical mark is generally omitted: រ័ប្លង -> plêng, បអ -> p’â, ្របា -> prăb."
+    note "Note 4. The â series consonant character អ is romanized by means of an apostrophe (’): រក្អក -> k’êk, ចេង្អិត -> châng’iĕt, រអិល -> rô’ĕl, អវី -> ’vei. In word-initial position before a vowel letter, however, the apostrophe is optional: អង -> ’ang or ang."
+    note "Note 5. The diacritical mark ◌់ appears only in two combinations: ◌◌់ (example: បត់ -> bát) and ◌ា ◌់. The diacritical mark ◌័ appears only in the combination ◌័◌. In the â series, both ◌ា ◌់ and ◌័◌ are romanized ă: ចាក់ -> chăk, ច័ក -> chăk. In the ô series, both are romanized eă when followed by k, ng, or h; otherwise they are romanized oă: រព័ក -> rôpeăk, ម័ត -> moăt, វ័ង្ក -> veăngk, ភ័ព្វ -> phoăpv."
+    note "Note 6. The combination ◌៌ is romanized rC, where C represents any romanized Khmer consonant character: ធម៌ -> thôrm."
+    note "Note 7. The diacritical mark ◌៏ in syllable-initial position should not be romanized: ស៏ -> sâ, ស៏សស -> sâsâs. In syllable-final position ◌៏ indicates that the consonant is vowelled, i.e., followed by â in the â series or by ô in the ô series: តំណ៏ -> tâmnâ, ពម៏ -> pômô."
+    note "Note 8. The diacritical mark ◌៍, which appears above characters that are not pronounced, should not be romanized: បុណ្យ -> bŏny, ពេធ -> poŭthĭ, ភូមិ -> phumĭ."
+    note "Note 9. The independent character ឧ is romanized ŏ or ŭ. Consult a reference source in case of uncertainty."
+    note "Note 10. An inventory of letter-diacritic combinations, with their Unicode encoding, in addition to the unmodified letters of the basic Roman script is: â (U+00E2); Â (U+00C2); ă (U+0103); Ă (U+0102); á (U+00E1); Á (U+00C1); ê (U+00EA); Ê (U+00CA); ĕ (U+0115); Ĕ (U+0114); é (U+00E9); É (U+00C9); ĭ (U+012D); Ĭ (U+012C); ô (U+00F4); Ô (U+00D4); ó (U+00F3); Ó (U+00D3); ŏ (U+014F); Ŏ (U+014E); œ (U+0153); Œ (U+0152); œ̆ (U+0153+0306); Œ̆ (U+0152+0306); ŭ (U+016D); Ŭ (U+016C)."
+    note "Note 11. The Romanization columns show only lowercase forms but, when romanizing, uppercase and lowercase Roman letters as appropriate should be used."
+    note "The BGN/PCGN system differs from that of the 1959 Service Géographique Khmère (SGK) system in the following respects. In the BGN/PCGN system: 1. The characters ឫ, ឬ, ឭ, ឮ are romanized rœ̆, rœ, lœ̆, lœ, respectively. 2. The graphic cluster ហ្វ is romanized hv. 3. The “foot” ្ត/្ដ (d or t) is romanized d or t. 4. The graphic combinations ◌ា ◌់ and ◌័◌ are romanized eă when followed by k, ng, or h; otherwise, they are romanized oă. 5. The independent character ឧ is romanized ŏ or ŭ. 6. Diacritical marks and numerals have been added. 7. Notes, which are essential to the application of the system, have been provided."
+
+    note "Implementation notes (deterministic + morphologic; D+M). The map is deterministic over written (pointed) Khmer text: each consonant is romanized with its table value; a consonant followed by a dependent vowel sign is romanized with the vowel value for its series (â/ô); a consonant with no vowel sign and not word-final takes the inherent vowel â or ô; a word-final consonant and a consonant before a subscript are romanized without a vowel. The subscript (COENG, U+17D2) is not romanized; its consonant is romanized by the same consonant rules (subscript forms usually determine the series of the following vowel; the weak-subscript override of page 2 is not implemented). Pronunciation-dependent conventions are not applied: ◌់ (note 5 bantoc shortening), ◌៉/◌៊ series flips (notes 2-3), the ្ត/្ដ d-or-t choice (page 2), the ់ eă/oă split (note 5), the ៌ rC expansion beyond the table form, ៏ syllable-final vowelling (note 7), the េ◌ើ/េ◌ោ etc. combination rules at word start (the map uses the suffix order printed in the table), and note 4’s hyphen omission for word-initial អ. Unpointed text (vowels and diacritics omitted) is an underspecified skeleton: a vocalization model companion is the intended route; the map’s fallback for unpointed input is deterministic (table values, inherent vowel)."
+  }
+}
+
+tests {
+  # numerals
+  "\u17E0" -> "0"
+  "\u17E1" -> "1"
+  "\u17E2" -> "2"
+  "\u17E3" -> "3"
+  "\u17E4" -> "4"
+  "\u17E5" -> "5"
+  "\u17E6" -> "6"
+  "\u17E7" -> "7"
+  "\u17E8" -> "8"
+  "\u17E9" -> "9"
+  # consonant row (â series) + ា -> ka
+  "\u1780\u17B6" -> "ka"
+  # consonant row (ô series) + ា -> kéa
+  "\u1782\u17B6" -> "k\u00E9a"
+  # consonant row (â series) + ា -> kha
+  "\u1781\u17B6" -> "kha"
+  # consonant row (ô series) + ា -> khéa
+  "\u1783\u17B6" -> "kh\u00E9a"
+  # consonant row (ô series) + ា -> ngéa
+  "\u1784\u17B6" -> "ng\u00E9a"
+  # consonant row (â series) + ា -> cha
+  "\u1785\u17B6" -> "cha"
+  # consonant row (ô series) + ា -> chéa
+  "\u1787\u17B6" -> "ch\u00E9a"
+  # consonant row (â series) + ា -> chha
+  "\u1786\u17B6" -> "chha"
+  # consonant row (ô series) + ា -> chhéa
+  "\u1788\u17B6" -> "chh\u00E9a"
+  # consonant row (ô series) + ា -> nhéa
+  "\u1789\u17B6" -> "nh\u00E9a"
+  # consonant row (â series) + ា -> da
+  "\u178A\u17B6" -> "da"
+  # consonant row (ô series) + ា -> déa
+  "\u178C\u17B6" -> "d\u00E9a"
+  # consonant row (â series) + ា -> tha
+  "\u178B\u17B6" -> "tha"
+  # consonant row (ô series) + ា -> théa
+  "\u178D\u17B6" -> "th\u00E9a"
+  # consonant row (â series) + ា -> tha
+  "\u1790\u17B6" -> "tha"
+  # consonant row (ô series) + ា -> théa
+  "\u1792\u17B6" -> "th\u00E9a"
+  # consonant row (â series) + ា -> na
+  "\u178E\u17B6" -> "na"
+  # consonant row (ô series) + ា -> néa
+  "\u1793\u17B6" -> "n\u00E9a"
+  # consonant row (â series) + ា -> ta
+  "\u178F\u17B6" -> "ta"
+  # consonant row (ô series) + ា -> téa
+  "\u1791\u17B6" -> "t\u00E9a"
+  # consonant row (â series) + ា -> ba
+  "\u1794\u17B6" -> "ba"
+  # consonant row (ô series) + ា -> péa
+  "\u1796\u17B6" -> "p\u00E9a"
+  # consonant row (â series) + ា -> pha
+  "\u1795\u17B6" -> "pha"
+  # consonant row (ô series) + ា -> phéa
+  "\u1797\u17B6" -> "ph\u00E9a"
+  # consonant row (ô series) + ា -> méa
+  "\u1798\u17B6" -> "m\u00E9a"
+  # consonant row (ô series) + ា -> yéa
+  "\u1799\u17B6" -> "y\u00E9a"
+  # consonant row (ô series) + ា -> réa
+  "\u179A\u17B6" -> "r\u00E9a"
+  # consonant row (â series) + ា -> la
+  "\u17A1\u17B6" -> "la"
+  # consonant row (ô series) + ា -> léa
+  "\u179B\u17B6" -> "l\u00E9a"
+  # consonant row (ô series) + ា -> véa
+  "\u179C\u17B6" -> "v\u00E9a"
+  # consonant row (â series) + ា -> sa
+  "\u179F\u17B6" -> "sa"
+  # consonant row (â series) + ា -> ha
+  "\u17A0\u17B6" -> "ha"
+  # consonant row (â series) + ា -> ’a
+  "\u17A2\u17B6" -> "\u2019a"
+  # vowel row sign \u17B6 on ក (â series)
+  "\u1780\u17B6" -> "ka"
+  # vowel row sign \u17B6 on គ (ô series)
+  "\u1782\u17B6" -> "k\u00E9a"
+  # vowel row sign \u17B7 on ក (â series)
+  "\u1780\u17B7" -> "k\u0115"
+  # vowel row sign \u17B7 on គ (ô series)
+  "\u1782\u17B7" -> "k\u012D"
+  # vowel row sign \u17B8 on ក (â series)
+  "\u1780\u17B8" -> "kei"
+  # vowel row sign \u17B8 on គ (ô series)
+  "\u1782\u17B8" -> "ki"
+  # vowel row sign \u17B9 on ក (â series)
+  "\u1780\u17B9" -> "k\u0153\u0306"
+  # vowel row sign \u17B9 on គ (ô series)
+  "\u1782\u17B9" -> "k\u0153\u0306"
+  # vowel row sign \u17BA on ក (â series)
+  "\u1780\u17BA" -> "k\u0153"
+  # vowel row sign \u17BA on គ (ô series)
+  "\u1782\u17BA" -> "k\u0153"
+  # vowel row sign \u17BB on ក (â series)
+  "\u1780\u17BB" -> "k\u014F"
+  # vowel row sign \u17BB on គ (ô series)
+  "\u1782\u17BB" -> "k\u016D"
+  # vowel row sign \u17BC on ក (â series)
+  "\u1780\u17BC" -> "ko"
+  # vowel row sign \u17BC on គ (ô series)
+  "\u1782\u17BC" -> "ku"
+  # vowel row sign \u17BD on ក (â series)
+  "\u1780\u17BD" -> "ku\u014F"
+  # vowel row sign \u17BD on គ (ô series)
+  "\u1782\u17BD" -> "ku\u014F"
+  # prefix vowel \u17C2 + ក
+  "\u17C2\u1780" -> "k\u00EA"
+  # prefix vowel \u17C2 + គ
+  "\u17C2\u1782" -> "k\u00EA"
+  # prefix vowel \u17C3 + ក
+  "\u17C3\u1780" -> "kai"
+  # prefix vowel \u17C3 + គ
+  "\u17C3\u1782" -> "key"
+  # prefix vowel \u17C1 + ក
+  "\u17C1\u1780" -> "k\u00E9"
+  # prefix vowel \u17C1 + គ
+  "\u17C1\u1782" -> "k\u00E9"
+  # combo vowel \u17C1\u17BE on ក
+  "\u17C1\u1780\u17BE" -> "kaeu"
+  # combo vowel \u17C1\u17BE on គ
+  "\u17C1\u1782\u17BE" -> "keu"
+  # combo vowel \u17C1\u17BF on ក
+  "\u17C1\u1780\u17BF" -> "k\u0153\u0103"
+  # combo vowel \u17C1\u17BF on គ
+  "\u17C1\u1782\u17BF" -> "k\u0153\u0103"
+  # combo vowel \u17C1\u17C0 on ក
+  "\u17C1\u1780\u17C0" -> "ki\u0115"
+  # combo vowel \u17C1\u17C0 on គ
+  "\u17C1\u1782\u17C0" -> "ki\u0115"
+  # combo vowel \u17C1\u17C4 on ក
+  "\u17C1\u1780\u17C4" -> "ka\u00F4"
+  # combo vowel \u17C1\u17C4 on គ
+  "\u17C1\u1782\u17C4" -> "ko\u016D"
+  # combo vowel \u17C1\u17C5 on ក
+  "\u17C1\u1780\u17C5" -> "kau"
+  # combo vowel \u17C1\u17C5 on គ
+  "\u17C1\u1782\u17C5" -> "k\u014Fu"
+  # anusvara/visarga \u17BB\u17C6 on ក
+  "\u1780\u17BB\u17C6" -> "kom"
+  # anusvara/visarga \u17BB\u17C6 on គ
+  "\u1782\u17BB\u17C6" -> "k\u016Dm"
+  # anusvara/visarga \u17C6 on ក
+  "\u1780\u17C6" -> "k\u00E2m"
+  # anusvara/visarga \u17C6 on គ
+  "\u1782\u17C6" -> "kum"
+  # anusvara/visarga \u17C6\u17B5 on ក
+  "\u1780\u17C6\u17B5" -> "k\u0103m"
+  # anusvara/visarga \u17C6\u17B5 on គ
+  "\u1782\u17C6\u17B5" -> "k\u014F\u00E2m"
+  # anusvara/visarga \u17C7 on ក
+  "\u1780\u17C7" -> "k\u0103h"
+  # anusvara/visarga \u17C7 on គ
+  "\u1782\u17C7" -> "ke\u0103h"
+  # anusvara/visarga \u17BB\u17C7 on ក
+  "\u1780\u17BB\u17C7" -> "k\u014Fh"
+  # anusvara/visarga \u17BB\u17C7 on គ
+  "\u1782\u17BB\u17C7" -> "k\u016Dh"
+  # anusvara/visarga \u17C1\u17C7 on ក
+  "\u17C1\u1780\u17C7" -> "k\u00E9h"
+  # anusvara/visarga \u17C1\u17C7 on គ
+  "\u17C1\u1782\u17C7" -> "k\u00E9h"
+  # anusvara/visarga \u17C1\u17B5\u17C7 on ក
+  "\u17C1\u1780\u17B5\u17C7" -> "ka\u00F4h"
+  # anusvara/visarga \u17C1\u17B5\u17C7 on គ
+  "\u17C1\u1782\u17B5\u17C7" -> "k\u014F\u0103h"
+  # anusvara/visarga \u17C6\u17B5\u1784 on ក
+  "\u1780\u17C6\u17B5\u1784" -> "k\u0103ng"
+  # anusvara/visarga \u17C6\u17B5\u1784 on គ
+  "\u1782\u17C6\u17B5\u1784" -> "ke\u0103ng"
+  # independent vowel \u17A5
+  "\u17A5" -> "\u0115"
+  # independent vowel \u17A6
+  "\u17A6" -> "ei"
+  # independent vowel \u17A7
+  "\u17A7" -> "\u014F"
+  # independent vowel \u17A9
+  "\u17A9" -> "a\u00F4"
+  # independent vowel \u17B1
+  "\u17B1" -> "a\u00F4"
+  # independent vowel \u17B2
+  "\u17B2" -> "a\u00F4"
+  # independent vowel \u17B3
+  "\u17B3" -> "au"
+  # independent vowel \u17AA
+  "\u17AA" -> "\u00E2u"
+  # independent vowel \u17AB
+  "\u17AB" -> "r\u0153\u0306"
+  # independent vowel \u17AC
+  "\u17AC" -> "r\u0153"
+  # independent vowel \u17AD
+  "\u17AD" -> "l\u0153\u0306"
+  # independent vowel \u17AE
+  "\u17AE" -> "l\u0153"
+  # inherent vowel: កក -> kâk
+  "\u1780\u1780" -> "k\u00E2k"
+  # page 3 intro: អង្គ -> ’ângk
+  "\u17A2\u1784\u17D2\u1782" -> "\u2019\u00E2ngk"
+  # page 3: ែក -> kê
+  "\u17C2\u1780" -> "k\u00EA"
+  # page 3: ែគ -> kê
+  "\u17C2\u1782" -> "k\u00EA"
+  # note 4: អាង -> ’ang or ang
+  "\u17A2\u17B6\u1784" -> "\u2019ang"
+  # note 6: ធម៌ -> thôrm
+  "\u1792\u1798\u17CC" -> "th\u00F4rm"
+  # note 7: ស៏ -> sâ
+  "\u179F\u17CF" -> "s\u00E2"
+  # note 7: ពម៏ -> pômô
+  "\u1796\u1798\u17CF" -> "p\u00F4m\u00F4"
+  # note 7: តំណ៏ -> tâmnâ
+  "\u178F\u17C6\u178E\u17CF" -> "t\u00E2mn\u00E2"
+}
+
+stage main {
+  # Block 1: numerals, independent vowels, ៌ (note 6 rC), ៏ (note 7), ៍ (note 8)
+  parallel {
+    sub "\u17E0" "0"
+    sub "\u17E1" "1"
+    sub "\u17E2" "2"
+    sub "\u17E3" "3"
+    sub "\u17E4" "4"
+    sub "\u17E5" "5"
+    sub "\u17E6" "6"
+    sub "\u17E7" "7"
+    sub "\u17E8" "8"
+    sub "\u17E9" "9"
+    sub "\u17A5" "ĕ"
+    sub "\u17A6" "ei"
+    sub "\u17A7" "ŏ"
+    sub "\u17A9" "aô"
+    sub "\u17B1" "aô"
+    sub "\u17B2" "aô"
+    sub "\u17B3" "au"
+    sub "\u17AA" "âu"
+    sub "\u17AB" "rœ̆"
+    sub "\u17AC" "rœ"
+    sub "\u17AD" "lœ̆"
+    sub "\u17AE" "lœ"
+    sub "\u17CD" ""
+  }
+
+  # Block 2: weak subscript (ង ញ ណ ន ម យ រ ល វ) after a non-weak base: the base
+  # consonant determines the series of the following vowel (page 2)
+  parallel {
+    sub { from "\u17B6" to "a" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17B6" to "\u00E9a" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17B7" to "\u0115" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17B7" to "\u012D" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17B8" to "ei" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17B8" to "i" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17B9" to "\u0153\u0306" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17B9" to "\u0153\u0306" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BA" to "\u0153" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BA" to "\u0153" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BB" to "\u014F" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BB" to "\u016D" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BC" to "o" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BC" to "u" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BD" to "u\u014F" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BD" to "u\u014F" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") + "\u17D2" + any("\u1784\u1789\u178E\u1793\u1798\u1799\u179A\u179B\u179C") }
+  }
+
+  # Block 3: two-part vowels (េ◌ើ, េ◌ោ, េ◌ះ ...) and prefix vowels (ែ ៃ េ)
+  parallel {
+    sub "\u17C1\u1780\u17BE" "kaeu"
+    sub "\u17C1\u1782\u17BE" "keu"
+    sub "\u17C1\u1781\u17BE" "khaeu"
+    sub "\u17C1\u1783\u17BE" "kheu"
+    sub "\u17C1\u1784\u17BE" "ngeu"
+    sub "\u17C1\u1785\u17BE" "chaeu"
+    sub "\u17C1\u1787\u17BE" "cheu"
+    sub "\u17C1\u1786\u17BE" "chhaeu"
+    sub "\u17C1\u1788\u17BE" "chheu"
+    sub "\u17C1\u1789\u17BE" "nheu"
+    sub "\u17C1\u178A\u17BE" "daeu"
+    sub "\u17C1\u178C\u17BE" "deu"
+    sub "\u17C1\u178B\u17BE" "thaeu"
+    sub "\u17C1\u178D\u17BE" "theu"
+    sub "\u17C1\u1790\u17BE" "thaeu"
+    sub "\u17C1\u1792\u17BE" "theu"
+    sub "\u17C1\u178E\u17BE" "naeu"
+    sub "\u17C1\u1793\u17BE" "neu"
+    sub "\u17C1\u178F\u17BE" "taeu"
+    sub "\u17C1\u1791\u17BE" "teu"
+    sub "\u17C1\u1794\u17BE" "baeu"
+    sub "\u17C1\u1796\u17BE" "peu"
+    sub "\u17C1\u1795\u17BE" "phaeu"
+    sub "\u17C1\u1797\u17BE" "pheu"
+    sub "\u17C1\u1798\u17BE" "meu"
+    sub "\u17C1\u1799\u17BE" "yeu"
+    sub "\u17C1\u179A\u17BE" "reu"
+    sub "\u17C1\u17A1\u17BE" "laeu"
+    sub "\u17C1\u179B\u17BE" "leu"
+    sub "\u17C1\u179C\u17BE" "veu"
+    sub "\u17C1\u179F\u17BE" "saeu"
+    sub "\u17C1\u17A0\u17BE" "haeu"
+    sub "\u17C1\u17A2\u17BE" "\u2019aeu"
+    sub "\u17C1\u1780\u17BF" "k\u0153\u0103"
+    sub "\u17C1\u1782\u17BF" "k\u0153\u0103"
+    sub "\u17C1\u1781\u17BF" "kh\u0153\u0103"
+    sub "\u17C1\u1783\u17BF" "kh\u0153\u0103"
+    sub "\u17C1\u1784\u17BF" "ng\u0153\u0103"
+    sub "\u17C1\u1785\u17BF" "ch\u0153\u0103"
+    sub "\u17C1\u1787\u17BF" "ch\u0153\u0103"
+    sub "\u17C1\u1786\u17BF" "chh\u0153\u0103"
+    sub "\u17C1\u1788\u17BF" "chh\u0153\u0103"
+    sub "\u17C1\u1789\u17BF" "nh\u0153\u0103"
+    sub "\u17C1\u178A\u17BF" "d\u0153\u0103"
+    sub "\u17C1\u178C\u17BF" "d\u0153\u0103"
+    sub "\u17C1\u178B\u17BF" "th\u0153\u0103"
+    sub "\u17C1\u178D\u17BF" "th\u0153\u0103"
+    sub "\u17C1\u1790\u17BF" "th\u0153\u0103"
+    sub "\u17C1\u1792\u17BF" "th\u0153\u0103"
+    sub "\u17C1\u178E\u17BF" "n\u0153\u0103"
+    sub "\u17C1\u1793\u17BF" "n\u0153\u0103"
+    sub "\u17C1\u178F\u17BF" "t\u0153\u0103"
+    sub "\u17C1\u1791\u17BF" "t\u0153\u0103"
+    sub "\u17C1\u1794\u17BF" "b\u0153\u0103"
+    sub "\u17C1\u1796\u17BF" "p\u0153\u0103"
+    sub "\u17C1\u1795\u17BF" "ph\u0153\u0103"
+    sub "\u17C1\u1797\u17BF" "ph\u0153\u0103"
+    sub "\u17C1\u1798\u17BF" "m\u0153\u0103"
+    sub "\u17C1\u1799\u17BF" "y\u0153\u0103"
+    sub "\u17C1\u179A\u17BF" "r\u0153\u0103"
+    sub "\u17C1\u17A1\u17BF" "l\u0153\u0103"
+    sub "\u17C1\u179B\u17BF" "l\u0153\u0103"
+    sub "\u17C1\u179C\u17BF" "v\u0153\u0103"
+    sub "\u17C1\u179F\u17BF" "s\u0153\u0103"
+    sub "\u17C1\u17A0\u17BF" "h\u0153\u0103"
+    sub "\u17C1\u17A2\u17BF" "\u2019\u0153\u0103"
+    sub "\u17C1\u1780\u17C0" "ki\u0115"
+    sub "\u17C1\u1782\u17C0" "ki\u0115"
+    sub "\u17C1\u1781\u17C0" "khi\u0115"
+    sub "\u17C1\u1783\u17C0" "khi\u0115"
+    sub "\u17C1\u1784\u17C0" "ngi\u0115"
+    sub "\u17C1\u1785\u17C0" "chi\u0115"
+    sub "\u17C1\u1787\u17C0" "chi\u0115"
+    sub "\u17C1\u1786\u17C0" "chhi\u0115"
+    sub "\u17C1\u1788\u17C0" "chhi\u0115"
+    sub "\u17C1\u1789\u17C0" "nhi\u0115"
+    sub "\u17C1\u178A\u17C0" "di\u0115"
+    sub "\u17C1\u178C\u17C0" "di\u0115"
+    sub "\u17C1\u178B\u17C0" "thi\u0115"
+    sub "\u17C1\u178D\u17C0" "thi\u0115"
+    sub "\u17C1\u1790\u17C0" "thi\u0115"
+    sub "\u17C1\u1792\u17C0" "thi\u0115"
+    sub "\u17C1\u178E\u17C0" "ni\u0115"
+    sub "\u17C1\u1793\u17C0" "ni\u0115"
+    sub "\u17C1\u178F\u17C0" "ti\u0115"
+    sub "\u17C1\u1791\u17C0" "ti\u0115"
+    sub "\u17C1\u1794\u17C0" "bi\u0115"
+    sub "\u17C1\u1796\u17C0" "pi\u0115"
+    sub "\u17C1\u1795\u17C0" "phi\u0115"
+    sub "\u17C1\u1797\u17C0" "phi\u0115"
+    sub "\u17C1\u1798\u17C0" "mi\u0115"
+    sub "\u17C1\u1799\u17C0" "yi\u0115"
+    sub "\u17C1\u179A\u17C0" "ri\u0115"
+    sub "\u17C1\u17A1\u17C0" "li\u0115"
+    sub "\u17C1\u179B\u17C0" "li\u0115"
+    sub "\u17C1\u179C\u17C0" "vi\u0115"
+    sub "\u17C1\u179F\u17C0" "si\u0115"
+    sub "\u17C1\u17A0\u17C0" "hi\u0115"
+    sub "\u17C1\u17A2\u17C0" "\u2019i\u0115"
+    sub "\u17C1\u1780\u17C4" "ka\u00F4"
+    sub "\u17C1\u1782\u17C4" "ko\u016D"
+    sub "\u17C1\u1781\u17C4" "kha\u00F4"
+    sub "\u17C1\u1783\u17C4" "kho\u016D"
+    sub "\u17C1\u1784\u17C4" "ngo\u016D"
+    sub "\u17C1\u1785\u17C4" "cha\u00F4"
+    sub "\u17C1\u1787\u17C4" "cho\u016D"
+    sub "\u17C1\u1786\u17C4" "chha\u00F4"
+    sub "\u17C1\u1788\u17C4" "chho\u016D"
+    sub "\u17C1\u1789\u17C4" "nho\u016D"
+    sub "\u17C1\u178A\u17C4" "da\u00F4"
+    sub "\u17C1\u178C\u17C4" "do\u016D"
+    sub "\u17C1\u178B\u17C4" "tha\u00F4"
+    sub "\u17C1\u178D\u17C4" "tho\u016D"
+    sub "\u17C1\u1790\u17C4" "tha\u00F4"
+    sub "\u17C1\u1792\u17C4" "tho\u016D"
+    sub "\u17C1\u178E\u17C4" "na\u00F4"
+    sub "\u17C1\u1793\u17C4" "no\u016D"
+    sub "\u17C1\u178F\u17C4" "ta\u00F4"
+    sub "\u17C1\u1791\u17C4" "to\u016D"
+    sub "\u17C1\u1794\u17C4" "ba\u00F4"
+    sub "\u17C1\u1796\u17C4" "po\u016D"
+    sub "\u17C1\u1795\u17C4" "pha\u00F4"
+    sub "\u17C1\u1797\u17C4" "pho\u016D"
+    sub "\u17C1\u1798\u17C4" "mo\u016D"
+    sub "\u17C1\u1799\u17C4" "yo\u016D"
+    sub "\u17C1\u179A\u17C4" "ro\u016D"
+    sub "\u17C1\u17A1\u17C4" "la\u00F4"
+    sub "\u17C1\u179B\u17C4" "lo\u016D"
+    sub "\u17C1\u179C\u17C4" "vo\u016D"
+    sub "\u17C1\u179F\u17C4" "sa\u00F4"
+    sub "\u17C1\u17A0\u17C4" "ha\u00F4"
+    sub "\u17C1\u17A2\u17C4" "\u2019a\u00F4"
+    sub "\u17C1\u1780\u17C5" "kau"
+    sub "\u17C1\u1782\u17C5" "k\u014Fu"
+    sub "\u17C1\u1781\u17C5" "khau"
+    sub "\u17C1\u1783\u17C5" "kh\u014Fu"
+    sub "\u17C1\u1784\u17C5" "ng\u014Fu"
+    sub "\u17C1\u1785\u17C5" "chau"
+    sub "\u17C1\u1787\u17C5" "ch\u014Fu"
+    sub "\u17C1\u1786\u17C5" "chhau"
+    sub "\u17C1\u1788\u17C5" "chh\u014Fu"
+    sub "\u17C1\u1789\u17C5" "nh\u014Fu"
+    sub "\u17C1\u178A\u17C5" "dau"
+    sub "\u17C1\u178C\u17C5" "d\u014Fu"
+    sub "\u17C1\u178B\u17C5" "thau"
+    sub "\u17C1\u178D\u17C5" "th\u014Fu"
+    sub "\u17C1\u1790\u17C5" "thau"
+    sub "\u17C1\u1792\u17C5" "th\u014Fu"
+    sub "\u17C1\u178E\u17C5" "nau"
+    sub "\u17C1\u1793\u17C5" "n\u014Fu"
+    sub "\u17C1\u178F\u17C5" "tau"
+    sub "\u17C1\u1791\u17C5" "t\u014Fu"
+    sub "\u17C1\u1794\u17C5" "bau"
+    sub "\u17C1\u1796\u17C5" "p\u014Fu"
+    sub "\u17C1\u1795\u17C5" "phau"
+    sub "\u17C1\u1797\u17C5" "ph\u014Fu"
+    sub "\u17C1\u1798\u17C5" "m\u014Fu"
+    sub "\u17C1\u1799\u17C5" "y\u014Fu"
+    sub "\u17C1\u179A\u17C5" "r\u014Fu"
+    sub "\u17C1\u17A1\u17C5" "lau"
+    sub "\u17C1\u179B\u17C5" "l\u014Fu"
+    sub "\u17C1\u179C\u17C5" "v\u014Fu"
+    sub "\u17C1\u179F\u17C5" "sau"
+    sub "\u17C1\u17A0\u17C5" "hau"
+    sub "\u17C1\u17A2\u17C5" "\u2019au"
+    sub "\u17C1\u1780\u17C7" "k\u00E9h"
+    sub "\u17C1\u1782\u17C7" "k\u00E9h"
+    sub "\u17C1\u1781\u17C7" "kh\u00E9h"
+    sub "\u17C1\u1783\u17C7" "kh\u00E9h"
+    sub "\u17C1\u1784\u17C7" "ng\u00E9h"
+    sub "\u17C1\u1785\u17C7" "ch\u00E9h"
+    sub "\u17C1\u1787\u17C7" "ch\u00E9h"
+    sub "\u17C1\u1786\u17C7" "chh\u00E9h"
+    sub "\u17C1\u1788\u17C7" "chh\u00E9h"
+    sub "\u17C1\u1789\u17C7" "nh\u00E9h"
+    sub "\u17C1\u178A\u17C7" "d\u00E9h"
+    sub "\u17C1\u178C\u17C7" "d\u00E9h"
+    sub "\u17C1\u178B\u17C7" "th\u00E9h"
+    sub "\u17C1\u178D\u17C7" "th\u00E9h"
+    sub "\u17C1\u1790\u17C7" "th\u00E9h"
+    sub "\u17C1\u1792\u17C7" "th\u00E9h"
+    sub "\u17C1\u178E\u17C7" "n\u00E9h"
+    sub "\u17C1\u1793\u17C7" "n\u00E9h"
+    sub "\u17C1\u178F\u17C7" "t\u00E9h"
+    sub "\u17C1\u1791\u17C7" "t\u00E9h"
+    sub "\u17C1\u1794\u17C7" "b\u00E9h"
+    sub "\u17C1\u1796\u17C7" "p\u00E9h"
+    sub "\u17C1\u1795\u17C7" "ph\u00E9h"
+    sub "\u17C1\u1797\u17C7" "ph\u00E9h"
+    sub "\u17C1\u1798\u17C7" "m\u00E9h"
+    sub "\u17C1\u1799\u17C7" "y\u00E9h"
+    sub "\u17C1\u179A\u17C7" "r\u00E9h"
+    sub "\u17C1\u17A1\u17C7" "l\u00E9h"
+    sub "\u17C1\u179B\u17C7" "l\u00E9h"
+    sub "\u17C1\u179C\u17C7" "v\u00E9h"
+    sub "\u17C1\u179F\u17C7" "s\u00E9h"
+    sub "\u17C1\u17A0\u17C7" "h\u00E9h"
+    sub "\u17C1\u17A2\u17C7" "\u2019\u00E9h"
+    sub "\u17C1\u1780\u17B5\u17C7" "ka\u00F4h"
+    sub "\u17C1\u1782\u17B5\u17C7" "k\u014F\u0103h"
+    sub "\u17C1\u1781\u17B5\u17C7" "kha\u00F4h"
+    sub "\u17C1\u1783\u17B5\u17C7" "kh\u014F\u0103h"
+    sub "\u17C1\u1784\u17B5\u17C7" "ng\u014F\u0103h"
+    sub "\u17C1\u1785\u17B5\u17C7" "cha\u00F4h"
+    sub "\u17C1\u1787\u17B5\u17C7" "ch\u014F\u0103h"
+    sub "\u17C1\u1786\u17B5\u17C7" "chha\u00F4h"
+    sub "\u17C1\u1788\u17B5\u17C7" "chh\u014F\u0103h"
+    sub "\u17C1\u1789\u17B5\u17C7" "nh\u014F\u0103h"
+    sub "\u17C1\u178A\u17B5\u17C7" "da\u00F4h"
+    sub "\u17C1\u178C\u17B5\u17C7" "d\u014F\u0103h"
+    sub "\u17C1\u178B\u17B5\u17C7" "tha\u00F4h"
+    sub "\u17C1\u178D\u17B5\u17C7" "th\u014F\u0103h"
+    sub "\u17C1\u1790\u17B5\u17C7" "tha\u00F4h"
+    sub "\u17C1\u1792\u17B5\u17C7" "th\u014F\u0103h"
+    sub "\u17C1\u178E\u17B5\u17C7" "na\u00F4h"
+    sub "\u17C1\u1793\u17B5\u17C7" "n\u014F\u0103h"
+    sub "\u17C1\u178F\u17B5\u17C7" "ta\u00F4h"
+    sub "\u17C1\u1791\u17B5\u17C7" "t\u014F\u0103h"
+    sub "\u17C1\u1794\u17B5\u17C7" "ba\u00F4h"
+    sub "\u17C1\u1796\u17B5\u17C7" "p\u014F\u0103h"
+    sub "\u17C1\u1795\u17B5\u17C7" "pha\u00F4h"
+    sub "\u17C1\u1797\u17B5\u17C7" "ph\u014F\u0103h"
+    sub "\u17C1\u1798\u17B5\u17C7" "m\u014F\u0103h"
+    sub "\u17C1\u1799\u17B5\u17C7" "y\u014F\u0103h"
+    sub "\u17C1\u179A\u17B5\u17C7" "r\u014F\u0103h"
+    sub "\u17C1\u17A1\u17B5\u17C7" "la\u00F4h"
+    sub "\u17C1\u179B\u17B5\u17C7" "l\u014F\u0103h"
+    sub "\u17C1\u179C\u17B5\u17C7" "v\u014F\u0103h"
+    sub "\u17C1\u179F\u17B5\u17C7" "sa\u00F4h"
+    sub "\u17C1\u17A0\u17B5\u17C7" "ha\u00F4h"
+    sub "\u17C1\u17A2\u17B5\u17C7" "\u2019a\u00F4h"
+    sub "\u17C2\u1780" "k\u00EA"
+    sub "\u17C2\u1782" "k\u00EA"
+    sub "\u17C2\u1781" "kh\u00EA"
+    sub "\u17C2\u1783" "kh\u00EA"
+    sub "\u17C2\u1784" "ng\u00EA"
+    sub "\u17C2\u1785" "ch\u00EA"
+    sub "\u17C2\u1787" "ch\u00EA"
+    sub "\u17C2\u1786" "chh\u00EA"
+    sub "\u17C2\u1788" "chh\u00EA"
+    sub "\u17C2\u1789" "nh\u00EA"
+    sub "\u17C2\u178A" "d\u00EA"
+    sub "\u17C2\u178C" "d\u00EA"
+    sub "\u17C2\u178B" "th\u00EA"
+    sub "\u17C2\u178D" "th\u00EA"
+    sub "\u17C2\u1790" "th\u00EA"
+    sub "\u17C2\u1792" "th\u00EA"
+    sub "\u17C2\u178E" "n\u00EA"
+    sub "\u17C2\u1793" "n\u00EA"
+    sub "\u17C2\u178F" "t\u00EA"
+    sub "\u17C2\u1791" "t\u00EA"
+    sub "\u17C2\u1794" "b\u00EA"
+    sub "\u17C2\u1796" "p\u00EA"
+    sub "\u17C2\u1795" "ph\u00EA"
+    sub "\u17C2\u1797" "ph\u00EA"
+    sub "\u17C2\u1798" "m\u00EA"
+    sub "\u17C2\u1799" "y\u00EA"
+    sub "\u17C2\u179A" "r\u00EA"
+    sub "\u17C2\u17A1" "l\u00EA"
+    sub "\u17C2\u179B" "l\u00EA"
+    sub "\u17C2\u179C" "v\u00EA"
+    sub "\u17C2\u179F" "s\u00EA"
+    sub "\u17C2\u17A0" "h\u00EA"
+    sub "\u17C2\u17A2" "\u2019\u00EA"
+    sub "\u17C3\u1780" "kai"
+    sub "\u17C3\u1782" "key"
+    sub "\u17C3\u1781" "khai"
+    sub "\u17C3\u1783" "khey"
+    sub "\u17C3\u1784" "ngey"
+    sub "\u17C3\u1785" "chai"
+    sub "\u17C3\u1787" "chey"
+    sub "\u17C3\u1786" "chhai"
+    sub "\u17C3\u1788" "chhey"
+    sub "\u17C3\u1789" "nhey"
+    sub "\u17C3\u178A" "dai"
+    sub "\u17C3\u178C" "dey"
+    sub "\u17C3\u178B" "thai"
+    sub "\u17C3\u178D" "they"
+    sub "\u17C3\u1790" "thai"
+    sub "\u17C3\u1792" "they"
+    sub "\u17C3\u178E" "nai"
+    sub "\u17C3\u1793" "ney"
+    sub "\u17C3\u178F" "tai"
+    sub "\u17C3\u1791" "tey"
+    sub "\u17C3\u1794" "bai"
+    sub "\u17C3\u1796" "pey"
+    sub "\u17C3\u1795" "phai"
+    sub "\u17C3\u1797" "phey"
+    sub "\u17C3\u1798" "mey"
+    sub "\u17C3\u1799" "yey"
+    sub "\u17C3\u179A" "rey"
+    sub "\u17C3\u17A1" "lai"
+    sub "\u17C3\u179B" "ley"
+    sub "\u17C3\u179C" "vey"
+    sub "\u17C3\u179F" "sai"
+    sub "\u17C3\u17A0" "hai"
+    sub "\u17C3\u17A2" "\u2019ai"
+    sub "\u17C1\u1780" "k\u00E9"
+    sub "\u17C1\u1782" "k\u00E9"
+    sub "\u17C1\u1781" "kh\u00E9"
+    sub "\u17C1\u1783" "kh\u00E9"
+    sub "\u17C1\u1784" "ng\u00E9"
+    sub "\u17C1\u1785" "ch\u00E9"
+    sub "\u17C1\u1787" "ch\u00E9"
+    sub "\u17C1\u1786" "chh\u00E9"
+    sub "\u17C1\u1788" "chh\u00E9"
+    sub "\u17C1\u1789" "nh\u00E9"
+    sub "\u17C1\u178A" "d\u00E9"
+    sub "\u17C1\u178C" "d\u00E9"
+    sub "\u17C1\u178B" "th\u00E9"
+    sub "\u17C1\u178D" "th\u00E9"
+    sub "\u17C1\u1790" "th\u00E9"
+    sub "\u17C1\u1792" "th\u00E9"
+    sub "\u17C1\u178E" "n\u00E9"
+    sub "\u17C1\u1793" "n\u00E9"
+    sub "\u17C1\u178F" "t\u00E9"
+    sub "\u17C1\u1791" "t\u00E9"
+    sub "\u17C1\u1794" "b\u00E9"
+    sub "\u17C1\u1796" "p\u00E9"
+    sub "\u17C1\u1795" "ph\u00E9"
+    sub "\u17C1\u1797" "ph\u00E9"
+    sub "\u17C1\u1798" "m\u00E9"
+    sub "\u17C1\u1799" "y\u00E9"
+    sub "\u17C1\u179A" "r\u00E9"
+    sub "\u17C1\u17A1" "l\u00E9"
+    sub "\u17C1\u179B" "l\u00E9"
+    sub "\u17C1\u179C" "v\u00E9"
+    sub "\u17C1\u179F" "s\u00E9"
+    sub "\u17C1\u17A0" "h\u00E9"
+    sub "\u17C1\u17A2" "\u2019\u00E9"
+  }
+
+  # Block 4: vowel characters with anusvara or visarga (suffix forms)
+  parallel {
+    sub { from "\u17BB\u17C6" to "om" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17BB\u17C6" to "\u016Dm" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17C6" to "\u00E2m" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17C6" to "um" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17C6\u17B5" to "\u0103m" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17C6\u17B5" to "\u014F\u00E2m" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17C7" to "\u0103h" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17C7" to "e\u0103h" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BB\u17C7" to "\u014Fh" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17BB\u17C7" to "\u016Dh" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17C6\u17B5\u1784" to "\u0103ng" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17C6\u17B5\u1784" to "e\u0103ng" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+  }
+
+  # Block 5: following dependent vowel signs -> value by the series of the
+  # immediately preceding consonant (base or subscript)
+  parallel {
+    sub { from "\u17B6" to "a" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17B6" to "\u00E9a" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17B7" to "\u0115" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17B7" to "\u012D" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17B8" to "ei" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17B8" to "i" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17B9" to "\u0153\u0306" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17B9" to "\u0153\u0306" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BA" to "\u0153" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17BA" to "\u0153" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BB" to "\u014F" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17BB" to "\u016D" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BC" to "o" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17BC" to "u" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17BD" to "u\u014F" before any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2") }
+    sub { from "\u17BD" to "u\u014F" before any("\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+  }
+
+  # Block 6: consonants. A consonant followed by another consonant takes the
+  # inherent vowel of its series; word-final and pre-subscript consonants have no
+  # vowel; a consonant before an already-romanized vowel takes no vowel sign.
+  parallel {
+    sub { from "\u1780" to "rk" after "\u17CC" }
+    sub { from "\u1782" to "rk" after "\u17CC" }
+    sub { from "\u1781" to "rkh" after "\u17CC" }
+    sub { from "\u1783" to "rkh" after "\u17CC" }
+    sub { from "\u1784" to "rng" after "\u17CC" }
+    sub { from "\u1785" to "rch" after "\u17CC" }
+    sub { from "\u1787" to "rch" after "\u17CC" }
+    sub { from "\u1786" to "rchh" after "\u17CC" }
+    sub { from "\u1788" to "rchh" after "\u17CC" }
+    sub { from "\u1789" to "rnh" after "\u17CC" }
+    sub { from "\u178A" to "rd" after "\u17CC" }
+    sub { from "\u178C" to "rd" after "\u17CC" }
+    sub { from "\u178B" to "rth" after "\u17CC" }
+    sub { from "\u178D" to "rth" after "\u17CC" }
+    sub { from "\u1790" to "rth" after "\u17CC" }
+    sub { from "\u1792" to "rth" after "\u17CC" }
+    sub { from "\u178E" to "rn" after "\u17CC" }
+    sub { from "\u1793" to "rn" after "\u17CC" }
+    sub { from "\u178F" to "rt" after "\u17CC" }
+    sub { from "\u1791" to "rt" after "\u17CC" }
+    sub { from "\u1794" to "rb" after "\u17CC" }
+    sub { from "\u1796" to "rp" after "\u17CC" }
+    sub { from "\u1795" to "rph" after "\u17CC" }
+    sub { from "\u1797" to "rph" after "\u17CC" }
+    sub { from "\u1798" to "rm" after "\u17CC" }
+    sub { from "\u1799" to "ry" after "\u17CC" }
+    sub { from "\u179A" to "rr" after "\u17CC" }
+    sub { from "\u17A1" to "rl" after "\u17CC" }
+    sub { from "\u179B" to "rl" after "\u17CC" }
+    sub { from "\u179C" to "rv" after "\u17CC" }
+    sub { from "\u179F" to "rs" after "\u17CC" }
+    sub { from "\u17A0" to "rh" after "\u17CC" }
+    sub { from "\u17A2" to "r\u2019" after "\u17CC" }
+    sub { from "\u1780" to "k\u00E2" after "\u17CF" }
+    sub { from "\u1782" to "k\u00F4" after "\u17CF" }
+    sub { from "\u1781" to "kh\u00E2" after "\u17CF" }
+    sub { from "\u1783" to "kh\u00F4" after "\u17CF" }
+    sub { from "\u1784" to "ng\u00F4" after "\u17CF" }
+    sub { from "\u1785" to "ch\u00E2" after "\u17CF" }
+    sub { from "\u1787" to "ch\u00F4" after "\u17CF" }
+    sub { from "\u1786" to "chh\u00E2" after "\u17CF" }
+    sub { from "\u1788" to "chh\u00F4" after "\u17CF" }
+    sub { from "\u1789" to "nh\u00F4" after "\u17CF" }
+    sub { from "\u178A" to "d\u00E2" after "\u17CF" }
+    sub { from "\u178C" to "d\u00F4" after "\u17CF" }
+    sub { from "\u178B" to "th\u00E2" after "\u17CF" }
+    sub { from "\u178D" to "th\u00F4" after "\u17CF" }
+    sub { from "\u1790" to "th\u00E2" after "\u17CF" }
+    sub { from "\u1792" to "th\u00F4" after "\u17CF" }
+    sub { from "\u178E" to "n\u00E2" after "\u17CF" }
+    sub { from "\u1793" to "n\u00F4" after "\u17CF" }
+    sub { from "\u178F" to "t\u00E2" after "\u17CF" }
+    sub { from "\u1791" to "t\u00F4" after "\u17CF" }
+    sub { from "\u1794" to "b\u00E2" after "\u17CF" }
+    sub { from "\u1796" to "p\u00F4" after "\u17CF" }
+    sub { from "\u1795" to "ph\u00E2" after "\u17CF" }
+    sub { from "\u1797" to "ph\u00F4" after "\u17CF" }
+    sub { from "\u1798" to "m\u00F4" after "\u17CF" }
+    sub { from "\u1799" to "y\u00F4" after "\u17CF" }
+    sub { from "\u179A" to "r\u00F4" after "\u17CF" }
+    sub { from "\u17A1" to "l\u00E2" after "\u17CF" }
+    sub { from "\u179B" to "l\u00F4" after "\u17CF" }
+    sub { from "\u179C" to "v\u00F4" after "\u17CF" }
+    sub { from "\u179F" to "s\u00E2" after "\u17CF" }
+    sub { from "\u17A0" to "h\u00E2" after "\u17CF" }
+    sub { from "\u17A2" to "\u2019\u00E2" after "\u17CF" }
+    sub { from "\u1780" to "k\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1782" to "k\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1781" to "kh\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1783" to "kh\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1784" to "ng\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1785" to "ch\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1787" to "ch\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1786" to "chh\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1788" to "chh\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1789" to "nh\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u178A" to "d\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u178C" to "d\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u178B" to "th\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u178D" to "th\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1790" to "th\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1792" to "th\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u178E" to "n\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1793" to "n\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u178F" to "t\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1791" to "t\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1794" to "b\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1796" to "p\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1795" to "ph\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1797" to "ph\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1798" to "m\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1799" to "y\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u179A" to "r\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17A1" to "l\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u179B" to "l\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u179C" to "v\u00F4" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u179F" to "s\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17A0" to "h\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u17A2" to "\u2019\u00E2" after any("\u1780\u1781\u1785\u1786\u178A\u178B\u1790\u178E\u178F\u1794\u1795\u17A1\u179F\u17A0\u17A2\u1782\u1783\u1784\u1787\u1788\u1789\u178C\u178D\u1792\u1793\u1791\u1796\u1797\u1798\u1799\u179A\u179B\u179C") }
+    sub { from "\u1780" to "k" after boundary }
+    sub { from "\u1782" to "k" after boundary }
+    sub { from "\u1781" to "kh" after boundary }
+    sub { from "\u1783" to "kh" after boundary }
+    sub { from "\u1784" to "ng" after boundary }
+    sub { from "\u1785" to "ch" after boundary }
+    sub { from "\u1787" to "ch" after boundary }
+    sub { from "\u1786" to "chh" after boundary }
+    sub { from "\u1788" to "chh" after boundary }
+    sub { from "\u1789" to "nh" after boundary }
+    sub { from "\u178A" to "d" after boundary }
+    sub { from "\u178C" to "d" after boundary }
+    sub { from "\u178B" to "th" after boundary }
+    sub { from "\u178D" to "th" after boundary }
+    sub { from "\u1790" to "th" after boundary }
+    sub { from "\u1792" to "th" after boundary }
+    sub { from "\u178E" to "n" after boundary }
+    sub { from "\u1793" to "n" after boundary }
+    sub { from "\u178F" to "t" after boundary }
+    sub { from "\u1791" to "t" after boundary }
+    sub { from "\u1794" to "b" after boundary }
+    sub { from "\u1796" to "p" after boundary }
+    sub { from "\u1795" to "ph" after boundary }
+    sub { from "\u1797" to "ph" after boundary }
+    sub { from "\u1798" to "m" after boundary }
+    sub { from "\u1799" to "y" after boundary }
+    sub { from "\u179A" to "r" after boundary }
+    sub { from "\u17A1" to "l" after boundary }
+    sub { from "\u179B" to "l" after boundary }
+    sub { from "\u179C" to "v" after boundary }
+    sub { from "\u179F" to "s" after boundary }
+    sub { from "\u17A0" to "h" after boundary }
+    sub { from "\u17A2" to "\u2019" after boundary }
+    sub { from "\u1780" to "k" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1782" to "k" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1781" to "kh" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1783" to "kh" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1784" to "ng" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1785" to "ch" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1787" to "ch" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1786" to "chh" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1788" to "chh" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1789" to "nh" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u178A" to "d" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u178C" to "d" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u178B" to "th" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u178D" to "th" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1790" to "th" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1792" to "th" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u178E" to "n" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1793" to "n" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u178F" to "t" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1791" to "t" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1794" to "b" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1796" to "p" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1795" to "ph" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1797" to "ph" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1798" to "m" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u1799" to "y" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u179A" to "r" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u17A1" to "l" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u179B" to "l" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u179C" to "v" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u179F" to "s" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u17A0" to "h" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub { from "\u17A2" to "\u2019" after any("\u17D2aeiou\u00E9\u00E8\u00EA\u00F4\u0103\u0115\u012D\u014F\u016D\u0153E\u00C9") }
+    sub "\u17D2" ""
+  }
+
+  # Block 7: remaining consonants -> table value (no vowel)
+  parallel {
+    sub "\u1780" "k"
+    sub "\u1781" "kh"
+    sub "\u1782" "k"
+    sub "\u1783" "kh"
+    sub "\u1784" "ng"
+    sub "\u1785" "ch"
+    sub "\u1786" "chh"
+    sub "\u1787" "ch"
+    sub "\u1788" "chh"
+    sub "\u1789" "nh"
+    sub "\u178A" "d"
+    sub "\u178B" "th"
+    sub "\u178C" "d"
+    sub "\u178D" "th"
+    sub "\u178E" "n"
+    sub "\u178F" "t"
+    sub "\u1790" "th"
+    sub "\u1791" "t"
+    sub "\u1792" "th"
+    sub "\u1793" "n"
+    sub "\u1794" "b"
+    sub "\u1795" "ph"
+    sub "\u1796" "p"
+    sub "\u1797" "ph"
+    sub "\u1798" "m"
+    sub "\u1799" "y"
+    sub "\u179A" "r"
+    sub "\u179B" "l"
+    sub "\u179C" "v"
+    sub "\u179F" "s"
+    sub "\u17A0" "h"
+    sub "\u17A1" "l"
+    sub "\u17A2" "\u2019"
+  }
+
+  # Block 8: remaining signs
+  parallel {
+    sub "\u17B6" ""
+    sub "\u17B7" ""
+    sub "\u17B8" ""
+    sub "\u17B9" ""
+    sub "\u17BA" ""
+    sub "\u17BB" ""
+    sub "\u17BC" ""
+    sub "\u17BD" ""
+    sub "\u17BE" ""
+    sub "\u17BF" ""
+    sub "\u17C0" ""
+    sub "\u17C1" ""
+    sub "\u17C2" ""
+    sub "\u17C3" ""
+    sub "\u17C4" ""
+    sub "\u17C5" ""
+    sub "\u17C6" ""
+    sub "\u17C7" ""
+    sub "\u17C8" ""
+    sub "\u17D0" ""
+    sub "\u17CB" ""
+    sub "\u17CC" ""
+    sub "\u17CD" ""
+    sub "\u17CF" ""
+    sub "\u17B5" ""
+  }
+}
+
+}

@@ -1,0 +1,327 @@
+system "BGN-PCGN:shn-Shan:Latn:2011" {
+
+metadata {
+  authority_id bgnpcgn
+  id 2011
+  language iso-639-2:shn
+  source_script Shan
+  destination_script Latn
+  name "Romanization of Shan (BGN/PCGN 2011)"
+  url https://www.gov.uk/government/publications/romanization-systems
+  creation_date 2011
+  confirmation_date 2017-11
+  description {    The BGN/PCGN system for Shan was developed for use in romanizing names written
+    in the Shan script. Shan, a Tai language spoken in Burma, has an estimated 3.2
+    million speakers in Shan State, and its writing system is derived from Burmese.
+    Modern Shan orthography consists of the characters laid out in the document,
+    though not all Shan dialects use the full inventory of sounds. There are also 5
+    tones, which are not captured by this transliteration system.
+
+    Transcribed from ROMANIZATION OF SHAN (BGN/PCGN 2011 System; checked for
+    validity and accuracy November 2017), held in interscript-references/bgn-pcgn.
+    The source PDF's text layer is unreliable for the vowel signs (Word/Padauk
+    subset ToUnicode maps nearly every Shan vowel glyph to U+103B); the consonant,
+    combination and vowel tables were transcribed from the rendered glyphs (the
+    embedded Padauk subset font's glyph IDs and outlines, cross-checked against the
+    Padauk cmap and the printed romanization columns). The Romanization column
+    shows only lowercase forms; uppercase and lowercase are applied as appropriate
+    by the caller.
+  }
+
+  notes {
+    note "Note 1. Shan is written from left to right."
+
+    note "Note 2. In the consonant chart, the romanization column includes two
+    options for each Shan character. The first romanization contains the intrinsic
+    vowel which should be shown in the absence of any alternative vowel marking in
+    the script. The second represents the consonant without the intrinsic vowel
+    which most commonly, though not exclusively, occurs at the end of words. This
+    map emits the intrinsic-vowel form (C + a) for a consonant not followed by a
+    vowel sign, medial or asat, and the bare consonant value for a consonant
+    followed by one of them (and for a consonant bearing the asat, U+103A)."
+
+    note "Note 3. These eight consonants are the only ones found at the end of Shan
+    words: ၵ (ka), င (nga), ၺ (ña), တ (ta), ၼ (na), ပ (pa), မ (ma), ဝ (wa). The
+    final ၺ် (U+107A U+103A) is romanized y (vowel rows 19, 20, 22 and 23 print ၺ်
+    for the y of uy, öy, üy and öy), not ñ."
+
+    note "Note 4. Shan has two punctuation marks: ၊ (U+104A) is equivalent to a
+    comma (,) in English and ။ (U+104B) is equivalent to a full stop (.) in
+    English. Both are encoded as the ASCII characters."
+
+    note "Note 5. Inventory of letter-diacritic combinations, with their Unicode
+    encoding, in addition to the unmodified letters of the basic Roman script:
+    Ñ (U+00D1) ñ (U+00F1); Ā (U+0100) ā (U+0101); Ē (U+0114) ē (U+0115);
+    Ŏ (U+014E) ŏ (U+014F); Ü (U+00DC) ü (U+00FC); Ö (U+00D6) ö (U+00F6). The
+    aspiration mark printed in k’a, t’a and p’a is U+2019 (’)."
+
+    note "Note 6. The Roman-script columns show only lowercase forms but, when
+    applying the table, uppercase and lowercase Roman letters as appropriate
+    should be used."
+
+    note "Source anomaly (transcription). The source PDF types the final-consonant
+    marker inconsistently: U+1072 (MYANMAR VOWEL SIGN KAYAH OE, a curl rendered
+    identically to the asat in the Padauk font) appears in vowel rows 1-2 (the
+    final-placeholder of the a and ā CVC cells) and in the full forms of rows 9-10
+    (ü and ö), while U+103A (MYANMAR SIGN ASAT) is printed in the remaining rows.
+    This map encodes the final-consonant marker as U+103A throughout and does not
+    map U+1072."
+
+    note "Source anomaly (transcription). Vowel rows 17 and 18 print the VC/CVC
+    column with a single consonant placeholder (◌ိ and ◌ိၢ); the y is inherent in
+    the vowel sign, unlike rows 19-23 which print the final ၺ်. The cells are
+    encoded as printed."
+
+    note "Source anomaly (transcription). Vowel rows 20 and 23 both print the
+    romanization öy: row 20 is ◌ူၺ် (U+1030 U+107A U+103A) and row 23 is ◌ိုူၺ်
+    (U+102D U+1030 U+107A U+103A). Both are encoded to öy as printed."
+
+    note "Source anomaly (transcription). The second aa form ၢ (U+1062,
+    MYANMAR VOWEL SIGN SGAW KAREN EU, used for Shan aa) appears in vowel row 2's
+    CVC cell, rows 13/18, while the CV cell of row 2 prints ႃ (U+1083, MYANMAR
+    VOWEL SIGN SHAN AA). Both are encoded to ā."
+
+    note "Vowel table column semantics. Column 1 (Alone, or CV) shows the vowel
+    attached to a consonant placeholder ◌ (U+25CC); column 2 (VC or CVC) shows the
+    vowel with a following final consonant, printed as a second placeholder bearing
+    the asat U+103A (rows 1-2 and 9-10: the U+1072 curl noted above). The tests
+    instantiate the placeholders with the carrier consonant ၵ (U+1075) and the
+    final ၼ (U+107C) as printed in the romanization column of each row.
+
+    note "Pronunciation-dependent cases (tones, and the choice between the
+    intrinsic vowel and the bare consonant outside the orthographically marked
+    positions) are not derivable from the table; the five Shan tones are not
+    represented in romanization and the tone marks U+1087-U+108D are left
+    untouched by this map."
+  }
+}
+
+tests {
+  # Consonant characters (page 1): intrinsic-vowel romanization
+  "ၵ" -> "ka"
+  "ၶ" -> "k’a"
+  "င" -> "nga"
+  "ၸ" -> "tsa"
+  "သ" -> "sa"
+  "ၺ" -> "ña"
+  "တ" -> "ta"
+  "ထ" -> "t’a"
+  "ၼ" -> "na"
+  "ပ" -> "pa"
+  "ၽ" -> "p’a"
+  "ၾ" -> "fa"
+  "မ" -> "ma"
+  "ယ" -> "ya"
+  "ရ" -> "ra"
+  "လ" -> "la"
+  "ဝ" -> "wa"
+  "ႀ" -> "tha"
+  "ႁ" -> "ha"
+  "ဢ" -> "a"
+
+  # Consonant characters without the intrinsic vowel (Note 2): the eight final
+  # consonants of Note 3, each bearing the asat U+103A as in the CVC cells
+  "ၵ်" -> "k"
+  "င်" -> "ng"
+  "ၺ်" -> "y"
+  "တ်" -> "t"
+  "ၼ်" -> "n"
+  "ပ်" -> "p"
+  "မ်" -> "m"
+  "ဝ်" -> "w"
+
+  # Consonant character combinations (page 2)
+  "ၵျ" -> "ky"
+  "ၵြ" -> "kr"
+  "ၵႂ" -> "kw"
+
+  # Vowel characters (page 2), rows 1-11: CV cell / CVC cell with final ၼ
+  "ၵ" -> "ka"
+  "ၵၼ်" -> "kan"
+  "ၵႃ" -> "kā"
+  "ၵၢၼ်" -> "kān"
+  "ၵီ" -> "ki"
+  "ၵိၼ်" -> "kin"
+  "ၵေ" -> "ke"
+  "ၵဵၼ်" -> "ken"
+  "ၵႄ" -> "kĕ"
+  "ၵႅၼ်" -> "kĕn"
+  "ၵူ" -> "ku"
+  "ၵုၼ်" -> "kun"
+  "ၵူဝ်" -> "ko"
+  "ၵူၼ်" -> "kon"
+  "ၵေႃ" -> "kŏ"
+  "ၵွၼ်" -> "kŏn"
+  "ၵိုဝ်" -> "kü"
+  "ၵိုၼ်" -> "kün"
+  "ၵိုူဝ်" -> "kö"
+  "ၵိုူၼ်" -> "kön"
+  "ၵႂ်" -> "kaü"
+
+  # Vowel characters with 'w' (page 3), rows 12-16
+  "ၵဝ်" -> "kaw"
+  "ၵၢဝ်" -> "kāw"
+  "ၵိဝ်" -> "kiw"
+  "ၵဵဝ်" -> "kew"
+  "ၵႅဝ်" -> "kĕw"
+
+  # Vowel characters with 'y' (page 3), rows 17-23
+  "ၵႆ" -> "kay"
+  "ၵိ" -> "kay"
+  "ၵႆၢ" -> "kāy"
+  "ၵိၢ" -> "kāy"
+  "ၵုၺ်" -> "kuy"
+  "ၵူၺ်" -> "köy"
+  "ၵွႆ" -> "kŏy"
+  "ၵိုၺ်" -> "küy"
+  "ၵိုူၺ်" -> "köy"
+
+  # Numerals (page 4)
+  "႐" -> "0"
+  "႑" -> "1"
+  "႒" -> "2"
+  "႓" -> "3"
+  "႔" -> "4"
+  "႕" -> "5"
+  "႖" -> "6"
+  "႗" -> "7"
+  "႘" -> "8"
+  "႙" -> "9"
+
+  # Note 4: punctuation
+  "၊" -> ","
+  "။" -> "."
+}
+
+stage main {
+  # Block 1: compound vowel/final sequences -> private-use placeholders so the
+  # consonant lookahead and the single-sign context rules see one token each.
+  parallel {
+    sub "ိုဝ်" "\uE001"
+    sub "ိုူဝ်" "\uE002"
+    sub "ိုၺ်" "\uE003"
+    sub "ိုူၺ်" "\uE004"
+    sub "ုၺ်" "\uE005"
+    sub "ူၺ်" "\uE006"
+    sub "ၺ်" "\uE007"
+    sub "ႂ်" "\uE008"
+    sub "ႆၢ" "\uE009"
+    sub "ိၢ" "\uE00A"
+    sub "ွႆ" "\uE00B"
+    sub "ေႃ" "\uE00C"
+    sub "ို" "\uE00D"
+    sub "ိုူ" "\uE00E"
+    sub "ူဝ်" "\uE00F"
+  }
+
+  # Block 2: single-character rules; every rule of the same character is
+  # mutually exclusive by its lookahead (safe in a parallel block).
+  parallel {
+    # Consonant characters (page 1): bare consonant before a vowel sign,
+    # medial or asat; intrinsic vowel a otherwise (Note 2).
+    sub { from "ၵ" to "k" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၵ" to "ka" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၶ" to "k’" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၶ" to "k’a" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "င" to "ng" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "င" to "nga" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၸ" to "ts" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၸ" to "tsa" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "သ" to "s" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "သ" to "sa" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၺ" to "ñ" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၺ" to "ña" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "တ" to "t" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "တ" to "ta" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ထ" to "t’" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ထ" to "t’a" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၼ" to "n" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၼ" to "na" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ပ" to "p" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ပ" to "pa" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၽ" to "p’" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၽ" to "p’a" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၾ" to "f" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ၾ" to "fa" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "မ" to "m" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "မ" to "ma" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ယ" to "y" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ယ" to "ya" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ရ" to "r" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ရ" to "ra" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "လ" to "l" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "လ" to "la" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ဝ" to "w" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ဝ" to "wa" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ႀ" to "th" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ႀ" to "tha" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ႁ" to "h" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ႁ" to "ha" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ဢ" to "" after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+    sub { from "ဢ" to "a" not_after any("ျြႂိီုူေဵွႃႄႅႆၢ်") }
+
+    # Vowel characters (page 2): context-dependent signs
+    sub { from "ိ" to "i" after any("ၵၶငၸသၺတထၼပၽၾမယရလဝႀႁဢ") + "်" }
+    sub { from "ိ" to "ay" not_after any("ၵၶငၸသၺတထၼပၽၾမယရလဝႀႁဢ") + "်" }
+    sub { from "ူ" to "o" after any("ၵၶငၸသၺတထၼပၽၾမယရလဝႀႁဢ") + "်" }
+    sub { from "ူ" to "u" not_after any("ၵၶငၸသၺတထၼပၽၾမယရလဝႀႁဢ") + "်" }
+
+    # Medials (consonant character combinations, page 2)
+    sub "ျ" "y"
+    sub "ြ" "r"
+    sub "ႂ" "w"
+
+    # Vowel characters (page 2), rows 11-16 and the remaining single signs
+    sub "ီ" "i"
+    sub "ေ" "e"
+    sub "ဵ" "e"
+    sub "ႄ" "ĕ"
+    sub "ႅ" "ĕ"
+    sub "ု" "u"
+    sub "ွ" "ŏ"
+    sub "ႃ" "ā"
+    sub "ၢ" "ā"
+    sub "ႆ" "ay"
+
+    # End-of-syllable mark (asat, U+103A): deletes once the final consonant
+    # has been romanized by its bare value.
+    sub "်" ""
+
+    # Numerals (page 4)
+    sub "႐" "0"
+    sub "႑" "1"
+    sub "႒" "2"
+    sub "႓" "3"
+    sub "႔" "4"
+    sub "႕" "5"
+    sub "႖" "6"
+    sub "႗" "7"
+    sub "႘" "8"
+    sub "႙" "9"
+
+    # Note 4: punctuation
+    sub "၊" ","
+    sub "။" "."
+  }
+
+  # Block 3: placeholders -> romanization
+  parallel {
+    sub "\uE001" "ü"
+    sub "\uE002" "ö"
+    sub "\uE003" "üy"
+    sub "\uE004" "öy"
+    sub "\uE005" "uy"
+    sub "\uE006" "öy"
+    sub "\uE007" "y"
+    sub "\uE008" "aü"
+    sub "\uE009" "āy"
+    sub "\uE00A" "āy"
+    sub "\uE00B" "ŏy"
+    sub "\uE00C" "ŏ"
+    sub "\uE00D" "ü"
+    sub "\uE00E" "ö"
+    sub "\uE00F" "o"
+  }
+}
+
+}
