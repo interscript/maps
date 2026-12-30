@@ -58,6 +58,99 @@ tests {
    "Пушкин Александр Сергеевич" ->  "Pushkin Aleksandr Sergeyevich"
    "Гоголь Николай Васильевич" ->  "Gogol Nikolay Vasilyevich"
    "Ломоносов Михаил Васильевич" ->  "Lomonosov Mikhail Vasilyevich"
+# Exhaustive per-row tests for odni-rus-Cyrl-Latn-2015, generated from the source
+# document's table.
+# Source: ICS 630-01 Annex K (ANNEX K - Russian_Personal_Names_FLTS
+# (U).pdf), p. 2 (letter table, Additional Rules and footnotes); held source
+# interscript-private-references/ics-630-01/ANNEX K -
+# Russian_Personal_Names_FLTS (U).pdf (sha256
+# 3b6f504cac351fc7a09b39a8bad47c9d54bc7c5be4e7a98bc717fcf6badc4fbb).
+# Extraction: annex text layer; every value cell cross-checked against the
+# rendered page image (200 dpi). The table gives each letter as an
+# uppercase/lowercase pair (e.g. "А а | a") with a single lowercase IC
+# Standard cell; transcribed as two rows per letter (upper -> capitalized
+# value, lower -> lowercase value; the annex and BGN/PCGN conventions use
+# uppercase and lowercase Roman letters as appropriate), 29 unambiguous
+# letters -> 58 rows. Conditional cell Ее "e, ye¹" tested in footnote-1
+# context frames: word-initial Е -> Ye / е -> ye, after vowel ае -> aye,
+# after consonant бе -> be (4 rows). Additional Rules examples (Irina
+# Ivanovna Nikitina; Nikolay Rimskiy-Korsakov) are covered by the map's
+# existing hand tests. Findings (map-vs-source, map untouched): 1. Ёё:
+# printed cell "e, ye²"; footnote 2 says the character ё is not a separate
+# alphabet character, the dieresis is generally not shown, and it should be
+# romanized per note 1 for e (initial Ye/ye, after vowel ...ye, else e); the
+# map (bgnpcgn-rus-Cyrl-Latn-1947 dependency) emits the dieresis: Ё -> Yë, ё
+# -> yë, БЁ -> BË, Бё -> Bë, аё -> ayë — rows excluded. 2. Ъъ and Ьь:
+# printed value cell "[not represented]" (instruction cell, no romanization
+# value; skipped from generated rows); the map renders Ь/ь as empty
+# (consistent with the cell) but renders Ъ/ъ as a literal double quote '"':
+# Ъ -> ", ъ -> ", подъезд -> pod"yezd, ъе -> "ye — the BGN/PCGN hard-sign
+# device is not printed in the Annex — finding. 3. (observation) ь/ь resolve
+# to empty, consistent with "[not represented]".
+# Provenance artifact: scripts/row-sources/odni-rus-Cyrl-Latn-2015.json (62 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "А" -> "A"
+  "а" -> "a"
+  "Б" -> "B"
+  "б" -> "b"
+  "В" -> "V"
+  "в" -> "v"
+  "Г" -> "G"
+  "г" -> "g"
+  "Д" -> "D"
+  "д" -> "d"
+  "Ж" -> "Zh"
+  "ж" -> "zh"
+  "З" -> "Z"
+  "з" -> "z"
+  "И" -> "I"
+  "и" -> "i"
+  "Й" -> "Y"
+  "й" -> "y"
+  "К" -> "K"
+  "к" -> "k"
+  "Л" -> "L"
+  "л" -> "l"
+  "М" -> "M"
+  "м" -> "m"
+  "Н" -> "N"
+  "н" -> "n"
+  "О" -> "O"
+  "о" -> "o"
+  "П" -> "P"
+  "п" -> "p"
+  "Р" -> "R"
+  "р" -> "r"
+  "С" -> "S"
+  "с" -> "s"
+  "Т" -> "T"
+  "т" -> "t"
+  "У" -> "U"
+  "у" -> "u"
+  "Ф" -> "F"
+  "ф" -> "f"
+  "Х" -> "Kh"
+  "х" -> "kh"
+  "Ц" -> "Ts"
+  "ц" -> "ts"
+  "Ч" -> "Ch"
+  "ч" -> "ch"
+  "Ш" -> "Sh"
+  "ш" -> "sh"
+  "Щ" -> "Shch"
+  "щ" -> "shch"
+  "Ы" -> "Y"
+  "ы" -> "y"
+  "Э" -> "E"
+  "э" -> "e"
+  "Ю" -> "Yu"
+  "ю" -> "yu"
+  "Я" -> "Ya"
+  "я" -> "ya"
+  "Е" -> "Ye"
+  "е" -> "ye"
+  "бе" -> "be"
+  "ае" -> "aye"
 }
 
 dependency "bgnpcgn-rus-Cyrl-Latn-1947" as cyrllatn

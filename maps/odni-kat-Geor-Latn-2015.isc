@@ -32,6 +32,51 @@ tests {
    "ედუარდ შევარდნაძე" ->  "eduard shevardnadze"
    "მიხეილ სააკაშვილი" ->  "mikheil saakashvili"
    "გიორგი მარგველაშვილი" ->  "giorgi margvelashvili"
+# Exhaustive per-row tests for odni-kat-Geor-Latn-2015, generated from the source
+# document's table.
+# Source: ICS 630-01 Annex E (ANNEX E - Georgian_Personal_Names_FLTS
+# (U).pdf), p. 2 (letter table); held source
+# interscript-private-references/ics-630-01/ANNEX E -
+# Georgian_Personal_Names_FLTS (U).pdf (sha256
+# 267f758f6cd23f526ae9b58f2975a67106a4b8c6d965b5bd633bedcf53856f9c).
+# Extraction: annex text layer; every value cell cross-checked against the
+# rendered page image (200 dpi). Two-column table read in document order
+# (left column ა..რ, right column ს..ჰ), 33 rows. 0 findings.
+# Provenance artifact: scripts/row-sources/odni-kat-Geor-Latn-2015.json (33 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "ა" -> "a"
+  "ბ" -> "b"
+  "გ" -> "g"
+  "დ" -> "d"
+  "ე" -> "e"
+  "ვ" -> "v"
+  "ზ" -> "z"
+  "თ" -> "t"
+  "ი" -> "i"
+  "კ" -> "k"
+  "ლ" -> "l"
+  "მ" -> "m"
+  "ნ" -> "n"
+  "ო" -> "o"
+  "პ" -> "p"
+  "ჟ" -> "zh"
+  "რ" -> "r"
+  "ს" -> "s"
+  "ტ" -> "t"
+  "უ" -> "u"
+  "ფ" -> "p"
+  "ქ" -> "k"
+  "ღ" -> "gh"
+  "ყ" -> "q"
+  "შ" -> "sh"
+  "ჩ" -> "ch"
+  "ც" -> "ts"
+  "ძ" -> "dz"
+  "წ" -> "ts"
+  "ჭ" -> "ch"
+  "ხ" -> "kh"
+  "ჯ" -> "j"
+  "ჰ" -> "h"
 }
 
 stage main {

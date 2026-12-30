@@ -63,6 +63,58 @@ tests {
    "ъ" ->  ""
    "шш" ->  "sh"
    "ччччч" ->  "ch"
+# Exhaustive per-row tests for odni-uzb-Cyrl-Latn-2015, generated from the source
+# document's table.
+# Source: ICS 630-01 Annex V (ANNEX V - Uzbek_Personal_Names_FLTS (U).pdf),
+# p. 2 (letter table); held source
+# interscript-private-references/ics-630-01/ANNEX V -
+# Uzbek_Personal_Names_FLTS (U).pdf (sha256
+# 33887aa35798c567d0b41564752d7f6dfe8b94b805acb35ea6e453363361461c).
+# Extraction: annex text layer; every value cell cross-checked against the
+# rendered page image (200 dpi). The table prints lowercase keys only (33
+# rows); uppercase keys and the extra Cyrillic letters the map carries are
+# not printed on this page. The value cells for е and э print the Latin
+# letter e; the text layer stores the lookalike Cyrillic е (U+0435) — values
+# transcribed from the printed image. General Notes: double digraphs as a
+# single digraph (шш -> sh, covered by the map's existing hand test); ъ and
+# ь are not transliterated (left out; the map encodes them as deletions,
+# covered by its existing hand test). Findings (map-vs-source, map
+# untouched): 1. ю: printed cell yu vs map value iu (map lowercase sub ю ->
+# iu; uppercase Ю -> Yu) — left untested. 2. я: printed cell ya vs map value
+# ia (map lowercase sub я -> ia; uppercase Я -> Ya) — left untested.
+# Provenance artifact: scripts/row-sources/odni-uzb-Cyrl-Latn-2015.json (31 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "а" -> "a"
+  "б" -> "b"
+  "в" -> "v"
+  "г" -> "g"
+  "ғ" -> "gh"
+  "д" -> "d"
+  "е" -> "e"
+  "ё" -> "yo"
+  "ж" -> "j"
+  "з" -> "z"
+  "и" -> "i"
+  "й" -> "y"
+  "к" -> "k"
+  "қ" -> "q"
+  "л" -> "l"
+  "м" -> "m"
+  "н" -> "n"
+  "о" -> "o"
+  "п" -> "p"
+  "р" -> "r"
+  "с" -> "s"
+  "т" -> "t"
+  "у" -> "u"
+  "ў" -> "o"
+  "ф" -> "f"
+  "х" -> "kh"
+  "ҳ" -> "h"
+  "ц" -> "ts"
+  "ч" -> "ch"
+  "ш" -> "sh"
+  "э" -> "e"
 }
 
 stage main {
