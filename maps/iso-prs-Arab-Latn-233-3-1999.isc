@@ -89,6 +89,163 @@ tests {
    "رأس" ->  "râ’s"
    "سؤال" ->  "sv’âl"
    "مسئلة" ->  "msy’lh"
+# Exhaustive per-row tests for iso-prs-Arab-Latn-233-3-1999, generated from the source
+# document's table.
+# Source: ISO 233-3:1999(E), Information and documentation — Transliteration
+# of Arabic characters into Latin characters — Part 3: Persian language —
+# Simplified transliteration, First edition 1999-01-15, 16 pp. (ISO
+# copyright office, printed in Switzerland). Fetched 2026-12-30 from the
+# Internet Archive Wayback Machine snapshot 20200920064754 of the map's
+# declared URL
+# (http://www.freeprotocols.org/content/republished/doc.public/standards/communication/iso/iso-233/iso-233-3.pdf),
+# https://web.archive.org/web/20200920064754if_/http://www.freeprotocols.org/content/republished/doc.public/standards/communication/iso/iso-233/iso-233-3.pdf
+# (sha256 d081d5126bb986d4b3aeced36162e7e57a40106273d3b823330995c7a6bb51d9;
+# 16 pp., page 4 of the file is blank). The held ISO 233-3:2026 (third
+# edition, 2026-08; interscript-private-references/iso/ISO-233-3-2026.pdf)
+# is a different, expanded standard (strict and modified transliteration
+# levels, supersedes the 2023 second edition) and is not the source of this
+# 1999 map. Extraction: the PDF's Persian characters use legacy Type 3/Type
+# 5/7/8/9 fonts whose text layer is mojibake, so every Persian character and
+# its harakat was read from rendered page images (PyMuPDF 150-1600 dpi) and
+# identified by glyph shape using the standard's own Annex B (Tables
+# B.1-B.5, ISO 10646-1 hex identifiers); the Latin transliteration cells
+# were read from the text layer and cross-checked at 1200 dpi (the underline
+# diacritics are PDF vector drawings, not text). Printed Persian characters:
+# Table 1 rows 3, 7, 14, 25, 26, 32 print the Persian letter shapes پ
+# (067E), چ (0686), ژ (0698), ک (06A9), گ (06AF), ی (06CC); Annex B.1 gives
+# the Arabic-reference hex 0643 for row 25 and 064A for row 32 (its note
+# explains that the parenthetical hex identifiers are the corresponding
+# Arabic characters in ISO 10646-1, given for reference). The isolated ain
+# cell (Table 1 row 21) and hamza cell (Table 4 row 1) print the quote mark
+# over a low line, the rendering of ISO 5426 3/0 (Ayn) and 3/1 (Alif/Hamzah)
+# cited in Annex D; the base quote characters are ‘ (U+2018) and ’ (U+2019)
+# and the Table 4 example words print the plain ’.
+# Testing frames. Table 1 — Consonants: each printed Persian character
+# alone. Table 2 — Vowels: each printed vowel character alone, plus the 8
+# printed example words (4 rows x with vowel signs / without vowel signs)
+# transcribed in logical order (e.g. آذَر 0622 0630 064E 0631, آذر 0622 0630
+# 0631, سَم 0633 064E 0645, سم 0633 0645, پُر 067E 064F 0631, پر 067E 0631,
+# پِدَر 067E 0650 062F 064E 0631, پدر 067E 062F 0631). Table 3 —
+# Conventional signs: tanvin row 1 (fathatan ً 064B) -> double acute ´´
+# (U+00B4 U+00B4) with its two printed example words مَثَلاً and مثلاً
+# (tanvin after the alif, the order the printed transliteration
+# masalâ´´/mslâ´´ requires); the tashdid row's printed transliteration is
+# the description "underlined double consonant" (not a literal value; its
+# example words are transcribed); the other two tanvin forms (dammatan 064C,
+# kasratan 064D; the print says "omitted") have an empty romanization and
+# are not transcribed. Table 4 — Different forms of hamzeh: the 4 printed
+# characters and the 4 printed example words (جزء, رأس, سؤال, مسئله). Table
+# 5 — Punctuation marks: the 4 printed characters (، 060C; ؛ 061B; ؟ 061F; .
+# 002E). Annex A (positional forms), Annex B (character names and hex
+# identifiers), Annex C (general principles) and Annex D (diacritical-sign
+# codes) carry no romanization rows.
+# The installed interscript runtime (interscript 3.9.6 Ruby gem, native
+# engine; NFC-composed output) classified every candidate row; every
+# generated row's value is the printed value, verified byte-identical at
+# runtime on both the NativeEngine and the Regexp interpreter.
+# Findings (map-vs-source; transcribed rows EXCLUDED from the generated
+# tests, never forced green; 0 rules changed):
+# 1. UNDERLINE DIACRITIC CODEPOINT (Table 1 rows 5 ث, 9 خ, 11 ذ; Table 2
+# example آذَر/آذر; Table 3 example مَثَلاً/مثلاً; 7 rows): Annex D Table
+# D.1 assigns rows 5, 9, 11 the ISO 5426 code 5/8 Underline, whose ISO
+# 5426-to-UCS mapping is U+0332 COMBINING LOW LINE; the map emits U+0331
+# COMBINING MACRON BELOW: runtime ث -> s̱ (0073 0331), خ -> ḵ (006B 0331),
+# ذ -> ẕ (007A 0331), آذَر -> âẕar, آذر -> âẕr, مَثَلاً -> mas̱alâ´´,
+# مثلاً -> ms̱lâ´´ (all U+0331). The printed cells and examples show the low
+# line (U+0332).
+# 2. غ (Table 1 row 22): the print gives ġ (g with dot above; Annex D code
+# 4/7 Dot above = U+0307, NFC U+0121); the map emits gh (0067 0068). 1 row
+# excluded.
+# 3. ی (Table 1 row 32): the printed character is the Farsi yeh ی (U+06CC,
+# glyph without dots below); Annex B.1 row 32 gives the Arabic yeh 064A. The
+# map has no rule for U+06CC (runtime leaves ی unchanged, 06CC) and maps the
+# Annex B.1 Arabic yeh 064A -> y and alef maksura 0649 -> y. 1 row excluded.
+# 4. ِ (Table 2 row 4, printed e): the map's kasra boundary rule turns a
+# word-final kasra into "-e": runtime ِ alone -> "-e" (002D 0065); inside a
+# word the printed examples pass (پِدَر -> pedar). 1 row excluded.
+# 5. TASHDID (Table 3 row 1, printed transliteration "underlined double
+# consonant", example words ب with fatha + چ with shadda and kasra + ه ->
+# baččeh and چ with shadda + ه -> bččh, the čč underlined; 2 example rows):
+# the map has no shadda doubling (its shadda sub rules sit in the same
+# parallel block as the single-letter rules and never fire): runtime بَچّه
+# -> bacّeh (0062 0061 0063 0651 0065 0068: U+0651 leaks and چ gives c, not
+# č), بچّه -> bcّh; standalone ّ -> ّ unchanged. The tashdid row itself has
+# no literal transliteration value; the 2 example rows are excluded.
+# 6. TANVIN rows 2 and 3 (the printed "omitted" forms ٌ 064C and ٍ 064D):
+# the print says omitted (empty romanization); the map emits "" for both
+# (matching); recorded as an observation, not transcribed because
+# gen-row-tests rejects an empty "to".
+# Observations (map agrees with the printed cell; internal inconsistencies
+# of the 1999 print recorded): Annex D Table D.1 assigns the 4/15 Hacek
+# diacritic (caron, U+030C) to Table 1 rows 7, 14, 16 and 5/6 Dot below
+# (U+0323) to rows 8, 17, 18, 19, 20, but the printed Table 1 cells show
+# plain c (row 7 چ), plain z (row 14 ژ), plain z (row 20 ظ) and row 18 ض as
+# z with dot ABOVE (ż, U+017C) rather than below; row 16 prints š (caron,
+# U+0161), rows 8/17/19 print ḥ/ṣ/ṭ, row 1 prints â (Annex D's "Table 2 —
+# Vowels: No.1 -> 4/5" macron note conflicts with the printed â U+00E2 of
+# both Table 1 row 1 and Table 2 row 1). The map follows the printed cells
+# (c, z, z, ż, â, š) and the generated rows transcribe those printed cells;
+# the Annex D diacritic table is not consistent with them.
+# Bookkeeping: Table 1 = 32 printed rows -> 27 generated + 5 findings; Table
+# 2 = 4 vowel rows (3 generated + 1 finding) + 8 printed example words (6
+# generated + 2 findings); Table 3 = 1 generated tanvin row + 4 printed
+# example words (all 4 findings; the tashdid row has no literal value; 2
+# omitted tanvin forms not transcribed); Table 4 = 4 characters + 4 example
+# words = 8 generated; Table 5 = 4 generated. Total 27 + 3 + 6 + 1 + 8 + 4 =
+# 49 generated rows; 12 excluded finding candidates; 0 duplicates.
+# Regenerating via scripts/gen-row-tests.mjs from this artifact reproduces
+# the embedded block byte-for-byte.
+# Provenance artifact: scripts/row-sources/iso-prs-Arab-Latn-233-3-1999.json (49 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "ا" -> "â"
+  "ب" -> "b"
+  "پ" -> "p"
+  "ت" -> "t"
+  "ج" -> "j"
+  "چ" -> "c"
+  "ح" -> "ḥ"
+  "د" -> "d"
+  "ر" -> "r"
+  "ز" -> "z"
+  "ژ" -> "z"
+  "س" -> "s"
+  "ش" -> "š"
+  "ص" -> "ṣ"
+  "ض" -> "ż"
+  "ط" -> "ṭ"
+  "ظ" -> "z"
+  "ع" -> "‘"
+  "ف" -> "f"
+  "ق" -> "q"
+  "ک" -> "k"
+  "گ" -> "g"
+  "ل" -> "l"
+  "م" -> "m"
+  "ن" -> "n"
+  "و" -> "v"
+  "ه" -> "h"
+  "آ" -> "â"
+  "َ" -> "a"
+  "ُ" -> "o"
+  "سَم" -> "sam"
+  "سم" -> "sm"
+  "پُر" -> "por"
+  "پر" -> "pr"
+  "پِدَر" -> "pedar"
+  "پدر" -> "pdr"
+  "ً" -> "´´"
+  "ء" -> "’"
+  "أ" -> "â’"
+  "ؤ" -> "v’"
+  "ئ" -> "y’"
+  "جزء" -> "jz’"
+  "رأس" -> "râ’s"
+  "سؤال" -> "sv’âl"
+  "مسئله" -> "msy’lh"
+  "،" -> ","
+  "؛" -> ";"
+  "؟" -> "?"
+  "." -> "."
 }
 
 stage main {
