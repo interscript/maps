@@ -6,10 +6,11 @@ Name -> code transcription: table names resolved to ISO 639 codes;
 each gap encoding must re-verify against the table document itself
 (refs/alalc/1997 + loc.gov) before encoding.
 
-Encoded tables: 67  |  GAP tables: 11  |
-corpus alalc maps: 93 (several tables carry multiple
+Encoded tables: 73  |  GAP tables: 5  |
+corpus alalc maps: 102 (several tables carry multiple
 script/year variants; some tables span multiple codes).
-Of the 11 gap tables, 8 have no map, Inuktitut and Syriac are
+Of the 5 gap tables, 2 have no map (Mandekan languages in N'ko
+script; Tod-Oirat-Old Kalmyk), Inuktitut and Syriac are
 covered by non-ALA-LC maps, and Non-Slavic Languages is a
 collective table. The 92 ALA-LC guide PDFs are held in the
 private-references collection (alalc/alalc-<lang>.pdf); the public
@@ -17,6 +18,7 @@ collection holds one table document, alalc/1997/mongolia.pdf.
 
 == Encoded
 
+* ADLaM Script Fula Language -> alalc-ful-Adlm-Latn-2023
 * Amharic -> alalc-amh-Ethi-Latn-1997, alalc-amh-Ethi-Latn-2011
 * Arabic -> alalc-ara-Arab-Latn-1997
 * Armenian -> alalc-hye-Armn-Latn-2022
@@ -38,12 +40,14 @@ collection holds one table document, alalc/1997/mongolia.pdf.
 * Georgian -> alalc-kat-Geok-Latn-1997, alalc-kat-Geok-Latn-2011, alalc-kat-Geor-Latn-1997, alalc-kat-Geor-Latn-2011
 * Greek -> alalc-ell-Grek-Latn-1997, alalc-ell-Grek-Latn-2010
 * Gujarati -> alalc-guj-Gujr-Latn-1997, alalc-guj-Gujr-Latn-2011
+* Hebrew and Yiddish -> alalc-heb-Hebr-Latn-2011, alalc-yid-Hebr-Latn-2011
 * Hindi -> alalc-hin-Deva-Latn-1997, alalc-hin-Deva-Latn-2011
 * Japanese -> alalc-jpn-Hrkt-Latn-2022
 * Javanese, Sundanese, and Madurese -> alalc-jav-Java-Latn-2012
 * Jawi-Pegon -> alalc-jav-Arab-Latn-2012
 * Judeo-Arabic -> alalc-jba-Hebr-Latn-2011
 * Kannada -> alalc-kan-Kana-Latn-1997, alalc-kan-Kana-Latn-2011
+* Kashmiri -> alalc-kas-Arab-Latn-2012
 * Kazakh (in Arabic script) -> alalc-kaz-Arab-Latn-2012
 * Khmer -> alalc-khm-Khmr-Latn-2013
 * Korean -> alalc-kor-Hang-Latn-1997
@@ -59,6 +63,7 @@ collection holds one table document, alalc/1997/mongolia.pdf.
 * Manipuri, Modern (Meitei script) -> alalc-mni-Mtei-Latn-2022
 * Marathi -> alalc-mar-Deva-Latn-1997, alalc-mar-Deva-Latn-2011
 * Mongolian -> alalc-mon-Cyrl-Latn-1997
+* Moplah -> alalc-mop-Arab-Latn-2012
 * Moroccan Tamazight -> alalc-zgh-Tfng-Latn-2012
 * Odia (Oriya) -> alalc-ori-Orya-Latn-1997, alalc-ori-Orya-Latn-2011
 * Ottoman Turkish -> alalc-ota-Arab-Latn-1997
@@ -66,6 +71,7 @@ collection holds one table document, alalc/1997/mongolia.pdf.
 * Panjabi -> alalc-pan-Guru-Latn-1997, alalc-pan-Guru-Latn-2011
 * Persian -> alalc-fas-Arab-Latn-1997
 * Pushto -> alalc-pus-Arab-Latn-2013
+* Romanian (in Cyrillic script) -> alalc-ron-Cyrl-Latn-2014
 * Russian -> alalc-rus-Cyrl-Latn-1997, alalc-rus-Cyrl-Latn-2012
 * Rusyn, Carpatho-Rusyn -> alalc-rue-Cyrl-Latn-2013
 * Sanskrit and Prakrit -> alalc-pra-Deva-Latn-2012, alalc-san-Deva-Latn-2012
@@ -83,21 +89,16 @@ collection holds one table document, alalc/1997/mongolia.pdf.
 * Uighur -> alalc-uig-Arab-Latn-2015
 * Ukrainian -> alalc-ukr-Cyrl-Latn-1997, alalc-ukr-Cyrl-Latn-2011
 * Urdu -> alalc-urd-Arab-Latn-2013
+* Uzbek -> alalc-uzb-Arab-Latn-2017-1920s, alalc-uzb-Arab-Latn-2017-afghanistan, alalc-uzb-Cyrl-Latn-2017
 * Vai -> alalc-vai-Vaii-Latn-2010
 
 == GAP tables (official tables with no corpus encoding)
 
-* ADLaM Script Fula Language -> ful, ff
-* Hebrew and Yiddish -> heb, yid
 * Inuktitut -> iku (covered by bgnpcgn-iu-Cans-Latn-2013, a non-ALA-LC map)
-* Kashmiri -> kas
 * Mandekan languages (in N'ko script) -> man
-* Moplah -> mop
 * Non-Slavic Languages (in Cyrillic Script) -> meta (collective table: language-specific rules, no single romanization)
-* Romanian (in Cyrillic script) -> ron
 * Syriac -> syr (covered by bgnpcgn-syc-Syrc-Latn-2011, a non-ALA-LC map)
 * Tod-Oirat-Old Kalmyk -> xal
-* Uzbek -> uzb
 
 Each gap row without a map is an encoding work item: transcribe the
 ALA-LC table document in full, encode as `alalc-<code>-<Src>-Latn-<year>`,

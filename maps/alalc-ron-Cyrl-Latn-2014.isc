@@ -1,0 +1,598 @@
+system "ALA-LC:ron-Cyrl:Latn:2014" {
+
+metadata {
+  authority_id alalc
+  id 2014
+  language iso-639-2:ron
+  source_script Cyrl
+  destination_script Latn
+  name "Romanian (in Cyrillic) Romanization Table (2014)"
+  url https://www.loc.gov/catdir/cpso/romanization/romanian.pdf
+  creation_date 2014
+  confirmation_date 2014-05-02
+  description {    ALA-LC Romanian (in Cyrillic) Romanization Table, 2014
+    (PDF metadata: Approved by CC:DA 2014-05-02; the PDF carries no
+    in-document version year). Two letter tables (upper and lower case)
+    for Romanian written in the Cyrillic alphabet or in a mixture of
+    Cyrillic and roman letters before the official adoption of the roman
+    alphabet in the 1860s, with four notes and printed examples.
+    Transcribed from the loc.gov document's complete text layer and
+    rendered pages.
+  }
+
+  notes {
+    note "Note 1. This table is used for Romanian written in the Cyrillic
+    alphabet or in a mixture of Cyrillic and roman letters before the
+    official adoption of the roman alphabet in the 1860s. For Moldovan
+    (Moldavian) written in the Cyrillic alphabet (1924-1932, 1938-1989),
+    see Non-Slavic Languages (in Cyrillic Script)."
+
+    note "Note 2. When I or i appears in text written in a mixture of
+    Cyrillic and roman letters, consider it to be a roman letter. The
+    map leaves Latin letters untouched; Cyrillic І/Ї map to Ī/ī."
+
+    note "Note 3. In addition to Й, the letters Ю and Ꙋ can appear with a
+    breve. Other diacritical marks are omitted in romanization. The map
+    deletes combining diacritical marks U+0300-U+0305 and
+    U+0307-U+036F and Cyrillic marks U+0483-U+0489; the breve U+0306 is
+    kept (ю + breve -> iu + U+0306, as printed in Tīmoṫeiŭ). The Latin
+    ou letter of the mixed-script examples (ȣ, U+0223) renders u, and ȣ
+    + breve renders ŭ (U+016D), as printed in Tractatŭ, vechĭŭ and noŭ."
+
+    note "Note 4. Abbreviations: Дм҃незеꙋ D[u]mnezeu; Єѵ͠глїе
+    Ev̇[an]gh[e]līe. The bracketed expansions are supplied by the
+    cataloger and are not implemented; the abbreviation marks (titlo
+    U+0483, pokrytie U+0487, double inverted breve U+0360) are omitted
+    per note 3."
+
+    note "Letters (upper / lower): А A; Б B; В V; Г G, Gh (before e, i);
+    Д D; Є, Е E; Ж J; Ѕ Ż; З Z; И I; Й Ĭ; І, Ї Ī (see note 2); К C, Ch
+    (before e, i); Л L; М M; Н N; Ѻ, О O; П P; Р R; С S; Т T; Ѹ, ОУ, Ꙋ,
+    У U; Ф F; Х H; Ѡ Ō; Щ Șt; Ц Ț; Ч Ċ, Ċe (before a), Ċi (before o, u,
+    and consonants); Ш Ș; Ъ Ă; Ы Y; Ь ʹ; Ѣ Ea; Ю Iu; Ꙗ, ІА Ia; Ѥ, ІЕ
+    Ie; Ѧ Ĭa; Ѫ Â (medial), Î (final); Ѯ X; Ѱ Ps; Ѳ Ṫ; Ѵ Ẏ; Ꙟ Î (before
+    m or n), Îm (before b or p), În (elsewhere); Џ Ġ, Ġe (before a), Ġi
+    (before o, u). The lower-case column mirrors the upper-case values
+    in lower case."
+
+    note "Context rules: Г/К take Gh/Ch before a following letter whose
+    romanization starts with e or i (Е/Є, И, І/Ї, Й, Ю, Ѣ, Ꙗ, Ѥ, Ѧ, and
+    the mixed-script Latin e/i/ĭ; the printed example к + ĭ -> ch in
+    vechĭŭ confirms the Latin-i context); Ч/Џ take Ċe/Ġe before a and
+    Ċi/Ġi before o, u (plus consonants for Ч); Ѫ/ѫ are Î/î word-finally
+    and Â/â elsewhere; Ꙟ/ꙟ are Î/î before м/н, Îm/îm before б/п, and
+    În/în elsewhere."
+
+    note "Source anomalies recorded, not corrected: the lower-case column
+    prints the upper-case glyph for Ы, Ь, Ѣ, Ю, Ѧ, Ѫ, Ѯ, Ѱ, Ѳ, Ѵ and Џ
+    (and the upper-case Ѥ in the Ie row); the map reads the lower-case
+    letters ы, ь, ѣ, ю, ѧ, ѫ, ѯ, ѱ, ѳ, ѵ, џ and ѥ. The lower-case Ia
+    cell prints only ꙗ (omitting the lowercase spelling іа of the printed
+    upper-case ІА); the lower-case Ie cell prints only Ѥ (omitting ѥ and
+    іе); the upper Ѹ/ОУ/Ꙋ/У row has four spellings while the lower cell
+    prints ѹ, оу, ꙋ (omitting у). Those mechanical lower-case counterparts
+    are encoded and noted here."
+
+    note "The Ѵ row prints Ẏ in the upper-case cell and two readings in
+    the lower-case cell, ẏ (as vowel) and v̇ (as consonant). The map
+    renders ẏ (the first printed option) for both cases; the consonant
+    reading v̇ is lexical (the printed example Паѵель -> Pav̇elʹ uses it,
+    so the map renders Paẏelʹ)."
+
+    note "Example anomalies recorded, not corrected: the example word
+    чeлȣĭ is printed celuĭ (plain c, while the Ч row gives Ċ/ċ and the
+    other examples print Greċea, ċeriurĭ, înțelepċiune); the map renders
+    ċeluĭ. The uppercase source word IСТОРIЕА-СВꙞНТЪ is printed
+    romanized lower-case istoriea-svîntă although the table maps upper
+    case to upper case; the map renders ISTORIEA-SVÎNTĂ. The examples
+    are transcribed as printed; the printed 'Pav̇elʹ' (consonant ѵ) is
+    the example for v̇ noted above."
+
+    note "The first printed example sentence spans two lines with the
+    columns line-broken at different words: the Cyrillic reads Картѣ
+    ꙟтѫѧ а сфѫнтꙋлꙋй апостоль / Паѵель кътръ Тімоѳею̆ and the
+    romanization reads Cartea întâĭa a sfântuluĭ apostolʹ Pav̇elʹ /
+    cătră Tīmoṫeiŭ; the map tests the matching fragments."
+  }
+}
+
+tests {
+   "А" ->  "A"
+   "а" ->  "a"
+   "Б" ->  "B"
+   "б" ->  "b"
+   "В" ->  "V"
+   "в" ->  "v"
+   "Г" ->  "G"
+   "г" ->  "g"
+   "Д" ->  "D"
+   "д" ->  "d"
+   "Є" ->  "E"
+   "є" ->  "e"
+   "Е" ->  "E"
+   "е" ->  "e"
+   "Ж" ->  "J"
+   "ж" ->  "j"
+   "Ѕ" ->  "Ż"
+   "ѕ" ->  "ż"
+   "З" ->  "Z"
+   "з" ->  "z"
+   "И" ->  "I"
+   "и" ->  "i"
+   "Й" ->  "Ĭ"
+   "й" ->  "ĭ"
+   "І" ->  "Ī"
+   "і" ->  "ī"
+   "Ї" ->  "Ī"
+   "ї" ->  "ī"
+   "К" ->  "C"
+   "к" ->  "c"
+   "Л" ->  "L"
+   "л" ->  "l"
+   "М" ->  "M"
+   "м" ->  "m"
+   "Н" ->  "N"
+   "н" ->  "n"
+   "Ѻ" ->  "O"
+   "ѻ" ->  "o"
+   "О" ->  "O"
+   "о" ->  "o"
+   "П" ->  "P"
+   "п" ->  "p"
+   "Р" ->  "R"
+   "р" ->  "r"
+   "С" ->  "S"
+   "с" ->  "s"
+   "Т" ->  "T"
+   "т" ->  "t"
+   "Ѹ" ->  "U"
+   "ѹ" ->  "u"
+   "У" ->  "U"
+   "у" ->  "u"
+   "Ф" ->  "F"
+   "ф" ->  "f"
+   "Х" ->  "H"
+   "х" ->  "h"
+   "Ѡ" ->  "Ō"
+   "ѡ" ->  "ō"
+   "Щ" ->  "Șt"
+   "щ" ->  "șt"
+   "Ц" ->  "Ț"
+   "ц" ->  "ț"
+   "Ч" ->  "Ċ"
+   "ч" ->  "ċ"
+   "Ш" ->  "Ș"
+   "ш" ->  "ș"
+   "Ъ" ->  "Ă"
+   "ъ" ->  "ă"
+   "Ы" ->  "Y"
+   "ы" ->  "y"
+   "Ь" ->  "ʹ"
+   "ь" ->  "ʹ"
+   "Ѣ" ->  "Ea"
+   "ѣ" ->  "ea"
+   "Ю" ->  "Iu"
+   "ю" ->  "iu"
+   "Ꙗ" ->  "Ia"
+   "ꙗ" ->  "ia"
+   "Ѥ" ->  "Ie"
+   "ѥ" ->  "ie"
+   "Ѧ" ->  "Ĭa"
+   "ѧ" ->  "ĭa"
+  # medial before а
+   "Ѫа" ->  "Âa"
+  # final (word-final)
+   "аѪ" ->  "aÎ"
+  # medial before а
+   "ѫа" ->  "âa"
+  # final (word-final)
+   "аѫ" ->  "aî"
+   "Ѯ" ->  "X"
+   "ѯ" ->  "x"
+   "Ѱ" ->  "Ps"
+   "ѱ" ->  "ps"
+   "Ѳ" ->  "Ṫ"
+   "ѳ" ->  "ṫ"
+   "Ѵ" ->  "Ẏ"
+   "ѵ" ->  "ẏ"
+   "Ꙟ" ->  "În"
+   "ꙟ" ->  "în"
+   "Џ" ->  "Ġ"
+   "џ" ->  "ġ"
+  # upper spelling in the Ѹ/ОУ/Ꙋ/У row
+   "ОУ" ->  "U"
+  # lower spelling in the same row
+   "оу" ->  "u"
+   "Ꙋ" ->  "U"
+   "ꙋ" ->  "u"
+  # upper spelling in the Ꙗ/ІА row
+   "ІА" ->  "Ia"
+  # lower counterpart of the printed lower spelling (only ꙗ is printed)
+   "іа" ->  "ia"
+  # upper spelling in the Ѥ/ІЕ row
+   "ІЕ" ->  "Ie"
+  # lower counterpart of the printed upper spelling ІЕ
+   "іе" ->  "ie"
+   "Га" ->  "Ga"
+  # before e
+   "Ге" ->  "Ghe"
+  # before i
+   "Ги" ->  "Ghi"
+  # before І (ī)
+   "Гі" ->  "Ghī"
+  # before Є
+   "Гє" ->  "Ghe"
+  # before Ѣ (Ea)
+   "Гѣ" ->  "Ghea"
+  # before Ю (Iu)
+   "Гю" ->  "Ghiu"
+  # before consonant
+   "Гр" ->  "Gr"
+   "га" ->  "ga"
+   "ге" ->  "ghe"
+   "ги" ->  "ghi"
+   "Ка" ->  "Ca"
+  # before e
+   "Ке" ->  "Che"
+  # before i
+   "Ки" ->  "Chi"
+  # before І
+   "Кі" ->  "Chī"
+   "Кє" ->  "Che"
+   "Кѣ" ->  "Chea"
+   "Кю" ->  "Chiu"
+   "Кр" ->  "Cr"
+   "ка" ->  "ca"
+   "ке" ->  "che"
+   "ки" ->  "chi"
+  # before a
+   "Ча" ->  "Ċea"
+  # before o
+   "Чо" ->  "Ċio"
+  # before u
+   "Чу" ->  "Ċiu"
+  # before consonant к (reads c)
+   "Чк" ->  "Ċic"
+  # before e (default Ċ)
+   "Че" ->  "Ċe"
+  # before i (default Ċ)
+   "Чи" ->  "Ċi"
+  # word-final
+   "Ч" ->  "Ċ"
+   "ча" ->  "ċea"
+   "чо" ->  "ċio"
+   "чу" ->  "ċiu"
+   "чк" ->  "ċic"
+   "че" ->  "ċe"
+   "чи" ->  "ċi"
+   "ч" ->  "ċ"
+  # before a
+   "Џа" ->  "Ġea"
+  # before o
+   "Џо" ->  "Ġio"
+  # before u
+   "Џу" ->  "Ġiu"
+  # before Ю is not one of the listed contexts (default Ġ)
+   "Џю" ->  "Ġiu"
+  # before consonant: the Ġ row has no consonant clause (default Ġ, к reads c)
+   "Џк" ->  "Ġc"
+   "џа" ->  "ġea"
+   "џо" ->  "ġio"
+   "џу" ->  "ġiu"
+   "џю" ->  "ġiu"
+   "џ" ->  "ġ"
+  # medial
+   "Ѫа" ->  "Âa"
+  # medial
+   "ѫа" ->  "âa"
+  # final (word-final)
+   "аѪ" ->  "aÎ"
+  # final (word-final)
+   "аѫ" ->  "aî"
+  # boundary on both sides: final
+   "Ѫ" ->  "Î"
+  # before м (m/n): Î + м -> n
+   "Ꙟм" ->  "Îm"
+  # before М -> Î + M
+   "ꙞМ" ->  "ÎM"
+  # before н -> î + n
+   "ꙟн" ->  "în"
+  # before б (b/p): Îm + b
+   "Ꙟб" ->  "Îmb"
+   "Ꙟп" ->  "Împ"
+   "ꙟб" ->  "îmb"
+   "ꙟп" ->  "împ"
+  # elsewhere (word-final)
+   "Ꙟ" ->  "În"
+   "ꙟ" ->  "în"
+  # before non-m/n/b/p (space): În
+   "Ꙟ Б" ->  "În B"
+  # acute omitted
+   "Та́тъль" ->  "Tatălʹ"
+  # acute omitted
+   "но́стрꙋ" ->  "nostru"
+  # circumflex omitted
+   "є̂щй" ->  "eștĭ"
+  # diaeresis omitted; ѵ as vowel ẏ
+   "тѵ̈парюл" ->  "tẏpariul"
+  # dot above omitted; ѵ ẏ; і ī; ѧ ĭa
+   "тѵпографі̇ѧ" ->  "tẏpografīĭa"
+  # pokrytie omitted
+   "Ѹ҇ниверситъцй" ->  "Universitățĭ"
+  # breve on ю retained as combining breve
+   "Тімоѳею̆" ->  "Tīmoṫeiŭ"
+  # Latin ȣ in the mixed-script examples
+   "ȣ" ->  "u"
+  # ȣ + breve -> precomposed ŭ (Tractatŭ, vechĭŭ, noŭ)
+   "ȣ̆" ->  "ŭ"
+  # mixed script: к before Latin ĭ -> ch
+   "вeкĭȣ̆" ->  "vechĭŭ"
+  # mixed script: Latin i is a roman letter
+   "тiпарюл" ->  "tipariul"
+  # printed example line 1 (p. 2); the printed line continues with Pav̇elʹ from Паѵель
+   "Картѣ ꙟтѫѧ а сфѫнтꙋлꙋй апостоль" ->  "Cartea întâĭa a sfântuluĭ apostolʹ"
+  # printed example line 2 (p. 2)
+   "кътръ Тімоѳею̆" ->  "cătră Tīmoṫeiŭ"
+  # printed example (p. 2)
+   "Та́тъль но́стрꙋ, ка́реле є̂щй ꙟ че́рюрй" ->  "Tatălʹ nostru, carele eștĭ în ċeriurĭ"
+  # printed example (p. 3)
+   "Ꙟпа́къте кꙋ пърѫ́шꙋль тъꙋ дегра́бь" ->  "Împacăte cu părâșulʹ tău degrabʹ"
+  # printed example (p. 3)
+   "Ꙟ Санктпетербꙋргь : Ꙟ тѵпографі̇ѧ лꙋй Ник. Греча" ->  "În Sanctpeterburgʹ : În tẏpografīĭa luĭ Nic. Greċea"
+  # printed example line 1 (p. 3)
+   "Ꙟн Бꙋда : Кꙋ тѵ̈парюл Кръещїй" ->  "În Buda : Cu tẏpariul Crăeștīĭ"
+  # printed example line 2 continuation (p. 3)
+   "Ѹ҇ниверситъцй" ->  "Universitățĭ"
+  # printed example (p. 3)
+   "Бȣкȣрещĭ : Кȣ тiпарюл Колеџюлȣĭ Nацiоnал" ->  "Bucureștĭ : Cu tipariul Coleġiuluĭ Național"
+  # printed example (p. 3)
+   "Тракtаtȣ̆ de moрaлъ прaкtiкъ" ->  "Tractatŭ de morală practică"
+  # printed example (p. 3)
+   "Desпре înцелепчiȣne шi шtiinцъ" ->  "Despre înțelepċiune și știință"
+  # printed example (p. 3)
+   "Dрепtаtеа еstе îmпъръtеаsа вiрtȣцiлор" ->  "Dreptatea este împărăteasa virtuților"
+  # printed example fragment (p. 3)
+   "Прeскȣртаре" ->  "Prescurtare"
+  # printed example fragment (p. 3)
+   "teсtamentȣлȣĭ" ->  "testamentuluĭ"
+  # printed example fragment (p. 3)
+   "noȣ̆" ->  "noŭ"
+  # Printed example anomalies (recorded, not active tests):
+  # Паѵель -> Pav̇elʹ (ѵ as consonant v̇; the map renders Paẏelʹ)
+  # IСТОРIЕА-СВꙞНТЪ -> istoriea-svîntă (uppercase source printed
+  #   lower-case; the map renders ISTORIEA-SVÎNTĂ)
+  # чeлȣĭ -> celuĭ (printed without the dot; the map renders ċeluĭ)
+}
+
+stage main {
+  # Note 3: other diacritical marks are omitted in romanization
+  # (the breve U+0306 is kept).
+  parallel {
+    sub {
+      from any("\u0300".."\u0305")
+      to ""
+    }
+    sub {
+      from any("\u0307".."\u036F")
+      to ""
+    }
+    sub {
+      from any("\u0483".."\u0489")
+      to ""
+    }
+  }
+
+  # Positional rules (after the following letter; final = word-final).
+  sub {
+    from "Г"
+    to "Gh"
+    after any("ЕеЄєИиІіЇїЙйЮюѢѣꙖꙗѤѥѦѧeEiIĭĬ")
+  }
+  sub {
+    from "г"
+    to "gh"
+    after any("ЕеЄєИиІіЇїЙйЮюѢѣꙖꙗѤѥѦѧeEiIĭĬ")
+  }
+  sub {
+    from "К"
+    to "Ch"
+    after any("ЕеЄєИиІіЇїЙйЮюѢѣꙖꙗѤѥѦѧeEiIĭĬ")
+  }
+  sub {
+    from "к"
+    to "ch"
+    after any("ЕеЄєИиІіЇїЙйЮюѢѣꙖꙗѤѥѦѧeEiIĭĬ")
+  }
+  sub {
+    from "Ч"
+    to "Ċe"
+    after any("АаaA")
+  }
+  sub {
+    from "ч"
+    to "ċe"
+    after any("АаaA")
+  }
+  sub {
+    from "Ч"
+    to "Ċi"
+    after any("ОоѺѻУуꙊꙋѸѹѠѡoOuUȣȢ")
+  }
+  sub {
+    from "ч"
+    to "ċi"
+    after any("ОоѺѻУуꙊꙋѸѹѠѡoOuUȣȢ")
+  }
+  sub {
+    from "Ч"
+    to "Ċi"
+    after any("БбВвГгДдЖжЅѕЗзКкЛлМмНнПпРрСсТтФфХхЦцЧчШшЩщЏџѲѳѮѯѰѱѴѵBbCcDdFfGgHhJjKkLlMmNnPpQqRrSsTtVvWwXxYyZz")
+  }
+  sub {
+    from "ч"
+    to "ċi"
+    after any("БбВвГгДдЖжЅѕЗзКкЛлМмНнПпРрСсТтФфХхЦцЧчШшЩщЏџѲѳѮѯѰѱѴѵBbCcDdFfGgHhJjKkLlMmNnPpQqRrSsTtVvWwXxYyZz")
+  }
+  sub {
+    from "Џ"
+    to "Ġe"
+    after any("АаaA")
+  }
+  sub {
+    from "џ"
+    to "ġe"
+    after any("АаaA")
+  }
+  sub {
+    from "Џ"
+    to "Ġi"
+    after any("ОоѺѻУуꙊꙋѸѹѠѡoOuUȣȢ")
+  }
+  sub {
+    from "џ"
+    to "ġi"
+    after any("ОоѺѻУуꙊꙋѸѹѠѡoOuUȣȢ")
+  }
+  sub {
+    from "Ꙟ"
+    to "Îm"
+    after any("БбПп")
+  }
+  sub {
+    from "ꙟ"
+    to "îm"
+    after any("БбПп")
+  }
+  sub {
+    from "Ꙟ"
+    to "Î"
+    after any("МмНн")
+  }
+  sub {
+    from "ꙟ"
+    to "î"
+    after any("МмНн")
+  }
+  sub {
+    from "Ѫ"
+    to "Î"
+    after boundary
+  }
+  sub {
+    from "ѫ"
+    to "î"
+    after boundary
+  }
+
+  parallel {
+    sub "ОУ" "U"
+    sub "оу" "u"
+    sub "ІА" "Ia"
+    sub "іа" "ia"
+    sub "ІЕ" "Ie"
+    sub "іе" "ie"
+    sub "ȣ̆" "ŭ"
+    sub "ȣ" "u"
+    sub "Ȣ" "U"
+    sub "А" "A"
+    sub "Б" "B"
+    sub "В" "V"
+    sub "Г" "G"
+    sub "Д" "D"
+    sub "Є" "E"
+    sub "Е" "E"
+    sub "Ж" "J"
+    sub "Ѕ" "Ż"
+    sub "З" "Z"
+    sub "И" "I"
+    sub "Й" "Ĭ"
+    sub "І" "Ī"
+    sub "Ї" "Ī"
+    sub "К" "C"
+    sub "Л" "L"
+    sub "М" "M"
+    sub "Н" "N"
+    sub "Ѻ" "O"
+    sub "О" "O"
+    sub "П" "P"
+    sub "Р" "R"
+    sub "С" "S"
+    sub "Т" "T"
+    sub "Ѹ" "U"
+    sub "Ꙋ" "U"
+    sub "У" "U"
+    sub "Ф" "F"
+    sub "Х" "H"
+    sub "Ѡ" "Ō"
+    sub "Щ" "Șt"
+    sub "Ц" "Ț"
+    sub "Ч" "Ċ"
+    sub "Ш" "Ș"
+    sub "Ъ" "Ă"
+    sub "Ы" "Y"
+    sub "Ь" "ʹ"
+    sub "Ѣ" "Ea"
+    sub "Ю" "Iu"
+    sub "Ꙗ" "Ia"
+    sub "Ѥ" "Ie"
+    sub "Ѧ" "Ĭa"
+    sub "Ѫ" "Â"
+    sub "Ѯ" "X"
+    sub "Ѱ" "Ps"
+    sub "Ѳ" "Ṫ"
+    sub "Ѵ" "Ẏ"
+    sub "Ꙟ" "În"
+    sub "Џ" "Ġ"
+    sub "а" "a"
+    sub "б" "b"
+    sub "в" "v"
+    sub "г" "g"
+    sub "д" "d"
+    sub "є" "e"
+    sub "е" "e"
+    sub "ж" "j"
+    sub "ѕ" "ż"
+    sub "з" "z"
+    sub "и" "i"
+    sub "й" "ĭ"
+    sub "і" "ī"
+    sub "ї" "ī"
+    sub "к" "c"
+    sub "л" "l"
+    sub "м" "m"
+    sub "н" "n"
+    sub "ѻ" "o"
+    sub "о" "o"
+    sub "п" "p"
+    sub "р" "r"
+    sub "с" "s"
+    sub "т" "t"
+    sub "ѹ" "u"
+    sub "ꙋ" "u"
+    sub "у" "u"
+    sub "ф" "f"
+    sub "х" "h"
+    sub "ѡ" "ō"
+    sub "щ" "șt"
+    sub "ц" "ț"
+    sub "ч" "ċ"
+    sub "ш" "ș"
+    sub "ъ" "ă"
+    sub "ы" "y"
+    sub "ь" "ʹ"
+    sub "ѣ" "ea"
+    sub "ю" "iu"
+    sub "ꙗ" "ia"
+    sub "ѥ" "ie"
+    sub "ѧ" "ĭa"
+    sub "ѫ" "â"
+    sub "ѯ" "x"
+    sub "ѱ" "ps"
+    sub "ѳ" "ṫ"
+    sub "ѵ" "ẏ"
+    sub "ꙟ" "în"
+    sub "џ" "ġ"
+  }
+}
+
+}
