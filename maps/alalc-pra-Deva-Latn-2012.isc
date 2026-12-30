@@ -27,6 +27,115 @@ metadata {
 tests {
    "सृष्टिस्थितिविनाशानां शक्तिभूते सनातनि" ->  "sṛṣṭisthitivināśānāṃ śaktibhūte sanātani"
    "गुणाश्रये गुणमये नारायणि नमोऽस्तु ते" ->  "guṇāśraye guṇamaye nārāyaṇi namo’stu te"
+# Exhaustive per-row tests for alalc-pra-Deva-Latn-2012, generated from the source
+# document's table.
+# Source: ALA-LC Sanskrit and Prakrit (in Devanagari script) Romanization
+# Table, 2012 version (earlier versions: 2011, 1997), pp. 1-3; held source
+# interscript-private-references/alalc/alalc-sanskrit.pdf (sha256
+# 98e5f0b3c3da939d8e66e6305678e839ab2c7f0e083b39d5aba0083894aa4ed9). The
+# Prakrit 2012 table is the shared Sanskrit and Prakrit (in Devanagari
+# script) table; the 2012 system is a dependency wrapper over
+# alalc-san-Deva-Latn-2012, whose rules carry finding 1. Extraction: the PDF
+# text layer is real Unicode for most cells; every printed row was
+# cross-checked against the rendered page images (150 dpi page + 600 dpi
+# cell crops). The three romanization cells for ऋ, ॠ and ऌ have no text span
+# - they are embedded glyph images (PDF xrefs 491, 489, 490, 7-8 x 15-18
+# px); read from the extracted image pixels and rendered crops as ṛ
+# (U+1E5B), ṝ (U+1E5D) and ḷ (U+1E37, l with dot below and NO macron). The
+# Jihvāmūlīya cell prints the Jihvāmūlīya sign (its PDF text layer stores
+# the ASCII approximation ')(' U+0029 U+0028; transcribed as the printed
+# sign U+0CF1, Kannada sign jihvamuliya) with the printed value ẖ (h + line
+# below, drawn as a vector rectangle at y=655.2; U+1E96), and the
+# Upadhmānīya cell is an embedded glyph image (PDF xref 492, 17x16 px)
+# visually identified as the Upadhmānīya sign U+0CF2 with the printed value
+# ḫ (U+1E2B); both sign rows pass. The Anusvāra, Anunāsika and Visarga cells
+# print a dotted-circle placeholder (◌ U+25CC) with the sign - the
+# placeholder is not transcribed. Testing frame: consonant cells are the
+# bare consonant with its inherent a, transcribed as printed; vowel rows are
+# the independent forms. Note 3's anusvāra classes are tested in the five
+# printed-rule frames अंक/अंच/अंट/अंत/अंप (anusvāra before a
+# guttural/palatal/cerebral/dental/labial); Note 4's doubled avagraha form
+# is tested as ऽऽ. Page 2 of the PDF is blank (header and folio only). The
+# installed interscript runtime (interscript 3.9.6 Ruby gem, native engine;
+# NFC-composed output) classified every candidate row; every generated row's
+# value is the printed value, verified byte-identical at runtime on both the
+# NativeEngine and the Regexp interpreter. Findings (map-vs-source;
+# transcribed rows EXCLUDED from the generated tests, never forced green;
+# page anchors to the 2012 print; 0 rules changed): 1. NOTE 3 LABIAL CONTEXT
+# FRAME (p. 1 anusvāra row + p. 3 Note 3e): Note 3 gives m before labials;
+# the map's Note 3 context rules cover only guttural, palatal, cerebral and
+# dental classes (four rules), so the labial frame अंप gives aṃpa (generic ं
+# -> ṃ) instead of the printed ampa. The four other Note 3 frames pass.
+# Bookkeeping: 13 vowel rows (all generated) + 34 consonant rows (all
+# generated) + Anusvāra row (ं -> ṃ generated) + Anunāsika row (ँ -> m̐
+# generated) + Visarga row (ः -> ḥ generated) + Jihvāmūlīya row (U+0CF1 -> ẖ
+# generated) + Upadhmānīya row (U+0CF2 -> ḫ generated) + Avagraha row and
+# its Note 4 doubled form (2 generated) + Note 3 context frames (4
+# generated; 1 excluded = finding 1: अंप) = 58 generated rows in the rows
+# array (13 + 34 + 1 + 1 + 1 + 1 + 1 + 2 + 4 = 58). The 2012 print has no
+# numeral rows (the map's digit rules are not printed here). Regenerating
+# via scripts/gen-row-tests.mjs from this artifact reproduces the embedded
+# block byte-for-byte.
+# Provenance artifact: scripts/row-sources/alalc-pra-Deva-Latn-2012.json (58 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "अ" -> "a"
+  "आ" -> "ā"
+  "इ" -> "i"
+  "ई" -> "ī"
+  "उ" -> "u"
+  "ऊ" -> "ū"
+  "ऋ" -> "ṛ"
+  "ॠ" -> "ṝ"
+  "ऌ" -> "ḷ"
+  "ए" -> "e"
+  "ऐ" -> "ai"
+  "ओ" -> "o"
+  "औ" -> "au"
+  "क" -> "ka"
+  "ख" -> "kha"
+  "ग" -> "ga"
+  "घ" -> "gha"
+  "ङ" -> "ṅa"
+  "च" -> "ca"
+  "छ" -> "cha"
+  "ज" -> "ja"
+  "झ" -> "jha"
+  "ञ" -> "ña"
+  "ट" -> "ṭa"
+  "ठ" -> "ṭha"
+  "ड" -> "ḍa"
+  "ढ" -> "ḍha"
+  "ण" -> "ṇa"
+  "त" -> "ta"
+  "थ" -> "tha"
+  "द" -> "da"
+  "ध" -> "dha"
+  "न" -> "na"
+  "प" -> "pa"
+  "फ" -> "pha"
+  "ब" -> "ba"
+  "भ" -> "bha"
+  "म" -> "ma"
+  "य" -> "ya"
+  "र" -> "ra"
+  "ल" -> "la"
+  "ळ" -> "ḻa"
+  "व" -> "va"
+  "श" -> "śa"
+  "ष" -> "ṣa"
+  "स" -> "sa"
+  "ह" -> "ha"
+  "ं" -> "ṃ"
+  "ँ" -> "m̐"
+  "ः" -> "ḥ"
+  "ೱ" -> "ẖ"
+  "ೲ" -> "ḫ"
+  "ऽ" -> "’"
+  "ऽऽ" -> "’’"
+  "अंक" -> "aṅka"
+  "अंच" -> "añca"
+  "अंट" -> "aṇṭa"
+  "अंत" -> "anta"
 }
 
 dependency "alalc-san-Deva-Latn-2012" as devalatn
