@@ -84,6 +84,122 @@ tests {
   # - source: موسەننا # issue 604
   #   expected: Musanna
    "لەكوردِستانێ" ->  "Le Kurdistanê"
+# Exhaustive per-row tests for bgnpcgn-kur-Arab-Latn-2007, generated from the source
+# document's table.
+# Source: Romanization System for Kurdish, BGN/PCGN 2007, pp. 1-4; held
+# source interscript-references/bgn-pcgn/Kurdish_system_30April2012.pdf
+# (sha256 5133b705f31cb1df1c84c222f946f36945685f329b4e463b4330ff11212fa3cb;
+# the PDF title page reads ROMANIZATION SYSTEM FOR KURDISH BGN/PCGN 2007 and
+# the file is dated 30 April 2012). Extraction: the PDF text layer is real
+# Unicode (Acrobat PDF Maker, 2012); the Roman columns, Unicode columns and
+# notes were extracted from the text spans and every printed row was
+# cross-checked against rendered page images (130-500 dpi crops). The script
+# cells are Arabic presentation forms; the base letters follow the printed
+# Unicode value column (e.g. ك U+0643, گ U+06AF, ڵ U+06B5, ۊ U+06CA). The
+# rare vowel row 9 is waw U+0648 with combining macron above U+0304 (the PDF
+# stores the macron as a separate span at ascent height). Testing frame: the
+# map applies a postrule that capitalises the first letter of each word (its
+# hand tests read Kanî Masê, Kirin, Agir, Muḧemmed, Le Kurdistanê); the
+# bare-character rows are therefore transcribed with the capitalised output
+# (B, P, ..., Ch, Sh, Gh). Rows 6 (چ), 15 (ش) and 20 (غ) print digraph /
+# single-character alternatives (ch / ç, sh / ş, gh / ẍ; Note 3: digraph
+# options for Iraq, Iran and Syria, single-character options for Turkey);
+# the map's to any([...]) resolves to the first (digraph) option and the
+# postrule capitalises it (Ch, Sh, Gh) -- tested in that form. Row 31 (ه) is
+# conditioned by Note 5: the initial/medial forms are the consonant h, while
+# final/independent heh is the vowel e (vowel row 1); consonant row 31 is
+# tested in the medial frame هب -> Hb, while bare ه -> E is vowel row 1 cell
+# 1. Vowel contexts follow Special Rules 2 and 5: row 3 ي -> î is tested
+# after a consonant (بي -> Bî), row 4's written kasrah form is tested as بِ
+# -> Bi, and row 6 و -> u after a consonant is tested as بو -> Bu; the
+# word-initial kursî-hamza forms ئا/ئي/ئێ/ئو/ئوو/ئۆ are tested directly. The
+# installed interscript runtime (interscript 3.9.6 Ruby gem, native engine)
+# classified every candidate row; every generated row's value is the printed
+# value (or the printed value composed with the frame), verified
+# byte-identical at runtime. Findings (map-vs-source; transcribed rows
+# EXCLUDED from the generated tests, never forced green; record for the
+# maps-fix pipeline; 0 rules changed): 1. ROW 21 ف ROMANIZATION (p. 1): the
+# print gives f for ف (U+0641); the map rule keys U+0341 COMBINING ACUTE
+# TONE MARK instead of U+0641 (`sub "\u0341" "f"`): ف leaks unchanged
+# (runtime ف -> ف) and U+0341 is wrongly mapped to f. Row 21 excluded. 2.
+# VOWEL ROW 1 INITIAL ئه NOT ENCODED (p. 2 row 1, Note 5): the print gives ه
+# / ﺋﻪ -> e, where ﺋﻪ is U+0626 + heh final form U+0647; the map keys ئە
+# (0626+06D5) but not 0626+0647: ئه -> ’E (print E); the printed Note 5
+# example ئهني (enî, title Enî) gives ’Hnî because the medial heh is mapped
+# h. Excluded (row 1 cell 2 and example). 3. NOTE 5 EXAMPLE مهه NOT ENCODED
+# (p. 3 Note 5): the print gives مهه (0645 0647 0647) -> meh (title Meh);
+# the map gives Mhe (medial heh -> h, final heh -> e). Excluded. 4. VOWEL
+# ROW 4 SHORT I UNENCODED (p. 2 row 4, Special Rule 2): the print's source
+# cell is (no mark) / ئ -> i: short i is written without any vowel mark and
+# its initial form is the kursî hamza ئ. The map has no rule supplying i for
+# unmarked consonants (Special Rule 2's printed example كرن -> kirin, title
+# Kirin, gives Krn) and its Note 1 rule sub 0626 -> ’ shadows the vowel rule
+# sub 0626 -> i (bare ئ -> ’, print I/i). The written kasrah frame بِ -> Bi
+# passes and is generated. Excluded: bare ئ, كرن. 5. NOTE 6 ALEF MAQSURA ى
+# UNENCODED (p. 1 Note 6): the print states that in pure Kurdish words the
+# vowel ى (U+0649) is always long î, with example كانى ماسێ -> Kanî Masê;
+# the map keys U+064A only and has no U+0649 rule: bare ى -> ى and كانى ماسێ
+# -> Kanى Masê (ى leaks). Excluded. Observations not transcribed as rows:
+# Special Rule 1 (conjunction و romanized u/w with spaces) and Special Rule
+# 8 (optional c·h/s·h/g·h sequences) are prose context rules with no printed
+# table cells; the map implements the particles له/به (le/be) but not these
+# two options. Bookkeeping: consonant rows 1-32 = 31 generated rows (row 21
+# finding; row 31 tested in the هب frame); vowel rows 1-10 = 16 generated
+# rows (row 1 has two cells: ه -> E generated, ئه finding; row 2 two cells;
+# row 3 two cells; row 4 written-kasrah frame; rows 5-8 two cells each; row
+# 9 one cell; row 10 one cell); 8 failed candidates recorded in findings 1-5
+# (ف, ئه, ئ, ئهني, مهه, كرن, ى, كانى ماسێ); 47 generated rows total.
+# Regenerating via scripts/gen-row-tests.mjs from this artifact reproduces
+# the embedded block byte-for-byte.
+# Provenance artifact: scripts/row-sources/bgnpcgn-kur-Arab-Latn-2007.json (47 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "ء" -> "’"
+  "ب" -> "B"
+  "پ" -> "P"
+  "ت" -> "T"
+  "ج" -> "C"
+  "چ" -> "Ch"
+  "ح" -> "Ḧ"
+  "خ" -> "X"
+  "د" -> "D"
+  "ر" -> "R"
+  "ڕ" -> "Ṟ"
+  "ز" -> "Z"
+  "ژ" -> "J"
+  "س" -> "S"
+  "ش" -> "Sh"
+  "ص" -> "Ṣ"
+  "ض" -> "Ḍ"
+  "ط" -> "Ṭ"
+  "ع" -> "‘"
+  "غ" -> "Gh"
+  "ڨ" -> "V"
+  "ق" -> "Q"
+  "ك" -> "K"
+  "گ" -> "G"
+  "ل" -> "L"
+  "ڵ" -> "Ł"
+  "م" -> "M"
+  "ن" -> "N"
+  "و" -> "W"
+  "هب" -> "Hb"
+  "ي" -> "Y"
+  "ه" -> "E"
+  "ا" -> "A"
+  "ئا" -> "A"
+  "بي" -> "Bî"
+  "ئي" -> "Î"
+  "بِ" -> "Bi"
+  "ێ" -> "Ê"
+  "ئێ" -> "Ê"
+  "بو" -> "Bu"
+  "ئو" -> "U"
+  "وو" -> "Û"
+  "ئوو" -> "Û"
+  "ۆ" -> "O"
+  "ئۆ" -> "O"
+  "و̄" -> "Ö"
+  "ۊ" -> "Ü"
 }
 
 stage main {
