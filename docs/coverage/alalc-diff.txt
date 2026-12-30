@@ -7,7 +7,7 @@ each gap encoding must re-verify against the table document itself
 (refs/alalc/1997 + loc.gov) before encoding.
 
 Encoded tables: 74  |  GAP tables: 4  |
-corpus alalc maps: 103 (several tables carry multiple
+corpus alalc maps: 104 (several tables carry multiple
 script/year variants; some tables span multiple codes).
 Of the 4 gap tables, 1 has no map (Tod-Oirat-Old Kalmyk),
 Inuktitut and Syriac are covered by non-ALA-LC maps, and
@@ -63,7 +63,10 @@ document, alalc/1997/mongolia.pdf.
 * Mandekan languages (in N'ko script) -> alalc-man-Nkoo-Latn-2026
 * Manipuri, Modern (Meitei script) -> alalc-mni-Mtei-Latn-2022
 * Marathi -> alalc-mar-Deva-Latn-1997, alalc-mar-Deva-Latn-2011
-* Mongolian -> alalc-mon-Cyrl-Latn-1997
+* Mongolian -> alalc-mon-Mong-Latn-1997 (Classical Mongolian in Vertical Script, the official ALA-LC
+  table; map added 2026-12-30 from the held alalc/1997/mongolia.pdf). Note: the earlier corpus map
+  alalc-mon-Cyrl-Latn-1997 is the Cyrillic Khalkha scheme from the Virginia wiki, not the ALA-LC
+  table; it is not counted as the table's encoding (over-count corrected 2026-12-30).
 * Moplah -> alalc-mop-Arab-Latn-2012
 * Moroccan Tamazight -> alalc-zgh-Tfng-Latn-2012
 * Odia (Oriya) -> alalc-ori-Orya-Latn-1997, alalc-ori-Orya-Latn-2011

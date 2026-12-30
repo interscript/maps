@@ -25,11 +25,11 @@ revisions of Annexes J and M.
 
 |A |Arabic |`odni-ara-Arab-Latn-2004`, `odni-ara-Arab-Latn-2015`
 |B |Belarusian |`odni-bel-Cyrl-Latn-2015`
-|C |Chechen |`odni-che-Cyrl-Latn-2015`
+|C |Chechen |`odni-che-Cyrl-Latn-2015`, `odni-che-Arab-Latn-2015`
 |D |Chinese |`odni-zho-Hani-Latn-2015`
 |E |Georgian |`odni-kat-Geor-Latn-2015`
 |F |Hindi and Urdu |`odni-hin-Deva-Latn-2004`, `odni-hin-Deva-Latn-2015`, `odni-urd-Arab-Latn-2015`
-|G |Kurdish |`odni-kur-Arab-Latn-2011`
+|G |Kurdish |`odni-kur-Arab-Latn-2011`, `odni-kur-Cyrl-Latn-2015`
 |H |Macedonian |`odni-mkd-Cyrl-Latn-2005`, `odni-mkd-Cyrl-Latn-2015`
 |I |Pashto |`odni-pus-Arab-Latn-2011`
 |J |Persian and Dari |`odni-fas-Arab-Latn-2004`, `odni-fas-Arab-Latn-2015`, `odni-prs-Arab-Latn-2004`, `odni-prs-Arab-Latn-2015`
@@ -43,7 +43,7 @@ revisions of Annexes J and M.
 |R |Kyrgyz |`odni-kir-Cyrl-Latn-2015`
 |S |Tatar |`odni-tat-Cyrl-Latn-2015`
 |T |Turkmen |`odni-tuk-Cyrl-Latn-2015`
-|U |Uyghur |`odni-uig-Cyrl-Latn-2015`
+|U |Uyghur |`odni-uig-Cyrl-Latn-2015`, `odni-uig-Arab-Latn-2015`
 |V |Uzbek |`odni-uzb-Cyrl-Latn-2015`
 |W |Korean |`odni-kor-Hang-Latn-2015`
 |===
@@ -76,7 +76,12 @@ The table uses the 26 Latin letters and the apostrophe, without
 diacritics. The corpus's `odni-kur-Arab-Latn-2011` implements the
 annex, including the substitutions and remarks printed in the annex
 (Remarks A to K); `bgnpcgn-kur-Arab-Latn-2007` implements a different
-authority and does not substitute for the annex.
+authority and does not substitute for the annex. Annex G also prints a
+"Kurdish Cyrillic" column in its consonant and vowel charts (the 1946
+Kurdish Cyrillic alphabet): `odni-kur-Cyrl-Latn-2015` encodes that
+column (33 of the 34 printed rows pass; the two conflicting q-bar-w
+and h-w series of the combinations-with-w chart are recorded as
+findings in the map notes).
 
 == ODNI reference folder
 
@@ -94,7 +99,7 @@ document (the same table as Annex G). The Chinese annex is in the ICS
 |Standard |Title |Maps in the corpus
 
 |DIN 1460-2:2011 |Romanization of Cyrillic alphabets, Part 2: non-Slavic languages |62 maps: `din-ab-Cyrl-Latn-1460-2-2011` to `din-yrk-Cyrl-Latn-1460-2-2011` (57 language codes; 10 are `-sN` Tabelle 1 row variants)
-|DIN 31635:2011 |Romanization of the Arabic alphabet for Arabic, Ottoman Turkish, Persian, Kurdish, and Urdu |`din-ara-Arab-Latn-31635-2011`, `din-fas-Arab-Latn-31635-2011`, `din-kur-Arab-Latn-31635-2011`, `din-urd-Arab-Latn-31635-2011`
+|DIN 31635:2011 |Romanization of the Arabic alphabet for Arabic, Ottoman Turkish, Persian, Kurdish, Urdu, and Pashto |`din-ara-Arab-Latn-31635-2011`, `din-fas-Arab-Latn-31635-2011`, `din-kur-Arab-Latn-31635-2011`, `din-urd-Arab-Latn-31635-2011`, `din-pus-Arab-Latn-31635-2011` (section 11; section 7 Ottoman-Turkish has no transliteration table: 7.2 defers to reference works)
 |DIN 31636:2018 |Romanization of the Hebrew alphabet |`din-heb-Hebr-Latn-31636-2018`, `din-yid-Hebr-Latn-31636-2018`
 |DIN 32706:2010 |Romanization of the Armenian alphabet |`din-hye-Armn-Latn-32706-2010`
 |DIN 32707:2010 |Romanization of the Georgian alphabet |`din-kat-Geor-Latn-32707-2010`
@@ -373,7 +378,8 @@ The collection contains 16 documents in the 1964 BGN romanization guide
 and 30 documents in the 1994 USBGN romanization guide. These documents
 record earlier editions of systems whose current BGN/PCGN sheets are
 also in the collection, including Hebrew (1962), Burmese (1970), Khmer
-(1972), and Lao (1966).
+(1972), Lao (1966), and Thai (1963, encoded as
+`bgnpcgn-tha-Thai-Latn-1963`).
 
 == ALA-LC
 
@@ -382,8 +388,11 @@ The official catalogue of 78 ALA-LC romanization tables is captured in
 `alalc-diff.txt`. The public collection contains one table document,
 `alalc/1997/mongolia.pdf`; the private-references collection holds 93
 ALA-LC guide PDFs (`alalc/alalc-<lang>.pdf`), from which the newer
-batches were encoded. The corpus contains 103 ALA-LC maps covering 74 of
-the 78 catalogued tables. Two further tables are covered by non-ALA-LC
+batches were encoded. The corpus contains 104 ALA-LC maps covering 74 of
+the 78 catalogued tables (the Mongolian table is encoded by
+`alalc-mon-Mong-Latn-1997`, the Classical Mongolian vertical-script table;
+the earlier `alalc-mon-Cyrl-Latn-1997` is the Cyrillic Khalkha scheme from
+the Virginia wiki and is not the ALA-LC table). Two further tables are covered by non-ALA-LC
 maps: Inuktitut by `bgnpcgn-iu-Cans-Latn-2013` and Syriac by
 `bgnpcgn-syc-Syrc-Latn-2011`. The Non-Slavic Languages (in Cyrillic
 script) table is a collective table of language-specific rules with no
@@ -406,6 +415,11 @@ are published in another part or edition of 9303.
 * The remaining single-system authorities, including ELOT, MVD, GOST,
   MEXT, MOCT, LSHK, ACADSIN, SAC, HK, and KP, have verified maps in the
   corpus and no source document in the collection.
+* The QazAqparat (Kazinform) Roman Kazakh system (2004), a de facto
+  standard recorded in the UNGEGN Working Group on Romanization Systems
+  report (Version 4.0, March 2016, Kazakh pp. 1-2), is encoded as
+  `kazi-kaz-Cyrl-Latn-2004`; the UNGEGN report is cited by URL and is
+  not in the held reference collection.
 
 == Academic sources
 

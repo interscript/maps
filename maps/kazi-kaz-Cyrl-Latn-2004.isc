@@ -1,0 +1,188 @@
+system "KAZI:kaz-Cyrl:Latn:2004" {
+
+metadata {
+  authority_id kazi
+  id 2004
+  language iso-639-2:kaz
+  source_script Cyrl
+  destination_script Latn
+  name "QazAqparat Roman Kazakh alphabet (2004)"
+  url http://www.inform.kz/qaz
+  creation_date 2004
+  description {    The QazAqparat Roman version of the Kazakh alphabet (2004), the Latin
+    transliteration used by the Kazakh News Agency (QazAqparat / Kazinform).
+    The system takes the BGN/PCGN 1979 Kazakh values for 30 letters and
+    replaces 12: ғ -> ğ, ж -> j, и -> ï, ң -> ñ, у -> w, х -> x, ц -> c,
+    ч -> ç, ш -> ş, щ -> şş, ы -> ı, э -> é. The 2004 QazAqparat system was
+    a de facto standard; Kazakhstan had no officially adopted national
+    romanization system at the time of the UNGEGN report (Version 4.0,
+    March 2016, Kazakh pp. 1-2).
+  }
+
+  notes {
+    note "Source: UNGEGN Working Group on Romanization Systems, 'Report on the current status of United Nations romanization systems for geographical names', Version 4.0, March 2016, Kazakh pp. 1-2 (wgrr4kazakh.pdf): 'Some government websites use parallel versions of Kazakh in Cyrillic and Latin scripts and the system used by the Kazakh News Agency (QazAqparat) seems to be a de facto standard in Kazakhstan' (reference http://www.inform.kz/qaz, retrieved 2016-01-16). The difference table (12 letters) is quoted verbatim in the row-source artifact note."
+    note "The remaining 30 letters use the BGN/PCGN 1979 values (bgnpcgn-kaz-Cyrl-Latn-1979): а a, ә ä, б b, в v, г g, д d, е e, ё yo, з z, й y, к k, қ q, л l, м m, н n, о o, ө ö, п p, р r, с s, т t, ұ u, ү ü, ф f, һ h, ъ ”, і i, ь ’, ю yu, я ya."
+    note "The UNGEGN report gives the QazAqparat system only as a difference table against BGN/PCGN; the source has no example words and no further rules. The map outputs the uppercase equivalents for uppercase input (Ғ -> Ğ, Щ -> Şş, ...)."
+  }
+}
+
+tests {
+# Exhaustive per-row tests for kazi-kaz-Cyrl-Latn-2004, generated from the source
+# document's table.
+# Source: QazAqparat Roman version of the Kazakh alphabet (2004), as
+# tabulated in the UNGEGN Working Group on Romanization Systems report
+# 'Report on the current status of United Nations romanization systems for
+# geographical names', Version 4.0, March 2016, Kazakh pp. 1-2
+# (https://unstats.un.org/unsd/ungegn/working_groups/wg5/documents/wgrr4kazakh.pdf),
+# and the interscript issue #30 difference table. The report states: 'Some
+# government websites use parallel versions of Kazakh in Cyrillic and Latin
+# scripts and the system used by the Kazakh News Agency (QazAqparat) seems
+# to be a de facto standard in Kazakhstan' (reference:
+# http://www.inform.kz/qaz, retrieved 2016-01-16), and: 'The QazAqparat
+# Roman version of the Kazakh alphabet (2004) is different from the BGN/PCGN
+# romanization in the following cases (the BGN/PCGN equivalents are in
+# parentheses): ғ (gh) ğ; ж (zh) j; и (ī) ï; ң (ng) ñ; у (ū) w; х (kh) x; ц
+# (ts) c; ч (ch) ç; ш (sh) ş; щ (shch) şş; ы (y) ı; э (ė) é.' The other 30
+# letters keep the BGN/PCGN 1979 values (bgnpcgn-kaz-Cyrl-Latn-1979). Rows:
+# the 42-letter Kazakh Cyrillic alphabet, lowercase form of each case pair
+# -> QazAqparat Latin; all 42 pass. The map also maps the uppercase letters
+# to the uppercase equivalents (Ғ -> Ğ, Щ -> Şş, ...). The QazAqparat system
+# is a non-official de facto standard (the report notes there was no
+# official national system in Kazakhstan); the source has no example words.
+# Provenance artifact: scripts/row-sources/kazi-kaz-Cyrl-Latn-2004.json (42 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "а" -> "a"
+  "ә" -> "ä"
+  "б" -> "b"
+  "в" -> "v"
+  "г" -> "g"
+  "ғ" -> "ğ"
+  "д" -> "d"
+  "е" -> "e"
+  "ё" -> "yo"
+  "ж" -> "j"
+  "з" -> "z"
+  "и" -> "ï"
+  "й" -> "y"
+  "к" -> "k"
+  "қ" -> "q"
+  "л" -> "l"
+  "м" -> "m"
+  "н" -> "n"
+  "ң" -> "ñ"
+  "о" -> "o"
+  "ө" -> "ö"
+  "п" -> "p"
+  "р" -> "r"
+  "с" -> "s"
+  "т" -> "t"
+  "у" -> "w"
+  "ұ" -> "u"
+  "ү" -> "ü"
+  "ф" -> "f"
+  "х" -> "x"
+  "һ" -> "h"
+  "ц" -> "c"
+  "ч" -> "ç"
+  "ш" -> "ş"
+  "щ" -> "şş"
+  "ъ" -> "”"
+  "ы" -> "ı"
+  "і" -> "i"
+  "ь" -> "’"
+  "э" -> "é"
+  "ю" -> "yu"
+  "я" -> "ya"
+}
+
+stage main {
+  # CHARACTERS
+  parallel {
+    sub "\u0410" "A"
+    sub "\u04D8" "Ä"
+    sub "\u0411" "B"
+    sub "\u0412" "V"
+    sub "\u0413" "G"
+    sub "\u0492" "Ğ"
+    sub "\u0414" "D"
+    sub "\u0415" "E"
+    sub "\u0401" "Yo"
+    sub "\u0416" "J"
+    sub "\u0417" "Z"
+    sub "\u0418" "Ï"
+    sub "\u0419" "Y"
+    sub "\u041A" "K"
+    sub "\u049A" "Q"
+    sub "\u041B" "L"
+    sub "\u041C" "M"
+    sub "\u041D" "N"
+    sub "\u04A2" "Ñ"
+    sub "\u041E" "O"
+    sub "\u04E8" "Ö"
+    sub "\u041F" "P"
+    sub "\u0420" "R"
+    sub "\u0421" "S"
+    sub "\u0422" "T"
+    sub "\u0423" "W"
+    sub "\u04B0" "U"
+    sub "\u04AE" "Ü"
+    sub "\u0424" "F"
+    sub "\u0425" "X"
+    sub "\u04BA" "H"
+    sub "\u0426" "C"
+    sub "\u0427" "Ç"
+    sub "\u0428" "Ş"
+    sub "\u0429" "Şş"
+    sub "\u042A" "”"
+    sub "\u042B" "I"
+    sub "\u0406" "I"
+    sub "\u042C" "’"
+    sub "\u042D" "É"
+    sub "\u042E" "Yu"
+    sub "\u042F" "Ya"
+    sub "\u0430" "a"
+    sub "\u04D9" "ä"
+    sub "\u0431" "b"
+    sub "\u0432" "v"
+    sub "\u0433" "g"
+    sub "\u0493" "ğ"
+    sub "\u0434" "d"
+    sub "\u0435" "e"
+    sub "\u0451" "yo"
+    sub "\u0436" "j"
+    sub "\u0437" "z"
+    sub "\u0438" "ï"
+    sub "\u0439" "y"
+    sub "\u043A" "k"
+    sub "\u049B" "q"
+    sub "\u043B" "l"
+    sub "\u043C" "m"
+    sub "\u043D" "n"
+    sub "\u04A3" "ñ"
+    sub "\u043E" "o"
+    sub "\u04E9" "ö"
+    sub "\u043F" "p"
+    sub "\u0440" "r"
+    sub "\u0441" "s"
+    sub "\u0442" "t"
+    sub "\u0443" "w"
+    sub "\u04B1" "u"
+    sub "\u04AF" "ü"
+    sub "\u0444" "f"
+    sub "\u0445" "x"
+    sub "\u04BB" "h"
+    sub "\u0446" "c"
+    sub "\u0447" "ç"
+    sub "\u0448" "ş"
+    sub "\u0449" "şş"
+    sub "\u044A" "”"
+    sub "\u044B" "ı"
+    sub "\u0456" "i"
+    sub "\u044C" "’"
+    sub "\u044D" "é"
+    sub "\u044E" "yu"
+    sub "\u044F" "ya"
+  }
+}
+
+}
