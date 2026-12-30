@@ -165,27 +165,32 @@ metadata {
     C2 followed by a vowel V (C1 C2 V → C1 V C2 V); the table does not
     specify runs of three or more consonants. (9) Note 2’s ordinal forms
     (߁߭, ߂߲, ߃߲, ߂߁߭, ߂߂߲, ߂߀߁߇߲) are printed without romanization; the map
-    romanizes the digits 0-9 only and does not assign a romanization to the
-    ordinal diacritics. (10) N’ko numbers are written right-to-left (note
-    2); the map does not reorder digits. (11) U+2E41 ⹁ (used as comma in
-    some N’ko text and in ScriptShifter’s sample data) is not listed in the
-    table; the map maps the two printed comma characters ߸ (U+07F8) and ،
-    (U+060C). (12) N’ko has no case; the printed example romanizations
-    capitalize proper nouns (Spínózá, Krístɔ́f); the map outputs lower case
-    (the table gives no capitalization rule). (13) The gbàralí rule is
-    applied as printed to any adjacent consonant pair without the
-    dagbasinna. In N’ko orthography a coda nasal before another consonant is
-    written with the nasalization mark (U+07F2), not with a consonant letter
-    (e.g. ߟߐ߲ߞߏ lɔ́nko), and other non-contraction clusters carry the
-    dagbasinna; the table’s own non-contraction example ߞߙߌߛߕߐߝ →
-    Kírísɔ́tɔ́f (without dagbasinna) shows the rule applies even to a
-    consonant pair following a written vowel. The printed rule has no
-    exception for identical consonants (the N’ko orthographic rule is
-    described in the Unicode Standard ch. 19 as applying when two successive
-    syllables have the same vowel, and Rovenchak 2017, cited by the table,
-    states it is not applied when the consonants are identical); the map
-    applies the printed rule to identical consonants too (e.g. ߣߣߎ → núnú),
-    though such sequences are not written in standard N’ko text."
+    follows LOC ScriptShifter’s mandekan_nko table, which romanizes ߁߭ as
+    1ɔ́ (digit 1 + U+0254 U+0301) and any digit carrying U+07F2 as the digit
+    + n (e.g. ߂߲ → 2n, ߂߀߁߇߲ → 2017n; digit 1 with U+07F2 is also romanized
+    1n, matching the note’s ‘dot below for all other numbers’ and N’ko text
+    such as ߂߁߲ for 21st, while the table’s own example prints ߂߁߭ → 21ɔ́).
+    This is an inferred convention: it is not printed in the ALA-LC table.
+    (10) N’ko numbers are written right-to-left (note 2); the map does not
+    reorder digits. (11) U+2E41 ⹁ (used as comma in some N’ko text and in
+    ScriptShifter’s sample data) is not listed in the table; the map maps
+    the two printed comma characters ߸ (U+07F8) and ، (U+060C). (12) N’ko
+    has no case; the printed example romanizations capitalize proper nouns
+    (Spínózá, Krístɔ́f); the map outputs lower case (the table gives no
+    capitalization rule). (13) The gbàralí rule is applied as printed to any
+    adjacent consonant pair without the dagbasinna. In N’ko orthography a
+    coda nasal before another consonant is written with the nasalization
+    mark (U+07F2), not with a consonant letter (e.g. ߟߐ߲ߞߏ lɔ́nko), and
+    other non-contraction clusters carry the dagbasinna; the table’s own
+    non-contraction example ߞߙߌߛߕߐߝ → Kírísɔ́tɔ́f (without dagbasinna) shows
+    the rule applies even to a consonant pair following a written vowel. The
+    printed rule has no exception for identical consonants (the N’ko
+    orthographic rule is described in the Unicode Standard ch. 19 as
+    applying when two successive syllables have the same vowel, and
+    Rovenchak 2017, cited by the table, states it is not applied when the
+    consonants are identical); the map applies the printed rule to identical
+    consonants too (e.g. ߣߣߎ → núnú), though such sequences are not written
+    in standard N’ko text."
   }
 }
 
@@ -343,6 +348,17 @@ tests {
   "\u07C7" -> "7"
   "\u07C8" -> "8"
   "\u07C9" -> "9"
+  # Note 2 ordinals: printed without romanization; romanized as in LOC ScriptShifter's mandekan_nko table
+  "\u07C1\u07ED" -> "1ɔ́"  # ߁߭ -> 1ɔ́
+  "\u07C2\u07F2" -> "2n"  # ߂߲ -> 2n
+  "\u07C3\u07F2" -> "3n"  # ߃߲ -> 3n
+  "\u07C2\u07C1\u07ED" -> "21ɔ́"  # ߂߁߭ -> 21ɔ́
+  "\u07C2\u07C2\u07F2" -> "22n"  # ߂߂߲ -> 22n
+  "\u07C2\u07C0\u07C1\u07C7\u07F2" -> "2017n"  # ߂߀߁߇߲ -> 2017n
+  "\u07C1\u07C0\u07F2" -> "10n"  # ߁߀߲ -> 10n
+  "\u07C0\u07F2" -> "0n"  # ߀߲ -> 0n
+  "\u07C1\u07F2" -> "1n"  # ߁߲ -> 1n (digit 1 with U+07F2: the note text gives the dot below for all numbers other than 1; real N'ko text writes 21st as ߂߁߲)
+  "\u07C2\u07C1\u07F2" -> "21n"  # ߂߁߲ -> 21n (as found in N'ko text; the table's example prints ߂߁߭ -> 21ɔ́)
   # Punctuation and symbols (p. 1): every row
   "\u07F4" -> "ʼ"
   "\u07F5" -> "ʻ"
@@ -743,6 +759,19 @@ stage main {
   # Syllabic nasal (p. 1): ߒ ń', ߒ߬ ǹ'
   sub "\u07D2\u07EC" "ǹ'"
   sub "\u07D2" "ń'"
+  # Ordinals (note 2): the table prints no romanization; the map follows LOC
+  # ScriptShifter's mandekan_nko table: ߁߭ -> 1ɔ́; other digits + U+07F2 -> digit + n
+  sub "\u07C1\u07ED" "1ɔ́"
+  sub "\u07C0\u07F2" "0n"
+  sub "\u07C1\u07F2" "1n"
+  sub "\u07C2\u07F2" "2n"
+  sub "\u07C3\u07F2" "3n"
+  sub "\u07C4\u07F2" "4n"
+  sub "\u07C5\u07F2" "5n"
+  sub "\u07C6\u07F2" "6n"
+  sub "\u07C7\u07F2" "7n"
+  sub "\u07C8\u07F2" "8n"
+  sub "\u07C9\u07F2" "9n"
   # Numerals (p. 1)
   sub "\u07C0" "0"
   sub "\u07C1" "1"

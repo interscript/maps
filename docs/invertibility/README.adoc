@@ -33,7 +33,7 @@ Tally over 474 systems:
 |CONTEXT_ONLY |3
 |===
 
-678,757 literal pairs and 8,385 context rules were extracted; 249 systems
+678,768 literal pairs and 8,385 context rules were extracted; 249 systems
 carry at least one context rule. Examples:
 
 * LOSSLESS_ONE_TO_ONE: alalc-mkd-Cyrl-Latn-2013 (64 pairs, 8 context rules),
