@@ -35,6 +35,98 @@ tests {
    "ટાટા અને મિસ્ત્રી પરિવાર વચ્ચે શેર્સની આપ-લે થાય એ માટે કોઈ પારસી વ્યક્તિને મધ્યસ્થી બનાવી શકાય છે અને આ માટે રતન ટાટા પણ પ્રયત્નો કરી શકે છે" ->  "ṭāṭā anȇ mistrī parivāra vaccȇ śȇrsanī āpa-lȇ thāya ȇ māṭȇ kȏī pārasī vyaktinȇ madhyasthī banāvī śakāya chȇ anȇ ā māṭȇ ratana ṭāṭā paṇa prayatnȏ karī śakȇ chȇ"
    "મેદાની અમ્પાયરોએ પંજાબ વિરુદ્ધની મેચમાં તેની બોલિંગ એક્શન બાબતે શંકા વ્યક્ત કરી હતી. ફરિયાદ પછી હવે નારાયણને વોર્નિંગ લિસ્ટમાં નાખી દેવાયો છે" ->  "mȇdānī ampāyarȏȇ pañjāba viruddhanī mȇcamāṃ tȇnī bȏliṅga ȇkśana bābatȇ śaṅkā vyakta karī hatī. phariyāda pachī havȇ nārāyaṇanȇ vȏrniṅga lisṭamāṃ nākhī dȇvāyȏ chȇ"
    "મોદી સરકારના આત્મનિર્ભર ભારત અભિયાનને સફળતા, પાંચ મહિનામાં ચીન સાથેની વેપાર ખાધ અડધી થઈ ગઈ, ચાઈનિઝ સ્માર્ટફોનની હિસ્સેદારી પણ ઘટી" ->  "mȏdī sarakāranā ātmanirbhara bhārata abhiyānanȇ saphaḷatā, pāñca mahināmāṃ cīna sāthȇnī vȇpāra khādha aḍadhī thaī gaī, cāīnijha smārṭaphȏnanī hissȇdārī paṇa ghaṭī"
+# Exhaustive per-row tests for alalc-guj-Gujr-Latn-2011, generated from the source
+# document's table.
+# Source: ALA-LC Gujarati Romanization Table, 2011 version (earlier version:
+# 1997), pp. 1-2; held source
+# interscript-private-references/alalc/alalc-gujarati.pdf (sha256
+# 7fea331a2b42cc84e1442ce7a7a9731ecf7777707b89ab2470ba88169eafa6ba).
+# Extraction: the PDF text layer is real Unicode throughout; every printed
+# row was cross-checked against the rendered page images (150 dpi page + 600
+# dpi cell crops). The Anusvāra and Visarga cells print a dotted-circle
+# placeholder (◌ U+25CC) with the sign - the placeholder is not transcribed.
+# Testing frame: each letter row is the bare independent form; consonant
+# cells are the bare consonant with its inherent a, transcribed as printed.
+# Note 3's anusvāra classes are tested in the five printed-rule frames
+# અંક/અંચ/અંટ/અંત/અંપ (anusvāra before a
+# guttural/palatal/cerebral/dental/labial), following the Marathi #354
+# convention; Note 4's doubled avagraha form is tested as ઽઽ. The installed
+# interscript runtime (interscript 3.9.6 Ruby gem, native engine;
+# NFC-composed output) classified every candidate row; every generated row's
+# value is the printed value, verified byte-identical at runtime on both the
+# NativeEngine and the Regexp interpreter. Findings (map-vs-source;
+# transcribed rows EXCLUDED from the generated tests, never forced green;
+# page anchors to the 2011 print; the 2011 system is a dependency wrapper
+# over alalc-guj-Gujr-Latn-1997, whose rules carry every finding below - 0
+# rules changed): 1. ઋ ROMANIZATION (p. 1 vowel row 7): the print gives r̥
+# (r U+0072 + combining ring below U+0325); the base map keys ઋ -> ṛ
+# (U+1E5B): runtime ṛ. 2. એ ROMANIZATION (p. 1 vowel row 7): the print gives
+# e; the base map emits ȇ (U+0207): runtime ȇ. 3. ઍ ROMANIZATION (p. 1 vowel
+# row 8): the print gives ê (U+00EA); the base map emits e: runtime e. 4. ઓ
+# ROMANIZATION (p. 1 vowel row 10): the print gives o; the base map emits ȏ
+# (U+020F): runtime ȏ. 5. ઑ ROMANIZATION (p. 1 vowel row 11): the print
+# gives ô (U+00F4); the base map emits o: runtime o. Bookkeeping: 13 vowel
+# rows (8 generated: અ આ ઇ ઈ ઉ ઊ ઐ ઔ; 5 findings: ઋ એ ઍ ઓ ઑ) + 34 consonant
+# rows (all generated) + Anusvāra row ં -> ṃ and its 5 Note 3 context frames
+# (6 generated) + Visarga row (ઃ -> ḥ generated) + Avagraha row and its Note
+# 4 doubled form (2 generated) = 51 generated rows in the rows array (8 + 34
+# + 6 + 1 + 2 = 51). The 2011 print has no numeral rows (the base map's
+# digit rules are not printed here). Regenerating via
+# scripts/gen-row-tests.mjs from this artifact reproduces the embedded block
+# byte-for-byte.
+# Provenance artifact: scripts/row-sources/alalc-guj-Gujr-Latn-2011.json (51 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "અ" -> "a"
+  "આ" -> "ā"
+  "ઇ" -> "i"
+  "ઈ" -> "ī"
+  "ઉ" -> "u"
+  "ઊ" -> "ū"
+  "ઐ" -> "ai"
+  "ઔ" -> "au"
+  "ક" -> "ka"
+  "ખ" -> "kha"
+  "ગ" -> "ga"
+  "ઘ" -> "gha"
+  "ઙ" -> "ṅa"
+  "ચ" -> "ca"
+  "છ" -> "cha"
+  "જ" -> "ja"
+  "ઝ" -> "jha"
+  "ઞ" -> "ña"
+  "ટ" -> "ṭa"
+  "ઠ" -> "ṭha"
+  "ડ" -> "ḍa"
+  "ઢ" -> "ḍha"
+  "ણ" -> "ṇa"
+  "ત" -> "ta"
+  "થ" -> "tha"
+  "દ" -> "da"
+  "ધ" -> "dha"
+  "ન" -> "na"
+  "પ" -> "pa"
+  "ફ" -> "pha"
+  "બ" -> "ba"
+  "ભ" -> "bha"
+  "મ" -> "ma"
+  "ય" -> "ya"
+  "ર" -> "ra"
+  "લ" -> "la"
+  "ળ" -> "ḷa"
+  "વ" -> "va"
+  "શ" -> "śa"
+  "ષ" -> "sha"
+  "સ" -> "sa"
+  "હ" -> "ha"
+  "ં" -> "ṃ"
+  "અંક" -> "aṅka"
+  "અંચ" -> "añca"
+  "અંટ" -> "aṇṭa"
+  "અંત" -> "anta"
+  "અંપ" -> "ampa"
+  "ઃ" -> "ḥ"
+  "ઽ" -> "’"
+  "ઽઽ" -> "’’"
 }
 
 dependency "alalc-guj-Gujr-Latn-1997" as gujrlatn
