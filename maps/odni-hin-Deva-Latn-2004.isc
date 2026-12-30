@@ -36,6 +36,99 @@ tests {
    "समीर" ->  "smir"
    "सरस्वती" ->  "srsvti"
    "कृष्णास्वामी" ->  "krishnasvami"
+# Exhaustive per-row tests for odni-hin-Deva-Latn-2004, generated from the source
+# document's table.
+# Source: Intelligence Community (IC) Standard for the Transliteration of
+# Hindi and Urdu Personal Names (2004), Hindi (Devanagari) rows of the
+# combined IC Standard / Hindi / Urdu table; held source
+# interscript-private-references/odni/Hindi_and_Urdu_IC_Standard.doc (sha256
+# 2d659a2e75f25ee8341565c4cf54f55813e2bbd558d0084670f9acecbab2ca29).
+# Extraction: Word .doc tables read with antiword -w 0 and cross-checked
+# with textutil, the converted HTML table and the RTF Unicode escapes; every
+# Devanagari cell transcribed (12 independent vowels, 12 dependent vowel
+# signs, 42 consonant rows incl. the two printed झ rows, 3 signs). The 4
+# 'followed by space' izafat rows and the Urdu-only rows have no Devanagari
+# character and belong to the Urdu table; skipped here. Skipped printed
+# instruction rows: ़ (nukta) and ् (virama/halant) — IC Standard cell '(see
+# notes)' (no romanization value; the map deletes both, empty output not
+# expressible as a row; the composition rows क़/ख़/ग़/ज़/ड़/ढ़/फ़ and क्ष
+# exercise them and pass). Findings (map-vs-source, map untouched): झ (gya
+# row): the table prints झ twice — 'gya' (Name cell 'gya') and DEVANAGARI
+# LETTER JHA -> 'jh'; the map's parallel block carries both sub झ -> gya and
+# sub झ -> jh and the later jh rule wins at runtime, so झ -> jh (the printed
+# jh row is transcribed and passes; the printed gya row is excluded as a
+# duplicate key/finding). Note examples (Saraswati, Krishnaswami, Vijay,
+# Vishal) are covered by the map's existing hand tests. 0 other findings.
+# Provenance artifact: scripts/row-sources/odni-hin-Deva-Latn-2004.json (68 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "अ" -> "a"
+  "आ" -> "a"
+  "इ" -> "i"
+  "ई" -> "i"
+  "उ" -> "u"
+  "ऊ" -> "u"
+  "ऋ" -> "ri"
+  "ए" -> "e"
+  "ऐ" -> "ai"
+  "ऑ" -> "au"
+  "ओ" -> "o"
+  "औ" -> "au"
+  "ा" -> "a"
+  "ि" -> "i"
+  "ी" -> "i"
+  "ु" -> "u"
+  "ू" -> "u"
+  "ृ" -> "ri"
+  "े" -> "e"
+  "ै" -> "ai"
+  "ॅ" -> "ai"
+  "ो" -> "o"
+  "ौ" -> "au"
+  "ॉ" -> "au"
+  "क" -> "k"
+  "क्ष" -> "ksha"
+  "क़" -> "q"
+  "ख" -> "kh"
+  "ख़" -> "kh"
+  "ग" -> "g"
+  "घ" -> "gh"
+  "ग़" -> "gh"
+  "ङ" -> "n"
+  "च" -> "ch"
+  "छ" -> "ch"
+  "ज" -> "j"
+  "ज़" -> "z"
+  "झ" -> "jh"
+  "ञ" -> "n"
+  "ट" -> "t"
+  "ठ" -> "th"
+  "ड" -> "d"
+  "ड़" -> "r"
+  "ढ़" -> "rh"
+  "ढ" -> "dh"
+  "ण" -> "n"
+  "त" -> "t"
+  "थ" -> "th"
+  "द" -> "d"
+  "ध" -> "dh"
+  "न" -> "n"
+  "प" -> "p"
+  "फ" -> "ph"
+  "फ़" -> "f"
+  "ब" -> "b"
+  "भ" -> "bh"
+  "म" -> "m"
+  "य" -> "y"
+  "र" -> "r"
+  "ल" -> "l"
+  "व" -> "v"
+  "श" -> "sh"
+  "ष" -> "sh"
+  "स" -> "s"
+  "ह" -> "h"
+  "ँ" -> "n"
+  "ं" -> "n"
+  "ः" -> "h"
 }
 
 
