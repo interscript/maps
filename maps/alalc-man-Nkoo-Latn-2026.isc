@@ -1,0 +1,796 @@
+system "ALA-LC:man-Nkoo:Latn:2026" {
+
+metadata {
+  authority_id alalc
+  id 2026
+  language iso-639-2:man
+  source_script Nkoo
+  destination_script Latn
+  name "Mandekan Languages in N'ko Script Romanization Table (2026)"
+  url https://www.loc.gov/catdir/cpso/romanization/mandekan-nko-2026.pdf
+  creation_date 2026
+  confirmation_date 2026
+  description {
+    ALA-LC romanization table for the Mandekan languages in N'ko script
+    (2026). The PDF heading is 'Mandekan languages in N’ko script' (the PDF
+    metadata title is 'Mande languages in N’ko script romanization table';
+    the 6/19/2026 revision history records the change to 'Mandekan languages
+    in N’ko script'). 4 pp. The table gives the vowels (a e i ɛ u o ɔ) and
+    consonants (b p t j c d r rr s gb f k l n m ɲ n h w y ɲ); numerals 0-9;
+    punctuation and symbols (alif ʼ, ayn ʻ, comma, dagbasinna, ! ; ?); the
+    syllabic nasals ń' and ǹ'; archaic j c r; foreign sounds; the diacritics
+    for vowels (tone marks and nasalization); the gbàralí (contraction)
+    rule; notes 1-4; references; and the revision/update history. The table
+    is Unicode text throughout (no legacy font).
+  }
+
+  notes {
+    note "Source: Library of Congress, ALA-LC Romanization Tables, 'Mandekan
+    languages in N’ko script' (2026),
+    https://www.loc.gov/catdir/cpso/romanization/mandekan-nko-2026.pdf
+    (sha256
+    85157a5e267ac311991ad273ea9345c6c9083d433be200574c8644b836b49a02; 4 pp.;
+    PDF metadata title 'Mande languages in N’ko script romanization table',
+    created 2026-07-23; revision/update history 6/19/2026). The table is
+    Unicode text throughout."
+
+    note "p. 1 Vowels (See also Diacritics): ߊ a, ߋ e, ߌ i, ߍ ɛ (See note 1), ߎ u,
+    ߏ o, ߐ ɔ (See note 1). Consonants: ߓ b, ߔ p, ߕ t, ߖ j, ߗ c, ߘ d, ߙ r, ߚ
+    rr, ߛ s, ߜ gb, ߝ f, ߞ k, ߟ l, ߠ n, ߡ m, ߢ ɲ (See note 1), ߣ n, ߤ h, ߥ w,
+    ߦ y, ߧ ɲ (See note 1)."
+
+    note "p. 1 Numerals (printed 'See note 3'): ߀ 0, ߁ 1, ߂ 2, ߃ 3, ߄ 4, ߅ 5, ߆ 6,
+    ߇ 7, ߈ 8, ߉ 9."
+
+    note "p. 1 Punctuation and symbols: ߴ ʼ [alif] (U+02BC), ߵ ʻ [ayn] (U+02BB), ߸
+    or ، , [comma] (U+002C), ߑ (not romanized; See note 3), ߹ !, ؛ ;, ؟ ?."
+
+    note "p. 1 Syllabic nasal (not consonant or vowel): ߒ ń' [ń and apostrophe]
+    (U+0144 U+0027), ߒ߬ ǹ' [ǹ and apostrophe] (U+01F9 U+0027). Archaic: ߨ j,
+    ߩ c, ߪ r."
+
+    note "p. 2 Foreign sounds, left column (consonant + U+07ED): ߓ߭ ɓ (See note
+    1), ߕ߭ ṭ (U+1E6D), ߖ߭ z, ߗ߭ zh, ߘ߭ ḍ (d + U+0323), ߙ߭ rh, ߛ߭ sh, ߜ߭ g,
+    ߝ߭ v, ߞ߭ x, ߟ߭ lh, ߡ߭ mh, ߢ߭ ŋ (U+014B) (See note 1), ߤ߭ kh, ߦ߭ yh.
+    Right column: ߊ߳ ʻa [ayn and a] (U+02BB a), ߋ߳ ǝ (U+01DD) (See note 1),
+    ߎ߳ ü (U+00FC), ߖ߳ ẓ (U+1E93), ߘ߳ ɗ (See note 1), ߛ߳ th, ߜ߳ kp, ߛ߫ ṣ
+    (U+1E63), ߜ߫ ɣ (U+0263) (See note 1), ߞ߫ q."
+
+    note "p. 2 Diacritics for vowels (illustrated with ߊ): Word-final (unmarked) ߊ
+    → á’ [á and apostrophe]; Word-internal (unmarked) ߊ → á; Word-final
+    short high ߊ߫ → á; long high ߊ߯ → áa; long descending ߊ߮ → áa’ [áa and
+    apostrophe]; short rising ߊ߭ → ǎ; long rising ߊ߱ → ǎa; short low ߊ߬ → à;
+    long low ߊ߰ → àa; nasalization ߊ߲ → an (vowel and n) (See note 4)."
+
+    note "p. 3 The gbàralí (contraction) rule: Two adjacent N’ko consonants
+    without the dagbasinna mark of ߑ between them should have the vowel that
+    appears after the second consonant in the original script also
+    represented after the first consonant in romanization. For example ߝߟߐ =
+    fɔ́lɔ́ (not flɔ́); ߞߟߌ = kílí (not klí); ߞߑߙߌߛߑߕߐߝ = Krístɔ́f (not
+    Kírísɔ́tɔ́f). (See note 3)."
+
+    note "Note 1: The use of extended Latin characters in this document leverages
+    use of the Unicode standard, as approved by the NDMSO office of the
+    Library of Congress in December 2007, while remaining usable for
+    libraries using MARC-8 as well. Within a strictly MARC-8 environment,
+    the double underscore may continue to be applied to a base character,
+    following LC-PCC PS 1.4 for the characters ɓ, ɗ, ɛ, ɣ, ŋ, ɲ, and ɔ as
+    b̳, d̳, e̳, g, n̳, n̳ and o̳, respectively. LC-PCC PS 1.4 also allows
+    for the character ə (schwa) to be recorded as ä without double
+    underscore."
+
+    note "Note 2: In N’ko script, numbers are also written right-to-left. Ordinals
+    are indicated by placing a diacritic on the last digit: a superior dot
+    for the number 1 ( ߁߭ ) and a dot below for all other numbers (for
+    example ߁߭, ߂߲, ߃߲, ߂߁߭, ߂߂߲, ߂߀߁߇߲)."
+
+    note "Note 3: Caution to disambiguate the dagbasinna ( ߑ not romanized) from
+    the low tone apostrophe mark elision character ( ߵ romanized as an ayn,
+    ʻ). For example ߛߑߔߌߣߏߖ߭ߊ߫ = Spínózá, ߞߵߊ߬ߟߎ߬ = kʻàlù."
+
+    note "Note 4: The nasalization mark should be typed and stored before any tone
+    mark to preserve the canonical order, for example ߊ߲߫ is typed as ߊ + ◌߲
+    + ◌߫."
+
+    note "Table footnote (p. 1): The Unicode proposal titled “Revised Proposal to
+    Encode N’ko Phonetic Extensions for Malian Languages” (L2/25-081) is out
+    of scope of this version of the table."
+
+    note "References (p. 3): Lauer, Joseph. “A transliteration scheme for
+    cataloging Nko publications”. Mande Studies, vol. 3 (2001), pp. 95-97.
+    Rovenchak, Andrij and Jason Glavy. African writing systems of the modern
+    age: the sub-Saharan Region. (New Haven, CT: Athinkra, LLC, 2011).
+    Unicode Consortium. The Unicode Standard, Version 17.0: NKo Unicode
+    Chart (U+07C0–U+07FF). (Mountain View, CA: Unicode Consortium, 2025),
+    pp. 69–70. Available at: https://www.unicode.org/charts/PDF/U07C0.pdf.
+    Vydrine, Valentin. Manding-English Dictionary: Maninka, Bamana: Volume
+    1. (St. Petersburg, Russia: Dimitry Bulanin Publishing House, 1999)."
+
+    note "REVISION/UPDATE HISTORY 6/19/2026. Additions: Punctuation and symbols,
+    including high and low tone elision mark differentiation (ߴ ʼ [alif], ߵ
+    ʻ [ayn]); Archaic characters; Foreign sounds expanded to complete list;
+    Matched the romanization of N’ko characters used for Arabic-origin
+    sounds to LC’s Arabic romanization table where possible; Notes section
+    expanded (information on numbers and ordinals; warning of the similarity
+    between low tone elision mark character and dagbasinna, ߵ vs ߑ; order of
+    operation for stacking diacritics; references expanded; bracketed
+    differentiation to assist with similar-looking characters throughout,
+    e.g. ߴ ʼ [alif], ߵ ʻ [ayn], ߸ or ، , [comma]). Corrections: Syllabic
+    nasal characters moved from Consonants to their own section, and
+    differentiated from other ‘n’ romanizations that follow the vowel-tone +
+    apostrophe pattern; “Mande languages in N’ko script” changed to more
+    accurate scope of “Mandekan languages in N’ko script”. Other changes:
+    Diacritics for vowels simplified; Gbàralí (contraction) rule simplified
+    with examples of contraction and non-contraction; Images of N’ko
+    replaced with N’ko text. Other notes: Acknowledges the Malian phonetic
+    extension Unicode proposal; Not designed for reverse romanization: Latin
+    to N’ko. Duplicate romanized letters prevent romanized-to-vernacular
+    conversion; ScriptShifter addresses this possibility in its usage notes
+    for other scripts, a limitation consistent with other scripts handled by
+    ScriptShifter."
+
+    note "Cross-check: LOC ScriptShifter’s
+    scriptshifter/tables/data/mandekan_nko.yml (v1.0.0, dated 2026-10-05;
+    parent nko_generic.yml) confirms the vowel tone rules, the word-final
+    apostrophe (as U+0027), the foreign consonants, syllabic nasals,
+    numerals and punctuation; it does not implement the gbàralí contraction
+    rule, and it nominally uses U+0259 for the ߋ߳ row (the table prints
+    U+01DD)."
+
+    note "Conventions and source anomalies recorded, not silently corrected: (1)
+    The diacritics table prints the word-final unmarked vowel as á’ (U+00E1
+    U+2019) and the long descending vowel as áa’ (U+2019), while the
+    published 2026-07-23 PDF’s gbàralí examples print fɔ́lɔ́ and kílí
+    without the word-final apostrophe; the map follows the diacritics table
+    (LOC ScriptShifter likewise adds an apostrophe, and the earlier
+    post-ALA-LC-CC-meeting draft at
+    https://www.loc.gov/catdir/cpso/romanization/Nko-2026.pdf, 2026-06-25,
+    prints the example as fɔ́lɔ́’ with the apostrophe). (2) The
+    foreign-sounds row ߋ߳ is printed ǝ U+01DD (LATIN SMALL LETTER TURNED E),
+    while note 1 refers to ə U+0259 (schwa); the map outputs U+01DD as
+    printed in the row. (3) ߘ߭ is printed d + U+0323 (decomposed) whereas ṭ
+    (U+1E6D), ẓ (U+1E93) and ṣ (U+1E63) are printed precomposed; the map
+    reproduces the printed forms. (4) Note 1’s MARC-8 equivalents are
+    printed ‘b̳, d̳, e̳, g, n̳, n̳ and o̳’ for ɓ, ɗ, ɛ, ɣ, ŋ, ɲ, ɔ (ɣ
+    printed as plain g; both ŋ and ɲ as n̳) and are transcribed as printed.
+    (5) The Numerals heading prints ‘See note 3’ although numerals and
+    ordinals are explained in note 2. (6) The diacritics table illustrates
+    the paradigm on ߊ only; the map applies it to ߋ ߌ ߍ ߎ ߏ ߐ and to the
+    foreign vowels ߊ߳ ߋ߳ ߎ߳ (as in LOC ScriptShifter’s mandekan_nko table),
+    using precomposed accented letters where Unicode has them (á/ǎ/à, é/ě/è,
+    í/ǐ/ì, ó/ǒ/ò, ú/ǔ/ù, ǘ/ǚ/ǜ) and combining marks for ɛ, ɔ, ǝ. (7)
+    Nasalization (note 4) combines with tone marks as base + ◌߲ (U+07F2) +
+    tone; romanized vowel + n with the tone on the vowel (e.g. ߊ߲߫ → án).
+    (8) The contraction rule is applied to each adjacent consonant pair C1
+    C2 followed by a vowel V (C1 C2 V → C1 V C2 V); the table does not
+    specify runs of three or more consonants. (9) Note 2’s ordinal forms
+    (߁߭, ߂߲, ߃߲, ߂߁߭, ߂߂߲, ߂߀߁߇߲) are printed without romanization; the map
+    follows LOC ScriptShifter’s mandekan_nko table, which romanizes ߁߭ as
+    1ɔ́ (digit 1 + U+0254 U+0301) and any digit carrying U+07F2 as the digit
+    + n (e.g. ߂߲ → 2n, ߂߀߁߇߲ → 2017n; digit 1 with U+07F2 is also romanized
+    1n, matching the note’s ‘dot below for all other numbers’ and N’ko text
+    such as ߂߁߲ for 21st, while the table’s own example prints ߂߁߭ → 21ɔ́).
+    This is an inferred convention: it is not printed in the ALA-LC table.
+    (10) N’ko numbers are written right-to-left (note 2); the map does not
+    reorder digits. (11) U+2E41 ⹁ (used as comma in some N’ko text and in
+    ScriptShifter’s sample data) is not listed in the table; the map maps
+    the two printed comma characters ߸ (U+07F8) and ، (U+060C). (12) N’ko
+    has no case; the printed example romanizations capitalize proper nouns
+    (Spínózá, Krístɔ́f); the map outputs lower case (the table gives no
+    capitalization rule). (13) The gbàralí rule is applied as printed to any
+    adjacent consonant pair without the dagbasinna. In N’ko orthography a
+    coda nasal before another consonant is written with the nasalization
+    mark (U+07F2), not with a consonant letter (e.g. ߟߐ߲ߞߏ lɔ́nko), and
+    other non-contraction clusters carry the dagbasinna; the table’s own
+    non-contraction example ߞߙߌߛߕߐߝ → Kírísɔ́tɔ́f (without dagbasinna) shows
+    the rule applies even to a consonant pair following a written vowel. The
+    printed rule has no exception for identical consonants (the N’ko
+    orthographic rule is described in the Unicode Standard ch. 19 as
+    applying when two successive syllables have the same vowel, and
+    Rovenchak 2017, cited by the table, states it is not applied when the
+    consonants are identical); the map applies the printed rule to identical
+    consonants too (e.g. ߣߣߎ → núnú), though such sequences are not written
+    in standard N’ko text."
+  }
+}
+
+tests {
+  # Vowels (p. 1) with the Diacritics for vowels (p. 2) paradigm applied to each vowel:
+  "\u07CA" -> "á’"  # vowel a: word-final unmarked -> á’
+  "\u07D3\u07CA\u07D5" -> "bát"  # vowel a: word-internal unmarked -> á
+  "\u07CA\u07EB" -> "á"  # vowel a: short high (U+07EB) -> á
+  "\u07CA\u07EF" -> "áa"  # vowel a: long high (U+07EF) -> áa
+  "\u07CA\u07EE" -> "áa’"  # vowel a: long descending (U+07EE) -> áa’
+  "\u07CA\u07ED" -> "ǎ"  # vowel a: short rising (U+07ED) -> ǎ
+  "\u07CA\u07F1" -> "ǎa"  # vowel a: long rising (U+07F1) -> ǎa
+  "\u07CA\u07EC" -> "à"  # vowel a: short low (U+07EC) -> à
+  "\u07CA\u07F0" -> "àa"  # vowel a: long low (U+07F0) -> àa
+  "\u07CA\u07F2" -> "an"  # vowel a: nasalization -> an
+  "\u07CA\u07F2\u07EB" -> "án"  # vowel a: nasalization + short high
+  "\u07CA\u07F2\u07EF" -> "áan"  # vowel a: nasalization + long high
+  "\u07CA\u07F2\u07EE" -> "áa’n"  # vowel a: nasalization + long descending
+  "\u07CA\u07F2\u07ED" -> "ǎn"  # vowel a: nasalization + short rising
+  "\u07CA\u07F2\u07F1" -> "ǎan"  # vowel a: nasalization + long rising
+  "\u07CA\u07F2\u07EC" -> "àn"  # vowel a: nasalization + short low
+  "\u07CA\u07F2\u07F0" -> "àan"  # vowel a: nasalization + long low
+  "\u07CB" -> "é’"  # vowel e: word-final unmarked -> é’
+  "\u07D3\u07CB\u07D5" -> "bét"  # vowel e: word-internal unmarked -> é
+  "\u07CB\u07EB" -> "é"  # vowel e: short high (U+07EB) -> é
+  "\u07CB\u07EF" -> "ée"  # vowel e: long high (U+07EF) -> ée
+  "\u07CB\u07EE" -> "ée’"  # vowel e: long descending (U+07EE) -> ée’
+  "\u07CB\u07ED" -> "ě"  # vowel e: short rising (U+07ED) -> ě
+  "\u07CB\u07F1" -> "ěe"  # vowel e: long rising (U+07F1) -> ěe
+  "\u07CB\u07EC" -> "è"  # vowel e: short low (U+07EC) -> è
+  "\u07CB\u07F0" -> "èe"  # vowel e: long low (U+07F0) -> èe
+  "\u07CB\u07F2" -> "en"  # vowel e: nasalization -> en
+  "\u07CB\u07F2\u07EB" -> "én"  # vowel e: nasalization + short high
+  "\u07CB\u07F2\u07EF" -> "éen"  # vowel e: nasalization + long high
+  "\u07CB\u07F2\u07EE" -> "ée’n"  # vowel e: nasalization + long descending
+  "\u07CB\u07F2\u07ED" -> "ěn"  # vowel e: nasalization + short rising
+  "\u07CB\u07F2\u07F1" -> "ěen"  # vowel e: nasalization + long rising
+  "\u07CB\u07F2\u07EC" -> "èn"  # vowel e: nasalization + short low
+  "\u07CB\u07F2\u07F0" -> "èen"  # vowel e: nasalization + long low
+  "\u07CC" -> "í’"  # vowel i: word-final unmarked -> í’
+  "\u07D3\u07CC\u07D5" -> "bít"  # vowel i: word-internal unmarked -> í
+  "\u07CC\u07EB" -> "í"  # vowel i: short high (U+07EB) -> í
+  "\u07CC\u07EF" -> "íi"  # vowel i: long high (U+07EF) -> íi
+  "\u07CC\u07EE" -> "íi’"  # vowel i: long descending (U+07EE) -> íi’
+  "\u07CC\u07ED" -> "ǐ"  # vowel i: short rising (U+07ED) -> ǐ
+  "\u07CC\u07F1" -> "ǐi"  # vowel i: long rising (U+07F1) -> ǐi
+  "\u07CC\u07EC" -> "ì"  # vowel i: short low (U+07EC) -> ì
+  "\u07CC\u07F0" -> "ìi"  # vowel i: long low (U+07F0) -> ìi
+  "\u07CC\u07F2" -> "in"  # vowel i: nasalization -> in
+  "\u07CC\u07F2\u07EB" -> "ín"  # vowel i: nasalization + short high
+  "\u07CC\u07F2\u07EF" -> "íin"  # vowel i: nasalization + long high
+  "\u07CC\u07F2\u07EE" -> "íi’n"  # vowel i: nasalization + long descending
+  "\u07CC\u07F2\u07ED" -> "ǐn"  # vowel i: nasalization + short rising
+  "\u07CC\u07F2\u07F1" -> "ǐin"  # vowel i: nasalization + long rising
+  "\u07CC\u07F2\u07EC" -> "ìn"  # vowel i: nasalization + short low
+  "\u07CC\u07F2\u07F0" -> "ìin"  # vowel i: nasalization + long low
+  "\u07CD" -> "ɛ́’"  # vowel ɛ: word-final unmarked -> ɛ́’
+  "\u07D3\u07CD\u07D5" -> "bɛ́t"  # vowel ɛ: word-internal unmarked -> ɛ́
+  "\u07CD\u07EB" -> "ɛ́"  # vowel ɛ: short high (U+07EB) -> ɛ́
+  "\u07CD\u07EF" -> "ɛ́ɛ"  # vowel ɛ: long high (U+07EF) -> ɛ́ɛ
+  "\u07CD\u07EE" -> "ɛ́ɛ’"  # vowel ɛ: long descending (U+07EE) -> ɛ́ɛ’
+  "\u07CD\u07ED" -> "ɛ̌"  # vowel ɛ: short rising (U+07ED) -> ɛ̌
+  "\u07CD\u07F1" -> "ɛ̌ɛ"  # vowel ɛ: long rising (U+07F1) -> ɛ̌ɛ
+  "\u07CD\u07EC" -> "ɛ̀"  # vowel ɛ: short low (U+07EC) -> ɛ̀
+  "\u07CD\u07F0" -> "ɛ̀ɛ"  # vowel ɛ: long low (U+07F0) -> ɛ̀ɛ
+  "\u07CD\u07F2" -> "ɛn"  # vowel ɛ: nasalization -> ɛn
+  "\u07CD\u07F2\u07EB" -> "ɛ́n"  # vowel ɛ: nasalization + short high
+  "\u07CD\u07F2\u07EF" -> "ɛ́ɛn"  # vowel ɛ: nasalization + long high
+  "\u07CD\u07F2\u07EE" -> "ɛ́ɛ’n"  # vowel ɛ: nasalization + long descending
+  "\u07CD\u07F2\u07ED" -> "ɛ̌n"  # vowel ɛ: nasalization + short rising
+  "\u07CD\u07F2\u07F1" -> "ɛ̌ɛn"  # vowel ɛ: nasalization + long rising
+  "\u07CD\u07F2\u07EC" -> "ɛ̀n"  # vowel ɛ: nasalization + short low
+  "\u07CD\u07F2\u07F0" -> "ɛ̀ɛn"  # vowel ɛ: nasalization + long low
+  "\u07CE" -> "ú’"  # vowel u: word-final unmarked -> ú’
+  "\u07D3\u07CE\u07D5" -> "bút"  # vowel u: word-internal unmarked -> ú
+  "\u07CE\u07EB" -> "ú"  # vowel u: short high (U+07EB) -> ú
+  "\u07CE\u07EF" -> "úu"  # vowel u: long high (U+07EF) -> úu
+  "\u07CE\u07EE" -> "úu’"  # vowel u: long descending (U+07EE) -> úu’
+  "\u07CE\u07ED" -> "ǔ"  # vowel u: short rising (U+07ED) -> ǔ
+  "\u07CE\u07F1" -> "ǔu"  # vowel u: long rising (U+07F1) -> ǔu
+  "\u07CE\u07EC" -> "ù"  # vowel u: short low (U+07EC) -> ù
+  "\u07CE\u07F0" -> "ùu"  # vowel u: long low (U+07F0) -> ùu
+  "\u07CE\u07F2" -> "un"  # vowel u: nasalization -> un
+  "\u07CE\u07F2\u07EB" -> "ún"  # vowel u: nasalization + short high
+  "\u07CE\u07F2\u07EF" -> "úun"  # vowel u: nasalization + long high
+  "\u07CE\u07F2\u07EE" -> "úu’n"  # vowel u: nasalization + long descending
+  "\u07CE\u07F2\u07ED" -> "ǔn"  # vowel u: nasalization + short rising
+  "\u07CE\u07F2\u07F1" -> "ǔun"  # vowel u: nasalization + long rising
+  "\u07CE\u07F2\u07EC" -> "ùn"  # vowel u: nasalization + short low
+  "\u07CE\u07F2\u07F0" -> "ùun"  # vowel u: nasalization + long low
+  "\u07CF" -> "ó’"  # vowel o: word-final unmarked -> ó’
+  "\u07D3\u07CF\u07D5" -> "bót"  # vowel o: word-internal unmarked -> ó
+  "\u07CF\u07EB" -> "ó"  # vowel o: short high (U+07EB) -> ó
+  "\u07CF\u07EF" -> "óo"  # vowel o: long high (U+07EF) -> óo
+  "\u07CF\u07EE" -> "óo’"  # vowel o: long descending (U+07EE) -> óo’
+  "\u07CF\u07ED" -> "ǒ"  # vowel o: short rising (U+07ED) -> ǒ
+  "\u07CF\u07F1" -> "ǒo"  # vowel o: long rising (U+07F1) -> ǒo
+  "\u07CF\u07EC" -> "ò"  # vowel o: short low (U+07EC) -> ò
+  "\u07CF\u07F0" -> "òo"  # vowel o: long low (U+07F0) -> òo
+  "\u07CF\u07F2" -> "on"  # vowel o: nasalization -> on
+  "\u07CF\u07F2\u07EB" -> "ón"  # vowel o: nasalization + short high
+  "\u07CF\u07F2\u07EF" -> "óon"  # vowel o: nasalization + long high
+  "\u07CF\u07F2\u07EE" -> "óo’n"  # vowel o: nasalization + long descending
+  "\u07CF\u07F2\u07ED" -> "ǒn"  # vowel o: nasalization + short rising
+  "\u07CF\u07F2\u07F1" -> "ǒon"  # vowel o: nasalization + long rising
+  "\u07CF\u07F2\u07EC" -> "òn"  # vowel o: nasalization + short low
+  "\u07CF\u07F2\u07F0" -> "òon"  # vowel o: nasalization + long low
+  "\u07D0" -> "ɔ́’"  # vowel ɔ: word-final unmarked -> ɔ́’
+  "\u07D3\u07D0\u07D5" -> "bɔ́t"  # vowel ɔ: word-internal unmarked -> ɔ́
+  "\u07D0\u07EB" -> "ɔ́"  # vowel ɔ: short high (U+07EB) -> ɔ́
+  "\u07D0\u07EF" -> "ɔ́ɔ"  # vowel ɔ: long high (U+07EF) -> ɔ́ɔ
+  "\u07D0\u07EE" -> "ɔ́ɔ’"  # vowel ɔ: long descending (U+07EE) -> ɔ́ɔ’
+  "\u07D0\u07ED" -> "ɔ̌"  # vowel ɔ: short rising (U+07ED) -> ɔ̌
+  "\u07D0\u07F1" -> "ɔ̌ɔ"  # vowel ɔ: long rising (U+07F1) -> ɔ̌ɔ
+  "\u07D0\u07EC" -> "ɔ̀"  # vowel ɔ: short low (U+07EC) -> ɔ̀
+  "\u07D0\u07F0" -> "ɔ̀ɔ"  # vowel ɔ: long low (U+07F0) -> ɔ̀ɔ
+  "\u07D0\u07F2" -> "ɔn"  # vowel ɔ: nasalization -> ɔn
+  "\u07D0\u07F2\u07EB" -> "ɔ́n"  # vowel ɔ: nasalization + short high
+  "\u07D0\u07F2\u07EF" -> "ɔ́ɔn"  # vowel ɔ: nasalization + long high
+  "\u07D0\u07F2\u07EE" -> "ɔ́ɔ’n"  # vowel ɔ: nasalization + long descending
+  "\u07D0\u07F2\u07ED" -> "ɔ̌n"  # vowel ɔ: nasalization + short rising
+  "\u07D0\u07F2\u07F1" -> "ɔ̌ɔn"  # vowel ɔ: nasalization + long rising
+  "\u07D0\u07F2\u07EC" -> "ɔ̀n"  # vowel ɔ: nasalization + short low
+  "\u07D0\u07F2\u07F0" -> "ɔ̀ɔn"  # vowel ɔ: nasalization + long low
+  # Consonants (p. 1): every row
+  "\u07D3" -> "b"
+  "\u07D4" -> "p"
+  "\u07D5" -> "t"
+  "\u07D6" -> "j"
+  "\u07D7" -> "c"
+  "\u07D8" -> "d"
+  "\u07D9" -> "r"
+  "\u07DA" -> "rr"
+  "\u07DB" -> "s"
+  "\u07DC" -> "gb"
+  "\u07DD" -> "f"
+  "\u07DE" -> "k"
+  "\u07DF" -> "l"
+  "\u07E0" -> "n"
+  "\u07E1" -> "m"
+  "\u07E2" -> "ɲ"
+  "\u07E3" -> "n"
+  "\u07E4" -> "h"
+  "\u07E5" -> "w"
+  "\u07E6" -> "y"
+  "\u07E7" -> "ɲ"
+  # Numerals (p. 1): every row
+  "\u07C0" -> "0"
+  "\u07C1" -> "1"
+  "\u07C2" -> "2"
+  "\u07C3" -> "3"
+  "\u07C4" -> "4"
+  "\u07C5" -> "5"
+  "\u07C6" -> "6"
+  "\u07C7" -> "7"
+  "\u07C8" -> "8"
+  "\u07C9" -> "9"
+  # Note 2 ordinals: printed without romanization; romanized as in LOC ScriptShifter's mandekan_nko table
+  "\u07C1\u07ED" -> "1ɔ́"  # ߁߭ -> 1ɔ́
+  "\u07C2\u07F2" -> "2n"  # ߂߲ -> 2n
+  "\u07C3\u07F2" -> "3n"  # ߃߲ -> 3n
+  "\u07C2\u07C1\u07ED" -> "21ɔ́"  # ߂߁߭ -> 21ɔ́
+  "\u07C2\u07C2\u07F2" -> "22n"  # ߂߂߲ -> 22n
+  "\u07C2\u07C0\u07C1\u07C7\u07F2" -> "2017n"  # ߂߀߁߇߲ -> 2017n
+  "\u07C1\u07C0\u07F2" -> "10n"  # ߁߀߲ -> 10n
+  "\u07C0\u07F2" -> "0n"  # ߀߲ -> 0n
+  "\u07C1\u07F2" -> "1n"  # ߁߲ -> 1n (digit 1 with U+07F2: the note text gives the dot below for all numbers other than 1; real N'ko text writes 21st as ߂߁߲)
+  "\u07C2\u07C1\u07F2" -> "21n"  # ߂߁߲ -> 21n (as found in N'ko text; the table's example prints ߂߁߭ -> 21ɔ́)
+  # Punctuation and symbols (p. 1): every row
+  "\u07F4" -> "ʼ"
+  "\u07F5" -> "ʻ"
+  "\u07F8" -> ","
+  "\u060C" -> ","
+  "\u07F9" -> "!"
+  "\u061B" -> ";"
+  "\u061F" -> "?"
+  "\u07D1" -> ""
+  "\u07DB\u07D1\u07D4" -> "sp"  # dagbasinna U+07D1 is not romanized (note 3)
+  # Syllabic nasal (p. 1): every row
+  "\u07D2" -> "ń'"  # ߒ -> ń' [ń and apostrophe]
+  "\u07D2\u07EC" -> "ǹ'"  # ߒ߬ -> ǹ' [ǹ and apostrophe]
+  # Archaic (p. 1): every row
+  "\u07E8" -> "j"
+  "\u07E9" -> "c"
+  "\u07EA" -> "r"
+  # Foreign sounds (p. 2): every row (left column base + U+07ED; right column base + U+07F3 / U+07EB)
+  "\u07D3\u07ED" -> "ɓ"
+  "\u07D5\u07ED" -> "ṭ"
+  "\u07D6\u07ED" -> "z"
+  "\u07D7\u07ED" -> "zh"
+  "\u07D8\u07ED" -> "ḍ"
+  "\u07D9\u07ED" -> "rh"
+  "\u07DB\u07ED" -> "sh"
+  "\u07DC\u07ED" -> "g"
+  "\u07DD\u07ED" -> "v"
+  "\u07DE\u07ED" -> "x"
+  "\u07DF\u07ED" -> "lh"
+  "\u07E1\u07ED" -> "mh"
+  "\u07E2\u07ED" -> "ŋ"
+  "\u07E4\u07ED" -> "kh"
+  "\u07E6\u07ED" -> "yh"
+  "\u07D6\u07F3" -> "ẓ"
+  "\u07D8\u07F3" -> "ɗ"
+  "\u07DB\u07F3" -> "th"
+  "\u07DC\u07F3" -> "kp"
+  "\u07DB\u07EB" -> "ṣ"
+  "\u07DC\u07EB" -> "ɣ"
+  "\u07DE\u07EB" -> "q"
+  "\u07CA\u07F3" -> "ʻá’"  # foreign vowel ʻa (cell prints ʻa): word-final unmarked -> acute + apostrophe
+  "\u07CA\u07F3\u07D5" -> "ʻát"  # foreign vowel ʻa: word-internal unmarked
+  "\u07CA\u07F3\u07EB" -> "ʻá"  # foreign vowel ʻa: short high (U+07EB) -> ʻá
+  "\u07CA\u07F3\u07EF" -> "ʻáa"  # foreign vowel ʻa: long high (U+07EF) -> ʻáa
+  "\u07CA\u07F3\u07EE" -> "ʻáa’"  # foreign vowel ʻa: long descending (U+07EE) -> ʻáa’
+  "\u07CA\u07F3\u07ED" -> "ʻǎ"  # foreign vowel ʻa: short rising (U+07ED) -> ʻǎ
+  "\u07CA\u07F3\u07F1" -> "ʻǎa"  # foreign vowel ʻa: long rising (U+07F1) -> ʻǎa
+  "\u07CA\u07F3\u07EC" -> "ʻà"  # foreign vowel ʻa: short low (U+07EC) -> ʻà
+  "\u07CA\u07F3\u07F0" -> "ʻàa"  # foreign vowel ʻa: long low (U+07F0) -> ʻàa
+  "\u07CA\u07F2\u07F3" -> "ʻan"  # foreign vowel ʻa: nasalization (base + U+07F2 + U+07F3)
+  "\u07CA\u07F2\u07F3\u07EB" -> "ʻán"  # foreign vowel ʻa: nasalization + short high
+  "\u07CA\u07F2\u07F3\u07EF" -> "ʻáan"  # foreign vowel ʻa: nasalization + long high
+  "\u07CA\u07F2\u07F3\u07EE" -> "ʻáa’n"  # foreign vowel ʻa: nasalization + long descending
+  "\u07CA\u07F2\u07F3\u07ED" -> "ʻǎn"  # foreign vowel ʻa: nasalization + short rising
+  "\u07CA\u07F2\u07F3\u07F1" -> "ʻǎan"  # foreign vowel ʻa: nasalization + long rising
+  "\u07CA\u07F2\u07F3\u07EC" -> "ʻàn"  # foreign vowel ʻa: nasalization + short low
+  "\u07CA\u07F2\u07F3\u07F0" -> "ʻàan"  # foreign vowel ʻa: nasalization + long low
+  "\u07CB\u07F3" -> "ǝ́’"  # foreign vowel ǝ (cell prints ǝ): word-final unmarked -> acute + apostrophe
+  "\u07CB\u07F3\u07D5" -> "ǝ́t"  # foreign vowel ǝ: word-internal unmarked
+  "\u07CB\u07F3\u07EB" -> "ǝ́"  # foreign vowel ǝ: short high (U+07EB) -> ǝ́
+  "\u07CB\u07F3\u07EF" -> "ǝ́ǝ"  # foreign vowel ǝ: long high (U+07EF) -> ǝ́ǝ
+  "\u07CB\u07F3\u07EE" -> "ǝ́ǝ’"  # foreign vowel ǝ: long descending (U+07EE) -> ǝ́ǝ’
+  "\u07CB\u07F3\u07ED" -> "ǝ̌"  # foreign vowel ǝ: short rising (U+07ED) -> ǝ̌
+  "\u07CB\u07F3\u07F1" -> "ǝ̌ǝ"  # foreign vowel ǝ: long rising (U+07F1) -> ǝ̌ǝ
+  "\u07CB\u07F3\u07EC" -> "ǝ̀"  # foreign vowel ǝ: short low (U+07EC) -> ǝ̀
+  "\u07CB\u07F3\u07F0" -> "ǝ̀ǝ"  # foreign vowel ǝ: long low (U+07F0) -> ǝ̀ǝ
+  "\u07CB\u07F2\u07F3" -> "ǝn"  # foreign vowel ǝ: nasalization (base + U+07F2 + U+07F3)
+  "\u07CB\u07F2\u07F3\u07EB" -> "ǝ́n"  # foreign vowel ǝ: nasalization + short high
+  "\u07CB\u07F2\u07F3\u07EF" -> "ǝ́ǝn"  # foreign vowel ǝ: nasalization + long high
+  "\u07CB\u07F2\u07F3\u07EE" -> "ǝ́ǝ’n"  # foreign vowel ǝ: nasalization + long descending
+  "\u07CB\u07F2\u07F3\u07ED" -> "ǝ̌n"  # foreign vowel ǝ: nasalization + short rising
+  "\u07CB\u07F2\u07F3\u07F1" -> "ǝ̌ǝn"  # foreign vowel ǝ: nasalization + long rising
+  "\u07CB\u07F2\u07F3\u07EC" -> "ǝ̀n"  # foreign vowel ǝ: nasalization + short low
+  "\u07CB\u07F2\u07F3\u07F0" -> "ǝ̀ǝn"  # foreign vowel ǝ: nasalization + long low
+  "\u07CE\u07F3" -> "ǘ’"  # foreign vowel ü (cell prints ü): word-final unmarked -> acute + apostrophe
+  "\u07CE\u07F3\u07D5" -> "ǘt"  # foreign vowel ü: word-internal unmarked
+  "\u07CE\u07F3\u07EB" -> "ǘ"  # foreign vowel ü: short high (U+07EB) -> ǘ
+  "\u07CE\u07F3\u07EF" -> "ǘü"  # foreign vowel ü: long high (U+07EF) -> ǘü
+  "\u07CE\u07F3\u07EE" -> "ǘü’"  # foreign vowel ü: long descending (U+07EE) -> ǘü’
+  "\u07CE\u07F3\u07ED" -> "ǚ"  # foreign vowel ü: short rising (U+07ED) -> ǚ
+  "\u07CE\u07F3\u07F1" -> "ǚü"  # foreign vowel ü: long rising (U+07F1) -> ǚü
+  "\u07CE\u07F3\u07EC" -> "ǜ"  # foreign vowel ü: short low (U+07EC) -> ǜ
+  "\u07CE\u07F3\u07F0" -> "ǜü"  # foreign vowel ü: long low (U+07F0) -> ǜü
+  "\u07CE\u07F2\u07F3" -> "ün"  # foreign vowel ü: nasalization (base + U+07F2 + U+07F3)
+  "\u07CE\u07F2\u07F3\u07EB" -> "ǘn"  # foreign vowel ü: nasalization + short high
+  "\u07CE\u07F2\u07F3\u07EF" -> "ǘün"  # foreign vowel ü: nasalization + long high
+  "\u07CE\u07F2\u07F3\u07EE" -> "ǘü’n"  # foreign vowel ü: nasalization + long descending
+  "\u07CE\u07F2\u07F3\u07ED" -> "ǚn"  # foreign vowel ü: nasalization + short rising
+  "\u07CE\u07F2\u07F3\u07F1" -> "ǚün"  # foreign vowel ü: nasalization + long rising
+  "\u07CE\u07F2\u07F3\u07EC" -> "ǜn"  # foreign vowel ü: nasalization + short low
+  "\u07CE\u07F2\u07F3\u07F0" -> "ǜün"  # foreign vowel ü: nasalization + long low
+  # Diacritics for vowels (p. 2): every row, illustrated on ߊ
+  "\u07CA" -> "á’"  # row 1: Word-final (unmarked) -> á' [á and apostrophe U+2019]
+  "\u07D3\u07CA\u07D5" -> "bát"  # row 2: Word-internal (unmarked) -> á (context: ߓߊߕ)
+  "\u07CA\u07EB" -> "á"  # row 3: short high (U+07EB), Word-final -> á
+  "\u07CA\u07EF" -> "áa"  # row 4: long high (U+07EF) -> áa
+  "\u07CA\u07EE" -> "áa’"  # row 5: long descending (U+07EE) -> áa'
+  "\u07CA\u07ED" -> "ǎ"  # row 6: short rising (U+07ED) -> ǎ
+  "\u07CA\u07F1" -> "ǎa"  # row 7: long rising (U+07F1) -> ǎa
+  "\u07CA\u07EC" -> "à"  # row 8: short low (U+07EC) -> à
+  "\u07CA\u07F0" -> "àa"  # row 9: long low (U+07F0) -> àa
+  "\u07CA\u07F2" -> "an"  # row 10: nasalization (U+07F2) -> an (vowel and n)
+  "\u07CA\u07F2\u07EB" -> "án"  # note 4: ߊ߲߫ (base + ◌߲ + ◌߫) -> án
+  # The gbàralí (contraction) rule (p. 3): printed examples
+  "\u07DD\u07DF\u07D0" -> "fɔ́lɔ́’"  # printed: ߝߟߐ = fɔ́lɔ́ (not flɔ́); the PDF example omits the word-final apostrophe (see notes)
+  "\u07DE\u07DF\u07CC" -> "kílí’"  # printed: ߞߟߌ = kílí (not klí); the PDF example omits the word-final apostrophe (see notes)
+  "\u07DE\u07D1\u07D9\u07CC\u07DB\u07D1\u07D5\u07D0\u07DD" -> "krístɔ́f"  # printed: ߞߑߙߌߛߑߕߐߝ = Krístɔ́f (not Kírísɔ́tɔ́f); dagbasinna ߑ blocks the contraction
+  "\u07DD\u07DF\u07D0\u07F8" -> "fɔ́lɔ́’,"  # contraction before punctuation: ߝߟߐ߸ -> fɔ́lɔ́', (word-final apostrophe then comma)
+  "\u07DD\u07DF\u07D0\u07EB" -> "fɔ́lɔ́"  # contraction with a tone-marked vowel: ߝߟߐ߫ -> fɔ́lɔ́ (both copies keep the tone mark; no apostrophe)
+  "\u07DE\u07D1\u07DF\u07CC" -> "klí’"  # dagbasinna ߑ between k and l blocks the contraction: ߞߑߟߌ -> klí'
+  "\u07E4\u07CA\u07E3\u07DE\u07CC\u07DF\u07CA" -> "háníkílá’"  # contraction applies to any adjacent consonant pair: ߤߊߣߞߌߟߊ -> hánikílá' (n k i -> n i k i)
+  # Note 3 examples (p. 3)
+  "\u07DB\u07D1\u07D4\u07CC\u07E3\u07CF\u07D6\u07ED\u07CA\u07EB" -> "spínózá"  # ߛߑߔߌߣߏߖ߭ߊ߫ = Spínózá (printed capitalised as a proper noun)
+  "\u07DE\u07F5\u07CA\u07EC\u07DF\u07CE\u07EC" -> "kʻàlù"  # ߞߵߊ߬ߟߎ߬ = kʻàlù (ߵ = ayn ʻ, not the dagbasinna)
+}
+
+aliases {
+  nko_vowel = any("\u07CA\u07CB\u07CC\u07CD\u07CE\u07CF\u07D0")
+  nko_consonant = any("\u07D3\u07D4\u07D5\u07D6\u07D7\u07D8\u07D9\u07DA\u07DB\u07DC\u07DD\u07DE\u07DF\u07E0\u07E1\u07E2\u07E3\u07E4\u07E5\u07E6\u07E7\u07E8\u07E9\u07EA")
+  foreign_mark = any("\u07EB\u07ED\u07F3")
+  nko_tone = any("\u07EB\u07EC\u07ED\u07EE\u07EF\u07F0\u07F1")
+  nko_word = any("\u07CA".."\u07F5")
+}
+
+stage main {
+  # The gbàralí (contraction) rule (p. 3): two adjacent N'ko consonants
+  # without the dagbasinna mark between them duplicate the vowel after
+  # the second consonant: C1 C2 V -> C1 V C2 V (in N'ko, before romanization).
+  sub {
+    from capture(nko_consonant + maybe(foreign_mark)) + capture(nko_consonant + maybe(foreign_mark)) + capture(nko_vowel + maybe("\u07F2") + maybe("\u07F3") + maybe(nko_tone))
+    to ref(1) + ref(3) + ref(2) + ref(3)
+  }
+  # Foreign vowels with nasalization, in canonical order base + U+07F2 + U+07F3 + tone (note 4)
+  sub "\u07CA\u07F2\u07F3\u07EB" "ʻán"
+  sub "\u07CA\u07F2\u07F3\u07EF" "ʻáan"
+  sub "\u07CA\u07F2\u07F3\u07EE" "ʻáa’n"
+  sub "\u07CA\u07F2\u07F3\u07ED" "ʻǎn"
+  sub "\u07CA\u07F2\u07F3\u07F1" "ʻǎan"
+  sub "\u07CA\u07F2\u07F3\u07EC" "ʻàn"
+  sub "\u07CA\u07F2\u07F3\u07F0" "ʻàan"
+  sub "\u07CA\u07F2\u07F3" "ʻan"
+  sub "\u07CB\u07F2\u07F3\u07EB" "ǝ́n"
+  sub "\u07CB\u07F2\u07F3\u07EF" "ǝ́ǝn"
+  sub "\u07CB\u07F2\u07F3\u07EE" "ǝ́ǝ’n"
+  sub "\u07CB\u07F2\u07F3\u07ED" "ǝ̌n"
+  sub "\u07CB\u07F2\u07F3\u07F1" "ǝ̌ǝn"
+  sub "\u07CB\u07F2\u07F3\u07EC" "ǝ̀n"
+  sub "\u07CB\u07F2\u07F3\u07F0" "ǝ̀ǝn"
+  sub "\u07CB\u07F2\u07F3" "ǝn"
+  sub "\u07CE\u07F2\u07F3\u07EB" "ǘn"
+  sub "\u07CE\u07F2\u07F3\u07EF" "ǘün"
+  sub "\u07CE\u07F2\u07F3\u07EE" "ǘü’n"
+  sub "\u07CE\u07F2\u07F3\u07ED" "ǚn"
+  sub "\u07CE\u07F2\u07F3\u07F1" "ǚün"
+  sub "\u07CE\u07F2\u07F3\u07EC" "ǜn"
+  sub "\u07CE\u07F2\u07F3\u07F0" "ǜün"
+  sub "\u07CE\u07F2\u07F3" "ün"
+  # Foreign vowels with tone marks
+  sub "\u07CA\u07F3\u07EB" "ʻá"
+  sub "\u07CA\u07F3\u07EF" "ʻáa"
+  sub "\u07CA\u07F3\u07EE" "ʻáa’"
+  sub "\u07CA\u07F3\u07ED" "ʻǎ"
+  sub "\u07CA\u07F3\u07F1" "ʻǎa"
+  sub "\u07CA\u07F3\u07EC" "ʻà"
+  sub "\u07CA\u07F3\u07F0" "ʻàa"
+  sub "\u07CB\u07F3\u07EB" "ǝ́"
+  sub "\u07CB\u07F3\u07EF" "ǝ́ǝ"
+  sub "\u07CB\u07F3\u07EE" "ǝ́ǝ’"
+  sub "\u07CB\u07F3\u07ED" "ǝ̌"
+  sub "\u07CB\u07F3\u07F1" "ǝ̌ǝ"
+  sub "\u07CB\u07F3\u07EC" "ǝ̀"
+  sub "\u07CB\u07F3\u07F0" "ǝ̀ǝ"
+  sub "\u07CE\u07F3\u07EB" "ǘ"
+  sub "\u07CE\u07F3\u07EF" "ǘü"
+  sub "\u07CE\u07F3\u07EE" "ǘü’"
+  sub "\u07CE\u07F3\u07ED" "ǚ"
+  sub "\u07CE\u07F3\u07F1" "ǚü"
+  sub "\u07CE\u07F3\u07EC" "ǜ"
+  sub "\u07CE\u07F3\u07F0" "ǜü"
+  # Foreign vowels, unmarked: word-final -> acute + apostrophe; otherwise acute
+  sub {
+    from "\u07CA\u07F3"
+    to "ʻá’"
+    not_after nko_word
+  }
+  sub {
+    from "\u07CB\u07F3"
+    to "ǝ́’"
+    not_after nko_word
+  }
+  sub {
+    from "\u07CE\u07F3"
+    to "ǘ’"
+    not_after nko_word
+  }
+  sub "\u07CA\u07F3" "ʻá"
+  sub "\u07CB\u07F3" "ǝ́"
+  sub "\u07CE\u07F3" "ǘ"
+  # Native vowels with nasalization + tone (note 4: base + U+07F2 + tone)
+  sub "\u07CA\u07F2\u07EB" "án"
+  sub "\u07CA\u07F2\u07EF" "áan"
+  sub "\u07CA\u07F2\u07EE" "áa’n"
+  sub "\u07CA\u07F2\u07ED" "ǎn"
+  sub "\u07CA\u07F2\u07F1" "ǎan"
+  sub "\u07CA\u07F2\u07EC" "àn"
+  sub "\u07CA\u07F2\u07F0" "àan"
+  sub "\u07CA\u07F2" "an"
+  sub "\u07CB\u07F2\u07EB" "én"
+  sub "\u07CB\u07F2\u07EF" "éen"
+  sub "\u07CB\u07F2\u07EE" "ée’n"
+  sub "\u07CB\u07F2\u07ED" "ěn"
+  sub "\u07CB\u07F2\u07F1" "ěen"
+  sub "\u07CB\u07F2\u07EC" "èn"
+  sub "\u07CB\u07F2\u07F0" "èen"
+  sub "\u07CB\u07F2" "en"
+  sub "\u07CC\u07F2\u07EB" "ín"
+  sub "\u07CC\u07F2\u07EF" "íin"
+  sub "\u07CC\u07F2\u07EE" "íi’n"
+  sub "\u07CC\u07F2\u07ED" "ǐn"
+  sub "\u07CC\u07F2\u07F1" "ǐin"
+  sub "\u07CC\u07F2\u07EC" "ìn"
+  sub "\u07CC\u07F2\u07F0" "ìin"
+  sub "\u07CC\u07F2" "in"
+  sub "\u07CD\u07F2\u07EB" "ɛ́n"
+  sub "\u07CD\u07F2\u07EF" "ɛ́ɛn"
+  sub "\u07CD\u07F2\u07EE" "ɛ́ɛ’n"
+  sub "\u07CD\u07F2\u07ED" "ɛ̌n"
+  sub "\u07CD\u07F2\u07F1" "ɛ̌ɛn"
+  sub "\u07CD\u07F2\u07EC" "ɛ̀n"
+  sub "\u07CD\u07F2\u07F0" "ɛ̀ɛn"
+  sub "\u07CD\u07F2" "ɛn"
+  sub "\u07CE\u07F2\u07EB" "ún"
+  sub "\u07CE\u07F2\u07EF" "úun"
+  sub "\u07CE\u07F2\u07EE" "úu’n"
+  sub "\u07CE\u07F2\u07ED" "ǔn"
+  sub "\u07CE\u07F2\u07F1" "ǔun"
+  sub "\u07CE\u07F2\u07EC" "ùn"
+  sub "\u07CE\u07F2\u07F0" "ùun"
+  sub "\u07CE\u07F2" "un"
+  sub "\u07CF\u07F2\u07EB" "ón"
+  sub "\u07CF\u07F2\u07EF" "óon"
+  sub "\u07CF\u07F2\u07EE" "óo’n"
+  sub "\u07CF\u07F2\u07ED" "ǒn"
+  sub "\u07CF\u07F2\u07F1" "ǒon"
+  sub "\u07CF\u07F2\u07EC" "òn"
+  sub "\u07CF\u07F2\u07F0" "òon"
+  sub "\u07CF\u07F2" "on"
+  sub "\u07D0\u07F2\u07EB" "ɔ́n"
+  sub "\u07D0\u07F2\u07EF" "ɔ́ɔn"
+  sub "\u07D0\u07F2\u07EE" "ɔ́ɔ’n"
+  sub "\u07D0\u07F2\u07ED" "ɔ̌n"
+  sub "\u07D0\u07F2\u07F1" "ɔ̌ɔn"
+  sub "\u07D0\u07F2\u07EC" "ɔ̀n"
+  sub "\u07D0\u07F2\u07F0" "ɔ̀ɔn"
+  sub "\u07D0\u07F2" "ɔn"
+  # Native vowels with tone marks (Diacritics for vowels, p. 2)
+  sub "\u07CA\u07EB" "á"
+  sub "\u07CA\u07EF" "áa"
+  sub "\u07CA\u07EE" "áa’"
+  sub "\u07CA\u07ED" "ǎ"
+  sub "\u07CA\u07F1" "ǎa"
+  sub "\u07CA\u07EC" "à"
+  sub "\u07CA\u07F0" "àa"
+  sub "\u07CB\u07EB" "é"
+  sub "\u07CB\u07EF" "ée"
+  sub "\u07CB\u07EE" "ée’"
+  sub "\u07CB\u07ED" "ě"
+  sub "\u07CB\u07F1" "ěe"
+  sub "\u07CB\u07EC" "è"
+  sub "\u07CB\u07F0" "èe"
+  sub "\u07CC\u07EB" "í"
+  sub "\u07CC\u07EF" "íi"
+  sub "\u07CC\u07EE" "íi’"
+  sub "\u07CC\u07ED" "ǐ"
+  sub "\u07CC\u07F1" "ǐi"
+  sub "\u07CC\u07EC" "ì"
+  sub "\u07CC\u07F0" "ìi"
+  sub "\u07CD\u07EB" "ɛ́"
+  sub "\u07CD\u07EF" "ɛ́ɛ"
+  sub "\u07CD\u07EE" "ɛ́ɛ’"
+  sub "\u07CD\u07ED" "ɛ̌"
+  sub "\u07CD\u07F1" "ɛ̌ɛ"
+  sub "\u07CD\u07EC" "ɛ̀"
+  sub "\u07CD\u07F0" "ɛ̀ɛ"
+  sub "\u07CE\u07EB" "ú"
+  sub "\u07CE\u07EF" "úu"
+  sub "\u07CE\u07EE" "úu’"
+  sub "\u07CE\u07ED" "ǔ"
+  sub "\u07CE\u07F1" "ǔu"
+  sub "\u07CE\u07EC" "ù"
+  sub "\u07CE\u07F0" "ùu"
+  sub "\u07CF\u07EB" "ó"
+  sub "\u07CF\u07EF" "óo"
+  sub "\u07CF\u07EE" "óo’"
+  sub "\u07CF\u07ED" "ǒ"
+  sub "\u07CF\u07F1" "ǒo"
+  sub "\u07CF\u07EC" "ò"
+  sub "\u07CF\u07F0" "òo"
+  sub "\u07D0\u07EB" "ɔ́"
+  sub "\u07D0\u07EF" "ɔ́ɔ"
+  sub "\u07D0\u07EE" "ɔ́ɔ’"
+  sub "\u07D0\u07ED" "ɔ̌"
+  sub "\u07D0\u07F1" "ɔ̌ɔ"
+  sub "\u07D0\u07EC" "ɔ̀"
+  sub "\u07D0\u07F0" "ɔ̀ɔ"
+  # Native vowels, unmarked: word-final -> acute + apostrophe; otherwise acute
+  sub {
+    from "\u07CA"
+    to "á’"
+    not_after nko_word
+  }
+  sub {
+    from "\u07CB"
+    to "é’"
+    not_after nko_word
+  }
+  sub {
+    from "\u07CC"
+    to "í’"
+    not_after nko_word
+  }
+  sub {
+    from "\u07CD"
+    to "ɛ́’"
+    not_after nko_word
+  }
+  sub {
+    from "\u07CE"
+    to "ú’"
+    not_after nko_word
+  }
+  sub {
+    from "\u07CF"
+    to "ó’"
+    not_after nko_word
+  }
+  sub {
+    from "\u07D0"
+    to "ɔ́’"
+    not_after nko_word
+  }
+  sub "\u07CA" "á"
+  sub "\u07CB" "é"
+  sub "\u07CC" "í"
+  sub "\u07CD" "ɛ́"
+  sub "\u07CE" "ú"
+  sub "\u07CF" "ó"
+  sub "\u07D0" "ɔ́"
+  # Foreign sounds (p. 2): consonant + U+07ED / U+07F3 / U+07EB
+  sub "\u07D3\u07ED" "ɓ"
+  sub "\u07D5\u07ED" "ṭ"
+  sub "\u07D6\u07ED" "z"
+  sub "\u07D7\u07ED" "zh"
+  sub "\u07D8\u07ED" "ḍ"
+  sub "\u07D9\u07ED" "rh"
+  sub "\u07DB\u07ED" "sh"
+  sub "\u07DC\u07ED" "g"
+  sub "\u07DD\u07ED" "v"
+  sub "\u07DE\u07ED" "x"
+  sub "\u07DF\u07ED" "lh"
+  sub "\u07E1\u07ED" "mh"
+  sub "\u07E2\u07ED" "ŋ"
+  sub "\u07E4\u07ED" "kh"
+  sub "\u07E6\u07ED" "yh"
+  sub "\u07D6\u07F3" "ẓ"
+  sub "\u07D8\u07F3" "ɗ"
+  sub "\u07DB\u07F3" "th"
+  sub "\u07DC\u07F3" "kp"
+  sub "\u07DB\u07EB" "ṣ"
+  sub "\u07DC\u07EB" "ɣ"
+  sub "\u07DE\u07EB" "q"
+  # Consonants (p. 1)
+  sub "\u07D3" "b"
+  sub "\u07D4" "p"
+  sub "\u07D5" "t"
+  sub "\u07D6" "j"
+  sub "\u07D7" "c"
+  sub "\u07D8" "d"
+  sub "\u07D9" "r"
+  sub "\u07DA" "rr"
+  sub "\u07DB" "s"
+  sub "\u07DC" "gb"
+  sub "\u07DD" "f"
+  sub "\u07DE" "k"
+  sub "\u07DF" "l"
+  sub "\u07E0" "n"
+  sub "\u07E1" "m"
+  sub "\u07E2" "ɲ"
+  sub "\u07E3" "n"
+  sub "\u07E4" "h"
+  sub "\u07E5" "w"
+  sub "\u07E6" "y"
+  sub "\u07E7" "ɲ"
+  # Archaic (p. 1)
+  sub "\u07E8" "j"
+  sub "\u07E9" "c"
+  sub "\u07EA" "r"
+  # Syllabic nasal (p. 1): ߒ ń', ߒ߬ ǹ'
+  sub "\u07D2\u07EC" "ǹ'"
+  sub "\u07D2" "ń'"
+  # Ordinals (note 2): the table prints no romanization; the map follows LOC
+  # ScriptShifter's mandekan_nko table: ߁߭ -> 1ɔ́; other digits + U+07F2 -> digit + n
+  sub "\u07C1\u07ED" "1ɔ́"
+  sub "\u07C0\u07F2" "0n"
+  sub "\u07C1\u07F2" "1n"
+  sub "\u07C2\u07F2" "2n"
+  sub "\u07C3\u07F2" "3n"
+  sub "\u07C4\u07F2" "4n"
+  sub "\u07C5\u07F2" "5n"
+  sub "\u07C6\u07F2" "6n"
+  sub "\u07C7\u07F2" "7n"
+  sub "\u07C8\u07F2" "8n"
+  sub "\u07C9\u07F2" "9n"
+  # Numerals (p. 1)
+  sub "\u07C0" "0"
+  sub "\u07C1" "1"
+  sub "\u07C2" "2"
+  sub "\u07C3" "3"
+  sub "\u07C4" "4"
+  sub "\u07C5" "5"
+  sub "\u07C6" "6"
+  sub "\u07C7" "7"
+  sub "\u07C8" "8"
+  sub "\u07C9" "9"
+  # Punctuation and symbols (p. 1)
+  sub "\u07F4" "ʼ"
+  sub "\u07F5" "ʻ"
+  sub "\u07F8" ","
+  sub "\u060C" ","
+  sub "\u07F9" "!"
+  sub "\u061B" ";"
+  sub "\u061F" "?"
+  sub "\u07D1" ""
+}
+}

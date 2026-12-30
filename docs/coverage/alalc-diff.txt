@@ -6,15 +6,15 @@ Name -> code transcription: table names resolved to ISO 639 codes;
 each gap encoding must re-verify against the table document itself
 (refs/alalc/1997 + loc.gov) before encoding.
 
-Encoded tables: 73  |  GAP tables: 5  |
-corpus alalc maps: 102 (several tables carry multiple
+Encoded tables: 74  |  GAP tables: 4  |
+corpus alalc maps: 103 (several tables carry multiple
 script/year variants; some tables span multiple codes).
-Of the 5 gap tables, 2 have no map (Mandekan languages in N'ko
-script; Tod-Oirat-Old Kalmyk), Inuktitut and Syriac are
-covered by non-ALA-LC maps, and Non-Slavic Languages is a
-collective table. The 92 ALA-LC guide PDFs are held in the
-private-references collection (alalc/alalc-<lang>.pdf); the public
-collection holds one table document, alalc/1997/mongolia.pdf.
+Of the 4 gap tables, 1 has no map (Tod-Oirat-Old Kalmyk),
+Inuktitut and Syriac are covered by non-ALA-LC maps, and
+Non-Slavic Languages is a collective table. The 93 ALA-LC guide
+PDFs are held in the private-references collection
+(alalc/alalc-<lang>.pdf); the public collection holds one table
+document, alalc/1997/mongolia.pdf.
 
 == Encoded
 
@@ -60,6 +60,7 @@ collection holds one table document, alalc/1997/mongolia.pdf.
 * Malay (in Jawi-Arabic script) -> alalc-zsm-Arab-Latn-2011
 * Malayalam -> alalc-mal-Mlym-Latn-1997, alalc-mal-Mlym-Latn-2012
 * Manchu -> alalc-mnc-Mong-Latn-2012
+* Mandekan languages (in N'ko script) -> alalc-man-Nkoo-Latn-2026
 * Manipuri, Modern (Meitei script) -> alalc-mni-Mtei-Latn-2022
 * Marathi -> alalc-mar-Deva-Latn-1997, alalc-mar-Deva-Latn-2011
 * Mongolian -> alalc-mon-Cyrl-Latn-1997
@@ -95,7 +96,6 @@ collection holds one table document, alalc/1997/mongolia.pdf.
 == GAP tables (official tables with no corpus encoding)
 
 * Inuktitut -> iku (covered by bgnpcgn-iu-Cans-Latn-2013, a non-ALA-LC map)
-* Mandekan languages (in N'ko script) -> man
 * Non-Slavic Languages (in Cyrillic Script) -> meta (collective table: language-specific rules, no single romanization)
 * Syriac -> syr (covered by bgnpcgn-syc-Syrc-Latn-2011, a non-ALA-LC map)
 * Tod-Oirat-Old Kalmyk -> xal

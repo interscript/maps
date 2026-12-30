@@ -4,7 +4,7 @@ image:https://github.com/interscript/maps/actions/workflows/test.yml/badge.svg["
 == Introduction
 
 This repository is the single source of truth for Interscript's
-transliteration corpus: 459 authority-backed script conversion systems
+transliteration corpus: 474 authority-backed script conversion systems
 encoded in the "Interoperable Script Conversion" language (`.isc`).
 
 Interscript turns the world's transliteration standards from paper
@@ -72,7 +72,7 @@ bad-quality one; the deterministic maps are still in scope.
 
 Some verified maps have no archived source document in the public
 collection: most ALA-LC tables (one table document is held there of the
-78 in the catalogue; the private-references collection holds 92 ALA-LC
+78 in the catalogue; the private-references collection holds 93 ALA-LC
 guide PDFs), most ISO standards (only ISO 9, ISO 9984 and ISO/TR 11941
 are held), and the UN/UNGEGN schedules. These are archival gaps, not
 encoding gaps.

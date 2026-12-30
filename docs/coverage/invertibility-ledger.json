@@ -1736,6 +1736,42 @@
   "one_to_many_examples": {},
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "alalc-man-Nkoo-Latn-2026": {
+  "system": "ALA-LC:man-Nkoo:Latn:2026",
+  "file": "alalc-man-Nkoo-Latn-2026.isc",
+  "pairs": 237,
+  "context_rules": 11,
+  "many_to_one": 16,
+  "many_to_one_examples": {
+   ",": [
+    "،",
+    "߸"
+   ],
+   "c": [
+    "ߗ",
+    "ߩ"
+   ],
+   "j": [
+    "ߖ",
+    "ߨ"
+   ],
+   "n": [
+    "ߠ",
+    "ߣ"
+   ],
+   "r": [
+    "ߙ",
+    "ߪ"
+   ],
+   "á": [
+    "ߊ",
+    "ߊ߫"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "alalc-mar-Deva-Latn-1997": {
   "system": "ALA-LC:mar-Deva:Latn:1997",
   "file": "alalc-mar-Deva-Latn-1997.isc",
