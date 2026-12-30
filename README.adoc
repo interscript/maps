@@ -4,7 +4,7 @@ image:https://github.com/interscript/maps/actions/workflows/test.yml/badge.svg["
 == Introduction
 
 This repository is the single source of truth for Interscript's
-transliteration corpus: 459 authority-backed script conversion systems
+transliteration corpus: 474 authority-backed script conversion systems
 encoded in the "Interoperable Script Conversion" language (`.isc`).
 
 Interscript turns the world's transliteration standards from paper
