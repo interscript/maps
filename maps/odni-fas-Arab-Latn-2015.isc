@@ -116,6 +116,95 @@ tests {
    "حَسَن" ->  "hasan"
    "صَفَّار" ->  "saffar"
    "صَفَر" ->  "safar"
+# Exhaustive per-row tests for odni-fas-Arab-Latn-2015, generated from the source
+# document's table.
+# Source: ICS 630-01 Annex J, 2018 Revision (ANNEX J -
+# Persian-Farsi_Dari_Personal_Names_FLTS_2018_Revision (U).pdf), Farsi
+# section: Table for Transliteration by Letter or Symbol, pp. J-3-J-4
+# (Consonant rows ب..ی, Vowel (long/short) rows, Additional Symbols) with
+# Notes and Special Rules (pp. J-4-J-5); held source
+# interscript-private-references/ics-630-01/ANNEX J -
+# Persian-Farsi_Dari_Personal_Names_FLTS_2018_Revision (U).pdf (sha256
+# 062451077e5d1b43d281c83bb93784374ed4ad484d6cb41f7ac2c2e8afe33ee8). The
+# map's metadata description and notes match this 2018 Revision (the
+# original 2015 Annex J issued in the same folder lacks the 2018 notes such
+# as Compound first names / Kunyas / family marker of Al and prints a
+# different alef/yeh table). Extraction: PDF text layer, every value cell
+# cross-checked against the rendered 200 dpi page images (J-3/J-4). Testing
+# frames: alef vowel row in printed-context frames — initial short vowels اَ
+# -> a, اِ -> e, اُ -> o and final/medial long a با -> ba, باب -> bab; ain
+# initial عب -> b (not represented initially); heh non-final هب -> hb; alef
+# maksura final بى -> ba (the note's final-yeh a, as in Musa); vowel rows: آ
+# -> a and its short symbol bare fatha (◌َ) -> a; pish row long frame مُو ->
+# mu (damma + waw) and short damma ُ -> o; zir row long frame مِی -> mi
+# (kasra + Farsi yeh ی) and short kasra ِ -> e; generic shadda cell in
+# printed frames بّ -> bb, تّ -> tt, شّ -> sh (digraph exception), قّ -> gh;
+# hamza initial ءب -> b. Findings (map-vs-source, rows EXCLUDED, never
+# forced green; map untouched): 1. ک (kaf, U+06A9): printed k; the map's
+# U+06A9 rule is commented out (only Arabic ك U+0643 -> k is active), so ک
+# -> ک unchanged — row excluded. 2. ی (yeh, U+06CC): printed y; the map has
+# no standalone Farsi-yeh rule (06CC appears only in kasra / double-yeh
+# digraph contexts), so ی -> ی unchanged — row excluded (the vowel-row
+# long-i frame مِی -> mi passes via the kasra+06CC rule). 3. ه (heh do
+# cheshm): printed "h (final: eh)"; the map maps ه -> h unconditionally and
+# has no final-eh rule (its U+0629 ta marbuta rule -> ah keys a different
+# letter and carries the Dari value), so final به -> bh (printed beh) —
+# final frame excluded. 4. ع (ein): printed "' (not represented initially)";
+# initial عب -> b passes, but non-initial emits U+2018 LEFT SINGLE QUOTATION
+# MARK (بعد -> b‘d) vs the printed ASCII apostrophe — non-initial frame
+# excluded. 5. ء (hamzeh): printed "' (not represented initially)"; initial
+# ءب -> b passes, but non-initial emits U+2019 RIGHT SINGLE QUOTATION MARK
+# (بء -> b’) vs the printed ASCII apostrophe — non-initial frame excluded.
+# Observation: bare undiacritized alef ا passes through unchanged (the alef
+# vowel-row value is context-dependent; all printed-context frames pass).
+# Provenance artifact: scripts/row-sources/odni-fas-Arab-Latn-2015.json (46 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "ب" -> "b"
+  "پ" -> "p"
+  "ت" -> "t"
+  "ث" -> "s"
+  "ج" -> "j"
+  "چ" -> "ch"
+  "ح" -> "h"
+  "خ" -> "kh"
+  "د" -> "d"
+  "ذ" -> "z"
+  "ر" -> "r"
+  "ز" -> "z"
+  "ژ" -> "zh"
+  "س" -> "s"
+  "ش" -> "sh"
+  "ص" -> "s"
+  "ض" -> "z"
+  "ط" -> "t"
+  "ظ" -> "z"
+  "غ" -> "gh"
+  "ف" -> "f"
+  "عب" -> "b"
+  "ق" -> "gh"
+  "گ" -> "g"
+  "ل" -> "l"
+  "م" -> "m"
+  "ن" -> "n"
+  "و" -> "v"
+  "هب" -> "hb"
+  "بى" -> "ba"
+  "آ" -> "a"
+  "َ" -> "a"
+  "اَ" -> "a"
+  "اِ" -> "e"
+  "اُ" -> "o"
+  "با" -> "ba"
+  "باب" -> "bab"
+  "مُو" -> "mu"
+  "ُ" -> "o"
+  "مِی" -> "mi"
+  "ِ" -> "e"
+  "بّ" -> "bb"
+  "تّ" -> "tt"
+  "شّ" -> "sh"
+  "قّ" -> "gh"
+  "ءب" -> "b"
 }
 
 stage main {
