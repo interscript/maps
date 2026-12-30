@@ -56,11 +56,10 @@ link:docs/coverage/README.adoc[docs/coverage/README.adoc].
 
 === Held standards not yet encoded
 
-Five deterministic tables are held but not yet encoded. Each is a
-complete table with its own example rows; none needs training data to
-encode:
-
-* **BGN/PCGN** — Burmese, Hebrew, Khmer, Lao, and Shan.
+None. Every deterministic table held in the reference collection is
+encoded in the corpus; the last five — the BGN/PCGN systems for
+Burmese, Hebrew, Khmer, Lao, and Shan — are listed in
+link:docs/coverage/bgnpcgn-status.adoc[docs/coverage/bgnpcgn-status.adoc].
 
 === Not doing: neural models for five languages
 

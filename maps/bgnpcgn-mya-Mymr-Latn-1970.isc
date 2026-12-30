@@ -1,0 +1,1101 @@
+system "BGN-PCGN:mya-Mymr:Latn:1970" {
+
+metadata {
+  authority_id bgnpcgn
+  id 1970
+  language iso-639-2:mya
+  source_script Mymr
+  destination_script Latn
+  name "Romanization of Burmese (BGN/PCGN 1970)"
+  url https://www.gov.uk/government/publications/romanization-systems
+  creation_date 1970
+  confirmation_date 2017-10
+  description {    BGN/PCGN 1970 Agreement for the romanization of Burmese. This
+    system is an amplified restatement of the 1907 version of the Tables for the
+    Transliteration of Burmese into English, published in 1908 by the Office of the
+    Superintendent, Government Printing, Rangoon, Burma.
+
+    Transcribed from ROMANIZATION OF BURMESE (BGN/PCGN 1970 Agreement; checked
+    October 2017), held in interscript-references/bgn-pcgn. The PDF text layer
+    maps the asat glyph to U+1039 (the virama) and the kinzi to a legacy glyph;
+    the tables were transcribed from the rendered glyphs (the asat is U+103A in
+    standard Unicode and is so encoded here).
+
+    The Romanization columns show lowercase forms; uppercase and lowercase are
+    applied as appropriate by the caller. This map outputs lower case.
+  }
+
+  notes {
+    note "Consonant characters (table transcription, rows 1-18; Romanization column: value accompanied by a vowel / value when not accompanied by a vowel). 1. က ခ -> k, ka (g, ga after any roman script vowel, n, or ng, except as cited in note 5); 2. ဂ ဃ -> g, ga; 3. င -> ng, nga; 4. စ ဆ -> s, sa (z, za after any roman script vowel, n, or ng, except as cited in note 5); 5. ဇ ဈ -> z, za; 6. ည -> ny, nya; 7. တ ထ (ဋ) (ဌ) -> t, ta (d, da after any roman script vowel, n, or ng, except as cited in note 5); 8. ဒ (ဍ) (ဓ) (ဎ) -> d, da; 9. န ဏ -> n, na; 10. ပ ဖ -> p, pa (b, ba after any roman script vowel, n, or ng, except as cited in note 5); 11. ဗ ဘ -> b, ba; 12. မ -> m, ma; 13. ယ ရ -> y, ya; 14. လ (ဠ) -> l, la; 15. ဝ -> w, wa; 16. သ -> th, tha; 17. ဟ -> h, ha; 18. အ -> a, -, or not romanized (see Note 3)."
+
+    note "Consonant character combinations (table transcription, rows 1-6). 1. ◌ြ / ◌ျ -> Cy, Cya [remark: gy, gya after any roman script vowel, n, or ng, except as cited in note 5]; 2. ခြ / ချ -> ch, cha; 3. ◌ွ -> Cw, Cwa; 4. ◌ြွ / ◌ျွ -> Cyw, Cywa; 5. ◌ှ -> hC, hCa; 6. ရှ -> sh, sha. (In the source the remark quoted for row 1 is typeset in the remarks cell of row 2, along with the remark note 5.)"
+
+    note "Vowel characters (table transcription). Independent characters: ဧ ၏ -> e, -e; ဣ ဤ -> i, -i; ဥ ဦ -> u, -u; ဩ ေဩာ ဪ -> aw, -aw. Dependent characters: 1. ◌ာ ◌ါ -> a; 2. ေ◌ -> e; 3. ◌ဲ -> è (Unicode U+00E8); 4. ◌ိ ◌ီ -> i; 5. ◌ို -> o; 6. ◌ု ◌ူ -> u; 7. ေ◌ာ ေ◌ာ္ ေ◌ါ ေ◌ါ် -> aw."
+
+    note "Consonant characters with end-of-syllable marks (table transcription, rows 1-11). 1. က် et | ိုက် aik | ောက် auk; 2. င် in | ိုင် aing | ောင် aung; 3. စ် it; 4. ည် i, in, e (see Note 10); 5. တ် at | ိတ် eik | ုတ် ôk | ြတ် ut | ဝတ် wut | ေတ် it; 6. န် an | ိန် ein | ုန် ôn | ြန် un | ဝန် wun; 7. ပ် at | ိပ် eik | ုပ်္ ôk | ြပ် ut; 8. မ် an | ိမ် ein | ုမ် ôn | ြမ် un | ဝမ် wun; 9. ယ် è; 10. ဉ် in; 11. ံ an | ိံ ein | ံု ôn | ဝံ wun."
+
+    note "Marks (table transcription). End of syllable marks: ◌် (asat, U+103A). Vowel mark: ◌ (kinzi, င်္). Tone marks: ◌့ (U+1037) and ◌း (U+1038), not romanized. Numerals: ၀ ၁ ၂ ၃ ၄ ၅ ၆ ၇ ၈ ၉ -> 0 1 2 3 4 5 6 7 8 9."
+
+    note "Note 1. ◌ represents any consonant, C = its romanized equivalent, → = “is romanized”."
+    note "Note 2. A bare consonant or consonant combination gets the following a: မဒမ -> madama, အက -> aga, ကလိ -> kali, သာငယ် -> thangè, ပြစင် -> pyazin."
+    note "Note 3. Word-initial vowel-carrier အ is not romanized unless followed by a consonant without a vowel or end-of-syllable mark, in which case it is romanized a: အကာ -> aga, အိုဘဲ့ -> obè, အပ် -> at. A medial or final-syllable အ is rendered by a hyphen: မအူ -> ma-u, သီးပင်အိုင် -> Thibin-aing."
+    note "Note 4. Independent vowels take no hyphen at the start of a word, and a hyphen at a medial or final syllable: ဩဘာ -> awba, ဧဏီ -> eni, ကြေဧ -> kye-e, ကြောင်ဥကျဉ် -> kyaung-ugyin."
+    note "Note 5. Stacked consonants: the upper consonant is romanized first, then the lower, then the vowel/consonants: သဒ္ဒါ -> thadda, အန္ဒိမဘဝ -> andimabawa; alternative romanizations do not apply to the upper character: ဥက္ကဌ -> ukkada."
+    note "Note 6. n at the end of a syllable followed by g or y is romanized n-g, n-y; t followed by h is romanized t-h: အင်းကွတ် -> in-gut, ကွန်ရက် -> kun-yet, but ရွှေငန်း -> shwengan, ညိညာ -> nyinya, တိုင်အောင် -> taing-aung, ဟက်ဟက်ပက်ပက်ရယ် -> het-hetpetpetyè, but ဝသီ -> wathi."
+    note "Note 7. The tone marks ◌့ and ◌း are not represented: ဘေးမဲ့ -> bemè, တံ့စား -> tanza, ပြီးစီး -> pyizi."
+    note "Note 8. The vowel mark kinzi (◌, င်္) changes the preceding syllable from a to in: သင်္ဘော -> thinbaw, ဘင်္ဂလားအော် -> Bin-gala Aw, စင်္ကာပူ -> Sin-gabu."
+    note "Note 9. For ligatures and abbreviations, consult a reference source if a character does not appear in the tables."
+    note "Note 10. ည် is romanized i, in, or e depending on pronunciation."
+    note "Note 11. The Romanization columns show lowercase forms; apply upper and lower case as appropriate."
+
+    note "Implementation notes (deterministic; D). The map romanizes a consonant with its first (accompanied) value when followed by a vowel sign or medial and with its second value (plus inherent a) otherwise; end-of-syllable consonant + asat patterns use the “Consonant characters with end-of-syllable marks” table (ည် defaults to i, note 10); medial combinations use the consonant character combinations table; independent vowels, numerals and tone marks follow the tables. The voicing remark (g, ga etc. after a roman script vowel, n or ng, note 5 exceptions), note 3 (အ word-initial/medial hyphen), note 4 (independent-vowel hyphens), note 5 (stacked consonants), note 6 (n-g, n-y, t-h), note 8 (kinzi) and note 9 (ligatures/abbreviations) are contextual or lexical rules that are not applied by this map; they are transcribed above."
+  }
+}
+
+tests {
+  # consonant row (first form) + ာ: က
+  "\u1000\u102C" -> "ka"
+  # consonant row (bare) = second form: က
+  "\u1000" -> "ka"
+  # consonant row (first form) + ာ: ခ
+  "\u1001\u102C" -> "ka"
+  # consonant row (bare) = second form: ခ
+  "\u1001" -> "ka"
+  # consonant row (first form) + ာ: ဂ
+  "\u1002\u102C" -> "ga"
+  # consonant row (bare) = second form: ဂ
+  "\u1002" -> "ga"
+  # consonant row (first form) + ာ: ဃ
+  "\u1003\u102C" -> "ga"
+  # consonant row (bare) = second form: ဃ
+  "\u1003" -> "ga"
+  # consonant row (first form) + ာ: င
+  "\u1004\u102C" -> "nga"
+  # consonant row (bare) = second form: င
+  "\u1004" -> "nga"
+  # consonant row (first form) + ာ: စ
+  "\u1005\u102C" -> "sa"
+  # consonant row (bare) = second form: စ
+  "\u1005" -> "sa"
+  # consonant row (first form) + ာ: ဆ
+  "\u1006\u102C" -> "sa"
+  # consonant row (bare) = second form: ဆ
+  "\u1006" -> "sa"
+  # consonant row (first form) + ာ: ဇ
+  "\u1007\u102C" -> "za"
+  # consonant row (bare) = second form: ဇ
+  "\u1007" -> "za"
+  # consonant row (first form) + ာ: ဈ
+  "\u1008\u102C" -> "za"
+  # consonant row (bare) = second form: ဈ
+  "\u1008" -> "za"
+  # consonant row (first form) + ာ: ည
+  "\u100A\u102C" -> "nya"
+  # consonant row (bare) = second form: ည
+  "\u100A" -> "nya"
+  # consonant row (first form) + ာ: တ
+  "\u1010\u102C" -> "ta"
+  # consonant row (bare) = second form: တ
+  "\u1010" -> "ta"
+  # consonant row (first form) + ာ: ထ
+  "\u1011\u102C" -> "ta"
+  # consonant row (bare) = second form: ထ
+  "\u1011" -> "ta"
+  # consonant row (first form) + ာ: ဋ
+  "\u100B\u102C" -> "ta"
+  # consonant row (bare) = second form: ဋ
+  "\u100B" -> "ta"
+  # consonant row (first form) + ာ: ဌ
+  "\u100C\u102C" -> "ta"
+  # consonant row (bare) = second form: ဌ
+  "\u100C" -> "ta"
+  # consonant row (first form) + ာ: ဒ
+  "\u1012\u102C" -> "da"
+  # consonant row (bare) = second form: ဒ
+  "\u1012" -> "da"
+  # consonant row (first form) + ာ: ဍ
+  "\u100D\u102C" -> "da"
+  # consonant row (bare) = second form: ဍ
+  "\u100D" -> "da"
+  # consonant row (first form) + ာ: ဓ
+  "\u1013\u102C" -> "da"
+  # consonant row (bare) = second form: ဓ
+  "\u1013" -> "da"
+  # consonant row (first form) + ာ: ဎ
+  "\u100E\u102C" -> "da"
+  # consonant row (bare) = second form: ဎ
+  "\u100E" -> "da"
+  # consonant row (first form) + ာ: န
+  "\u1014\u102C" -> "na"
+  # consonant row (bare) = second form: န
+  "\u1014" -> "na"
+  # consonant row (first form) + ာ: ဏ
+  "\u100F\u102C" -> "na"
+  # consonant row (bare) = second form: ဏ
+  "\u100F" -> "na"
+  # consonant row (first form) + ာ: ပ
+  "\u1015\u102C" -> "pa"
+  # consonant row (bare) = second form: ပ
+  "\u1015" -> "pa"
+  # consonant row (first form) + ာ: ဖ
+  "\u1016\u102C" -> "pa"
+  # consonant row (bare) = second form: ဖ
+  "\u1016" -> "pa"
+  # consonant row (first form) + ာ: ဗ
+  "\u1017\u102C" -> "ba"
+  # consonant row (bare) = second form: ဗ
+  "\u1017" -> "ba"
+  # consonant row (first form) + ာ: ဘ
+  "\u1018\u102C" -> "ba"
+  # consonant row (bare) = second form: ဘ
+  "\u1018" -> "ba"
+  # consonant row (first form) + ာ: မ
+  "\u1019\u102C" -> "ma"
+  # consonant row (bare) = second form: မ
+  "\u1019" -> "ma"
+  # consonant row (first form) + ာ: ယ
+  "\u101A\u102C" -> "ya"
+  # consonant row (bare) = second form: ယ
+  "\u101A" -> "ya"
+  # consonant row (first form) + ာ: ရ
+  "\u101B\u102C" -> "ya"
+  # consonant row (bare) = second form: ရ
+  "\u101B" -> "ya"
+  # consonant row (first form) + ာ: လ
+  "\u101C\u102C" -> "la"
+  # consonant row (bare) = second form: လ
+  "\u101C" -> "la"
+  # consonant row (first form) + ာ: ဠ
+  "\u1020\u102C" -> "la"
+  # consonant row (bare) = second form: ဠ
+  "\u1020" -> "la"
+  # consonant row (first form) + ာ: ဝ
+  "\u101D\u102C" -> "wa"
+  # consonant row (bare) = second form: ဝ
+  "\u101D" -> "wa"
+  # consonant row (first form) + ာ: သ
+  "\u101E\u102C" -> "tha"
+  # consonant row (bare) = second form: သ
+  "\u101E" -> "tha"
+  # consonant row (first form) + ာ: ဟ
+  "\u101F\u102C" -> "ha"
+  # consonant row (bare) = second form: ဟ
+  "\u101F" -> "ha"
+  # vowel row 1: ာ -> a
+  "\u1000\u102C" -> "ka"
+  # vowel row 1: ါ -> a
+  "\u1000\u102B" -> "ka"
+  # vowel row 2: ေ -> e
+  "\u1000\u1031" -> "ke"
+  # vowel row 3: ဲ -> è
+  "\u1000\u1032" -> "k\u00E8"
+  # vowel row 4: ိ -> i
+  "\u1000\u102D" -> "ki"
+  # vowel row 4: ီ -> i
+  "\u1000\u102E" -> "ki"
+  # vowel row 5: ို -> o
+  "\u1000\u102D\u102F" -> "ko"
+  # vowel row 6: ု -> u
+  "\u1000\u102F" -> "ku"
+  # vowel row 6: ူ -> u
+  "\u1000\u1030" -> "ku"
+  # vowel row 7: ေ◌ာ -> aw
+  "\u1000\u1031\u102C" -> "kaw"
+  # vowel row 7: ေ◌ါ -> aw
+  "\u1000\u1031\u102B" -> "kaw"
+  # independent vowel \u1027
+  "\u1027" -> "e"
+  # independent vowel \u104F
+  "\u104F" -> "-e"
+  # independent vowel \u1023
+  "\u1023" -> "i"
+  # independent vowel \u1024
+  "\u1024" -> "-i"
+  # independent vowel \u1025
+  "\u1025" -> "u"
+  # independent vowel \u1026
+  "\u1026" -> "-u"
+  # independent vowel \u1029
+  "\u1029" -> "aw"
+  # independent vowel \u104A
+  "\u104A" -> "aw"
+  # independent vowel \u102A
+  "\u102A" -> "-aw"
+  # numerals
+  "\u1040" -> "0"
+  "\u1041" -> "1"
+  "\u1042" -> "2"
+  "\u1043" -> "3"
+  "\u1044" -> "4"
+  "\u1045" -> "5"
+  "\u1046" -> "6"
+  "\u1047" -> "7"
+  "\u1048" -> "8"
+  "\u1049" -> "9"
+  # note 7: ဘေးမဲ့ -> bemè
+  "\u1018\u1031\u1038\u1019\u1032\u1037" -> "bem\u00E8"
+  # note 7: တံ့စား -> tanza
+  "\u1010\u1036\u1037\u1005\u102C\u1038" -> "tanza"
+  # note 7: ပြီးစီး -> pyizi
+  "\u1015\u103C\u102E\u1038\u1005\u102E\u1038" -> "pyizi"
+  # end-of-syllable \u1000\u103A -> et
+  "\u1000\u1000\u103A" -> "ket"
+  # end-of-syllable \u102D\u102F\u1000\u103A -> aik
+  "\u1000\u102D\u102F\u1000\u103A" -> "kaik"
+  # end-of-syllable \u1031\u102C\u1000\u103A -> auk
+  "\u1000\u1031\u102C\u1000\u103A" -> "kauk"
+  # end-of-syllable \u1004\u103A -> in
+  "\u1000\u1004\u103A" -> "kin"
+  # end-of-syllable \u102D\u102F\u1004\u103A -> aing
+  "\u1000\u102D\u102F\u1004\u103A" -> "kaing"
+  # end-of-syllable \u1031\u102C\u1004\u103A -> aung
+  "\u1000\u1031\u102C\u1004\u103A" -> "kaung"
+  # end-of-syllable \u1005\u103A -> it
+  "\u1000\u1005\u103A" -> "kit"
+  # end-of-syllable \u100A\u103A -> i
+  "\u1000\u100A\u103A" -> "ki"
+  # end-of-syllable \u1010\u103A -> at
+  "\u1000\u1010\u103A" -> "kat"
+  # end-of-syllable \u102D\u1010\u103A -> eik
+  "\u1000\u102D\u1010\u103A" -> "keik"
+  # end-of-syllable \u102F\u1010\u103A -> ôk
+  "\u1000\u102F\u1010\u103A" -> "k\u00F4k"
+  # end-of-syllable \u103C\u1010\u103A -> ut
+  "\u1000\u103C\u1010\u103A" -> "kut"
+  # end-of-syllable \u101D\u1010\u103A -> wut
+  "\u1000\u101D\u1010\u103A" -> "kwut"
+  # end-of-syllable \u1031\u1010\u103A -> it
+  "\u1000\u1031\u1010\u103A" -> "kit"
+  # end-of-syllable \u1014\u103A -> an
+  "\u1000\u1014\u103A" -> "kan"
+  # end-of-syllable \u102D\u1014\u103A -> ein
+  "\u1000\u102D\u1014\u103A" -> "kein"
+  # end-of-syllable \u102F\u1014\u103A -> ôn
+  "\u1000\u102F\u1014\u103A" -> "k\u00F4n"
+  # end-of-syllable \u103C\u1014\u103A -> un
+  "\u1000\u103C\u1014\u103A" -> "kun"
+  # end-of-syllable \u101D\u1014\u103A -> wun
+  "\u1000\u101D\u1014\u103A" -> "kwun"
+  # end-of-syllable \u1015\u103A -> at
+  "\u1000\u1015\u103A" -> "kat"
+  # end-of-syllable \u102D\u1015\u103A -> eik
+  "\u1000\u102D\u1015\u103A" -> "keik"
+  # end-of-syllable \u102F\u1015\u103A -> ôk
+  "\u1000\u102F\u1015\u103A" -> "k\u00F4k"
+  # end-of-syllable \u103C\u1015\u103A -> ut
+  "\u1000\u103C\u1015\u103A" -> "kut"
+  # end-of-syllable \u1019\u103A -> an
+  "\u1000\u1019\u103A" -> "kan"
+  # end-of-syllable \u102D\u1019\u103A -> ein
+  "\u1000\u102D\u1019\u103A" -> "kein"
+  # end-of-syllable \u102F\u1019\u103A -> ôn
+  "\u1000\u102F\u1019\u103A" -> "k\u00F4n"
+  # end-of-syllable \u103C\u1019\u103A -> un
+  "\u1000\u103C\u1019\u103A" -> "kun"
+  # end-of-syllable \u101D\u1019\u103A -> wun
+  "\u1000\u101D\u1019\u103A" -> "kwun"
+  # end-of-syllable \u101A\u103A -> è
+  "\u1000\u101A\u103A" -> "k\u00E8"
+  # end-of-syllable \u1009\u103A -> in
+  "\u1000\u1009\u103A" -> "kin"
+  # end-of-syllable \u1036 -> an
+  "\u1000\u1036" -> "kan"
+  # end-of-syllable \u102D\u1036 -> ein
+  "\u1000\u102D\u1036" -> "kein"
+  # end-of-syllable \u1036\u102F -> ôn
+  "\u1000\u1036\u102F" -> "k\u00F4n"
+  # end-of-syllable \u101D\u1036 -> wun
+  "\u1000\u101D\u1036" -> "kwun"
+  # note/table row 2: ချ -> cha
+  "\u1001\u103B" -> "cha"
+  # table row 2: ခြ -> cha
+  "\u1001\u103C" -> "cha"
+  # table row 6: ရှ -> sha
+  "\u101B\u103E" -> "sha"
+  # medial row 1: ကျာ -> kya
+  "\u1000\u103B\u102C" -> "kya"
+  # medial row 1: ကျ -> kya
+  "\u1000\u103B" -> "kya"
+  # medial row 1: ကြာ -> kya
+  "\u1000\u103C\u102C" -> "kya"
+  # medial row 3: ကွာ -> kwa
+  "\u1000\u103D\u102C" -> "kwa"
+  # medial row 3: ကွ -> kwa
+  "\u1000\u103D" -> "kwa"
+  # medial row 4: ကျွ -> kywa
+  "\u1000\u103B\u103D" -> "kywa"
+  # medial row 5: ကှ -> hka
+  "\u1000\u103E" -> "hka"
+  # note 2: မဒမ -> madama
+  "\u1019\u1012\u1019" -> "madama"
+  # note 2: အက -> aga
+  "\u1021\u1000" -> "aga"
+  # note 2: ကလိ -> kali
+  "\u1000\u101C\u102D" -> "kali"
+  # note 2: သာငယ် -> thangè
+  "\u101E\u102C\u1004\u101A\u103A" -> "thang\u00E8"
+  # note 2: ပြစင် -> pyazin
+  "\u1015\u103C\u1005\u1004\u103A" -> "pyazin"
+}
+
+stage main {
+  # Block 1: consonant characters with end-of-syllable marks (table rows 1-11)
+  parallel {
+    sub "\u102D\u102F\u1000\u103A" "aik"
+    sub "\u1031\u102C\u1000\u103A" "auk"
+    sub "\u102D\u102F\u1004\u103A" "aing"
+    sub "\u1031\u102C\u1004\u103A" "aung"
+    sub "\u102D\u1010\u103A" "eik"
+    sub "\u102F\u1010\u103A" "\u00F4k"
+    sub "\u103C\u1010\u103A" "ut"
+    sub "\u101D\u1010\u103A" "wut"
+    sub "\u1031\u1010\u103A" "it"
+    sub "\u102D\u1014\u103A" "ein"
+    sub "\u102F\u1014\u103A" "\u00F4n"
+    sub "\u103C\u1014\u103A" "un"
+    sub "\u101D\u1014\u103A" "wun"
+    sub "\u102D\u1015\u103A" "eik"
+    sub "\u102F\u1015\u103A" "\u00F4k"
+    sub "\u103C\u1015\u103A" "ut"
+    sub "\u102D\u1019\u103A" "ein"
+    sub "\u102F\u1019\u103A" "\u00F4n"
+    sub "\u103C\u1019\u103A" "un"
+    sub "\u101D\u1019\u103A" "wun"
+    sub "\u1000\u103A" "et"
+    sub "\u1004\u103A" "in"
+    sub "\u1005\u103A" "it"
+    sub "\u100A\u103A" "i"
+    sub "\u1010\u103A" "at"
+    sub "\u1014\u103A" "an"
+    sub "\u1015\u103A" "at"
+    sub "\u1019\u103A" "an"
+    sub "\u101A\u103A" "\u00E8"
+    sub "\u1009\u103A" "in"
+    sub "\u102D\u1036" "ein"
+    sub "\u1036\u102F" "\u00F4n"
+    sub "\u101D\u1036" "wun"
+    sub "\u1036" "an"
+  }
+
+  # Block 2: independent vowels, numerals, tone marks (not romanized)
+  parallel {
+    sub "\u1027" "e"
+    sub "\u104F" "-e"
+    sub "\u1023" "i"
+    sub "\u1024" "-i"
+    sub "\u1025" "u"
+    sub "\u1026" "-u"
+    sub "\u1029" "aw"
+    sub "\u104A" "aw"
+    sub "\u102A" "-aw"
+    sub "\u1040" "0"
+    sub "\u1041" "1"
+    sub "\u1042" "2"
+    sub "\u1043" "3"
+    sub "\u1044" "4"
+    sub "\u1045" "5"
+    sub "\u1046" "6"
+    sub "\u1047" "7"
+    sub "\u1048" "8"
+    sub "\u1049" "9"
+    sub "\u1037" ""
+    sub "\u1038" ""
+  }
+
+  # Block 3: vowel ေ (row 2 -> e; row 7 rows -> aw); U+1031 follows the consonant
+  parallel {
+    sub "\u1000\u1031\u102B\u103A" "kaw"
+    sub "\u1000\u1031\u102C\u103A" "kaw"
+    sub "\u1000\u1031\u102C" "kaw"
+    sub "\u1000\u1031\u102B" "kaw"
+    sub "\u1000\u1031" "ke"
+    sub "\u1001\u1031\u102B\u103A" "kaw"
+    sub "\u1001\u1031\u102C\u103A" "kaw"
+    sub "\u1001\u1031\u102C" "kaw"
+    sub "\u1001\u1031\u102B" "kaw"
+    sub "\u1001\u1031" "ke"
+    sub "\u1002\u1031\u102B\u103A" "gaw"
+    sub "\u1002\u1031\u102C\u103A" "gaw"
+    sub "\u1002\u1031\u102C" "gaw"
+    sub "\u1002\u1031\u102B" "gaw"
+    sub "\u1002\u1031" "ge"
+    sub "\u1003\u1031\u102B\u103A" "gaw"
+    sub "\u1003\u1031\u102C\u103A" "gaw"
+    sub "\u1003\u1031\u102C" "gaw"
+    sub "\u1003\u1031\u102B" "gaw"
+    sub "\u1003\u1031" "ge"
+    sub "\u1004\u1031\u102B\u103A" "ngaw"
+    sub "\u1004\u1031\u102C\u103A" "ngaw"
+    sub "\u1004\u1031\u102C" "ngaw"
+    sub "\u1004\u1031\u102B" "ngaw"
+    sub "\u1004\u1031" "nge"
+    sub "\u1005\u1031\u102B\u103A" "saw"
+    sub "\u1005\u1031\u102C\u103A" "saw"
+    sub "\u1005\u1031\u102C" "saw"
+    sub "\u1005\u1031\u102B" "saw"
+    sub "\u1005\u1031" "se"
+    sub "\u1006\u1031\u102B\u103A" "saw"
+    sub "\u1006\u1031\u102C\u103A" "saw"
+    sub "\u1006\u1031\u102C" "saw"
+    sub "\u1006\u1031\u102B" "saw"
+    sub "\u1006\u1031" "se"
+    sub "\u1007\u1031\u102B\u103A" "zaw"
+    sub "\u1007\u1031\u102C\u103A" "zaw"
+    sub "\u1007\u1031\u102C" "zaw"
+    sub "\u1007\u1031\u102B" "zaw"
+    sub "\u1007\u1031" "ze"
+    sub "\u1008\u1031\u102B\u103A" "zaw"
+    sub "\u1008\u1031\u102C\u103A" "zaw"
+    sub "\u1008\u1031\u102C" "zaw"
+    sub "\u1008\u1031\u102B" "zaw"
+    sub "\u1008\u1031" "ze"
+    sub "\u100A\u1031\u102B\u103A" "nyaw"
+    sub "\u100A\u1031\u102C\u103A" "nyaw"
+    sub "\u100A\u1031\u102C" "nyaw"
+    sub "\u100A\u1031\u102B" "nyaw"
+    sub "\u100A\u1031" "nye"
+    sub "\u1010\u1031\u102B\u103A" "taw"
+    sub "\u1010\u1031\u102C\u103A" "taw"
+    sub "\u1010\u1031\u102C" "taw"
+    sub "\u1010\u1031\u102B" "taw"
+    sub "\u1010\u1031" "te"
+    sub "\u1011\u1031\u102B\u103A" "taw"
+    sub "\u1011\u1031\u102C\u103A" "taw"
+    sub "\u1011\u1031\u102C" "taw"
+    sub "\u1011\u1031\u102B" "taw"
+    sub "\u1011\u1031" "te"
+    sub "\u100B\u1031\u102B\u103A" "taw"
+    sub "\u100B\u1031\u102C\u103A" "taw"
+    sub "\u100B\u1031\u102C" "taw"
+    sub "\u100B\u1031\u102B" "taw"
+    sub "\u100B\u1031" "te"
+    sub "\u100C\u1031\u102B\u103A" "taw"
+    sub "\u100C\u1031\u102C\u103A" "taw"
+    sub "\u100C\u1031\u102C" "taw"
+    sub "\u100C\u1031\u102B" "taw"
+    sub "\u100C\u1031" "te"
+    sub "\u1012\u1031\u102B\u103A" "daw"
+    sub "\u1012\u1031\u102C\u103A" "daw"
+    sub "\u1012\u1031\u102C" "daw"
+    sub "\u1012\u1031\u102B" "daw"
+    sub "\u1012\u1031" "de"
+    sub "\u100D\u1031\u102B\u103A" "daw"
+    sub "\u100D\u1031\u102C\u103A" "daw"
+    sub "\u100D\u1031\u102C" "daw"
+    sub "\u100D\u1031\u102B" "daw"
+    sub "\u100D\u1031" "de"
+    sub "\u1013\u1031\u102B\u103A" "daw"
+    sub "\u1013\u1031\u102C\u103A" "daw"
+    sub "\u1013\u1031\u102C" "daw"
+    sub "\u1013\u1031\u102B" "daw"
+    sub "\u1013\u1031" "de"
+    sub "\u100E\u1031\u102B\u103A" "daw"
+    sub "\u100E\u1031\u102C\u103A" "daw"
+    sub "\u100E\u1031\u102C" "daw"
+    sub "\u100E\u1031\u102B" "daw"
+    sub "\u100E\u1031" "de"
+    sub "\u1014\u1031\u102B\u103A" "naw"
+    sub "\u1014\u1031\u102C\u103A" "naw"
+    sub "\u1014\u1031\u102C" "naw"
+    sub "\u1014\u1031\u102B" "naw"
+    sub "\u1014\u1031" "ne"
+    sub "\u100F\u1031\u102B\u103A" "naw"
+    sub "\u100F\u1031\u102C\u103A" "naw"
+    sub "\u100F\u1031\u102C" "naw"
+    sub "\u100F\u1031\u102B" "naw"
+    sub "\u100F\u1031" "ne"
+    sub "\u1015\u1031\u102B\u103A" "paw"
+    sub "\u1015\u1031\u102C\u103A" "paw"
+    sub "\u1015\u1031\u102C" "paw"
+    sub "\u1015\u1031\u102B" "paw"
+    sub "\u1015\u1031" "pe"
+    sub "\u1016\u1031\u102B\u103A" "paw"
+    sub "\u1016\u1031\u102C\u103A" "paw"
+    sub "\u1016\u1031\u102C" "paw"
+    sub "\u1016\u1031\u102B" "paw"
+    sub "\u1016\u1031" "pe"
+    sub "\u1017\u1031\u102B\u103A" "baw"
+    sub "\u1017\u1031\u102C\u103A" "baw"
+    sub "\u1017\u1031\u102C" "baw"
+    sub "\u1017\u1031\u102B" "baw"
+    sub "\u1017\u1031" "be"
+    sub "\u1018\u1031\u102B\u103A" "baw"
+    sub "\u1018\u1031\u102C\u103A" "baw"
+    sub "\u1018\u1031\u102C" "baw"
+    sub "\u1018\u1031\u102B" "baw"
+    sub "\u1018\u1031" "be"
+    sub "\u1019\u1031\u102B\u103A" "maw"
+    sub "\u1019\u1031\u102C\u103A" "maw"
+    sub "\u1019\u1031\u102C" "maw"
+    sub "\u1019\u1031\u102B" "maw"
+    sub "\u1019\u1031" "me"
+    sub "\u101A\u1031\u102B\u103A" "yaw"
+    sub "\u101A\u1031\u102C\u103A" "yaw"
+    sub "\u101A\u1031\u102C" "yaw"
+    sub "\u101A\u1031\u102B" "yaw"
+    sub "\u101A\u1031" "ye"
+    sub "\u101B\u1031\u102B\u103A" "yaw"
+    sub "\u101B\u1031\u102C\u103A" "yaw"
+    sub "\u101B\u1031\u102C" "yaw"
+    sub "\u101B\u1031\u102B" "yaw"
+    sub "\u101B\u1031" "ye"
+    sub "\u101C\u1031\u102B\u103A" "law"
+    sub "\u101C\u1031\u102C\u103A" "law"
+    sub "\u101C\u1031\u102C" "law"
+    sub "\u101C\u1031\u102B" "law"
+    sub "\u101C\u1031" "le"
+    sub "\u1020\u1031\u102B\u103A" "law"
+    sub "\u1020\u1031\u102C\u103A" "law"
+    sub "\u1020\u1031\u102C" "law"
+    sub "\u1020\u1031\u102B" "law"
+    sub "\u1020\u1031" "le"
+    sub "\u101D\u1031\u102B\u103A" "waw"
+    sub "\u101D\u1031\u102C\u103A" "waw"
+    sub "\u101D\u1031\u102C" "waw"
+    sub "\u101D\u1031\u102B" "waw"
+    sub "\u101D\u1031" "we"
+    sub "\u101E\u1031\u102B\u103A" "thaw"
+    sub "\u101E\u1031\u102C\u103A" "thaw"
+    sub "\u101E\u1031\u102C" "thaw"
+    sub "\u101E\u1031\u102B" "thaw"
+    sub "\u101E\u1031" "the"
+    sub "\u101F\u1031\u102B\u103A" "haw"
+    sub "\u101F\u1031\u102C\u103A" "haw"
+    sub "\u101F\u1031\u102C" "haw"
+    sub "\u101F\u1031\u102B" "haw"
+    sub "\u101F\u1031" "he"
+    sub "\u1021\u1031\u102B\u103A" "aaw"
+    sub "\u1021\u1031\u102C\u103A" "aaw"
+    sub "\u1021\u1031\u102C" "aaw"
+    sub "\u1021\u1031\u102B" "aaw"
+    sub "\u1021\u1031" "ae"
+  }
+
+  # Block 3b: အ (note 3): a before a consonant, otherwise not romanized
+  parallel {
+    sub { from "\u1021" to "a" after any("\u1000\u1001\u1002\u1003\u1004\u1005\u1006\u1007\u1008\u100A\u1010\u1011\u100B\u100C\u1012\u100D\u1013\u100E\u1014\u100F\u1015\u1016\u1017\u1018\u1019\u101A\u101B\u101C\u1020\u101D\u101E\u101F\u1021") }
+    sub { from "\u1021" to "" not_after any("\u1000\u1001\u1002\u1003\u1004\u1005\u1006\u1007\u1008\u100A\u1010\u1011\u100B\u100C\u1012\u100D\u1013\u100E\u1014\u100F\u1015\u1016\u1017\u1018\u1019\u101A\u101B\u101C\u1020\u101D\u101E\u101F\u1021") }
+  }
+
+  # Block 4: consonant character combinations (table): medial clusters, bare vs
+  # followed by a vowel sign
+  parallel {
+    sub { from "\u1000\u103B\u103D" to "kyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1000\u103B\u103D" to "kywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1000\u103C\u103D" to "kyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1000\u103C\u103D" to "kywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1000\u103E" to "hk" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1000\u103E" to "hka" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1000\u103B" to "ky" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1000\u103B" to "kya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1000\u103C" to "ky" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1000\u103C" to "kya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1000\u103D" to "kw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1000\u103D" to "kwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103B" to "ch" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103B" to "cha" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103C" to "ch" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103C" to "cha" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103B\u103D" to "kyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103B\u103D" to "kywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103C\u103D" to "kyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103C\u103D" to "kywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103E" to "hk" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103E" to "hka" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103B" to "ky" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103B" to "kya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103C" to "ky" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103C" to "kya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103D" to "kw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1001\u103D" to "kwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103B\u103D" to "gyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103B\u103D" to "gywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103C\u103D" to "gyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103C\u103D" to "gywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103E" to "hg" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103E" to "hga" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103B" to "gy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103B" to "gya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103C" to "gy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103C" to "gya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103D" to "gw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1002\u103D" to "gwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103B\u103D" to "gyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103B\u103D" to "gywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103C\u103D" to "gyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103C\u103D" to "gywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103E" to "hg" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103E" to "hga" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103B" to "gy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103B" to "gya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103C" to "gy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103C" to "gya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103D" to "gw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1003\u103D" to "gwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103B\u103D" to "ngyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103B\u103D" to "ngywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103C\u103D" to "ngyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103C\u103D" to "ngywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103E" to "hng" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103E" to "hnga" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103B" to "ngy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103B" to "ngya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103C" to "ngy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103C" to "ngya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103D" to "ngw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1004\u103D" to "ngwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103B\u103D" to "syw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103B\u103D" to "sywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103C\u103D" to "syw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103C\u103D" to "sywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103E" to "hs" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103E" to "hsa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103B" to "sy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103B" to "sya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103C" to "sy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103C" to "sya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103D" to "sw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1005\u103D" to "swa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103B\u103D" to "syw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103B\u103D" to "sywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103C\u103D" to "syw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103C\u103D" to "sywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103E" to "hs" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103E" to "hsa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103B" to "sy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103B" to "sya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103C" to "sy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103C" to "sya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103D" to "sw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1006\u103D" to "swa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103B\u103D" to "zyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103B\u103D" to "zywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103C\u103D" to "zyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103C\u103D" to "zywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103E" to "hz" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103E" to "hza" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103B" to "zy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103B" to "zya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103C" to "zy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103C" to "zya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103D" to "zw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1007\u103D" to "zwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103B\u103D" to "zyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103B\u103D" to "zywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103C\u103D" to "zyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103C\u103D" to "zywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103E" to "hz" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103E" to "hza" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103B" to "zy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103B" to "zya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103C" to "zy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103C" to "zya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103D" to "zw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1008\u103D" to "zwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103B\u103D" to "nyyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103B\u103D" to "nyywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103C\u103D" to "nyyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103C\u103D" to "nyywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103E" to "hny" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103E" to "hnya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103B" to "nyy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103B" to "nyya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103C" to "nyy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103C" to "nyya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103D" to "nyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100A\u103D" to "nywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103B\u103D" to "tyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103B\u103D" to "tywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103C\u103D" to "tyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103C\u103D" to "tywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103E" to "ht" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103E" to "hta" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103B" to "ty" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103B" to "tya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103C" to "ty" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103C" to "tya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103D" to "tw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1010\u103D" to "twa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103B\u103D" to "tyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103B\u103D" to "tywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103C\u103D" to "tyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103C\u103D" to "tywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103E" to "ht" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103E" to "hta" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103B" to "ty" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103B" to "tya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103C" to "ty" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103C" to "tya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103D" to "tw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1011\u103D" to "twa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103B\u103D" to "tyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103B\u103D" to "tywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103C\u103D" to "tyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103C\u103D" to "tywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103E" to "ht" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103E" to "hta" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103B" to "ty" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103B" to "tya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103C" to "ty" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103C" to "tya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103D" to "tw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100B\u103D" to "twa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103B\u103D" to "tyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103B\u103D" to "tywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103C\u103D" to "tyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103C\u103D" to "tywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103E" to "ht" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103E" to "hta" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103B" to "ty" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103B" to "tya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103C" to "ty" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103C" to "tya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103D" to "tw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100C\u103D" to "twa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103B\u103D" to "dyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103B\u103D" to "dywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103C\u103D" to "dyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103C\u103D" to "dywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103E" to "hd" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103E" to "hda" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103B" to "dy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103B" to "dya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103C" to "dy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103C" to "dya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103D" to "dw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1012\u103D" to "dwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103B\u103D" to "dyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103B\u103D" to "dywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103C\u103D" to "dyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103C\u103D" to "dywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103E" to "hd" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103E" to "hda" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103B" to "dy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103B" to "dya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103C" to "dy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103C" to "dya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103D" to "dw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100D\u103D" to "dwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103B\u103D" to "dyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103B\u103D" to "dywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103C\u103D" to "dyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103C\u103D" to "dywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103E" to "hd" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103E" to "hda" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103B" to "dy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103B" to "dya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103C" to "dy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103C" to "dya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103D" to "dw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1013\u103D" to "dwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103B\u103D" to "dyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103B\u103D" to "dywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103C\u103D" to "dyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103C\u103D" to "dywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103E" to "hd" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103E" to "hda" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103B" to "dy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103B" to "dya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103C" to "dy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103C" to "dya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103D" to "dw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100E\u103D" to "dwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103B\u103D" to "nyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103B\u103D" to "nywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103C\u103D" to "nyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103C\u103D" to "nywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103E" to "hn" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103E" to "hna" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103B" to "ny" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103B" to "nya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103C" to "ny" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103C" to "nya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103D" to "nw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1014\u103D" to "nwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103B\u103D" to "nyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103B\u103D" to "nywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103C\u103D" to "nyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103C\u103D" to "nywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103E" to "hn" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103E" to "hna" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103B" to "ny" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103B" to "nya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103C" to "ny" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103C" to "nya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103D" to "nw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u100F\u103D" to "nwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103B\u103D" to "pyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103B\u103D" to "pywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103C\u103D" to "pyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103C\u103D" to "pywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103E" to "hp" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103E" to "hpa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103B" to "py" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103B" to "pya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103C" to "py" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103C" to "pya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103D" to "pw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1015\u103D" to "pwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103B\u103D" to "pyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103B\u103D" to "pywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103C\u103D" to "pyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103C\u103D" to "pywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103E" to "hp" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103E" to "hpa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103B" to "py" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103B" to "pya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103C" to "py" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103C" to "pya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103D" to "pw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1016\u103D" to "pwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103B\u103D" to "byw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103B\u103D" to "bywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103C\u103D" to "byw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103C\u103D" to "bywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103E" to "hb" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103E" to "hba" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103B" to "by" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103B" to "bya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103C" to "by" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103C" to "bya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103D" to "bw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1017\u103D" to "bwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103B\u103D" to "byw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103B\u103D" to "bywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103C\u103D" to "byw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103C\u103D" to "bywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103E" to "hb" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103E" to "hba" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103B" to "by" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103B" to "bya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103C" to "by" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103C" to "bya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103D" to "bw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1018\u103D" to "bwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103B\u103D" to "myw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103B\u103D" to "mywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103C\u103D" to "myw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103C\u103D" to "mywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103E" to "hm" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103E" to "hma" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103B" to "my" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103B" to "mya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103C" to "my" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103C" to "mya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103D" to "mw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1019\u103D" to "mwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103B\u103D" to "yyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103B\u103D" to "yywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103C\u103D" to "yyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103C\u103D" to "yywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103E" to "hy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103E" to "hya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103B" to "yy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103B" to "yya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103C" to "yy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103C" to "yya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103D" to "yw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101A\u103D" to "ywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103E" to "sh" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103E" to "sha" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103B\u103D" to "yyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103B\u103D" to "yywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103C\u103D" to "yyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103C\u103D" to "yywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103E" to "hy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103E" to "hya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103B" to "yy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103B" to "yya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103C" to "yy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103C" to "yya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103D" to "yw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101B\u103D" to "ywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103B\u103D" to "lyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103B\u103D" to "lywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103C\u103D" to "lyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103C\u103D" to "lywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103E" to "hl" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103E" to "hla" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103B" to "ly" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103B" to "lya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103C" to "ly" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103C" to "lya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103D" to "lw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101C\u103D" to "lwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103B\u103D" to "lyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103B\u103D" to "lywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103C\u103D" to "lyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103C\u103D" to "lywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103E" to "hl" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103E" to "hla" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103B" to "ly" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103B" to "lya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103C" to "ly" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103C" to "lya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103D" to "lw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1020\u103D" to "lwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103B\u103D" to "wyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103B\u103D" to "wywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103C\u103D" to "wyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103C\u103D" to "wywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103E" to "hw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103E" to "hwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103B" to "wy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103B" to "wya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103C" to "wy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103C" to "wya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103D" to "ww" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101D\u103D" to "wwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103B\u103D" to "thyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103B\u103D" to "thywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103C\u103D" to "thyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103C\u103D" to "thywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103E" to "hth" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103E" to "htha" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103B" to "thy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103B" to "thya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103C" to "thy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103C" to "thya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103D" to "thw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101E\u103D" to "thwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103B\u103D" to "hyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103B\u103D" to "hywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103C\u103D" to "hyw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103C\u103D" to "hywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103E" to "hh" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103E" to "hha" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103B" to "hy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103B" to "hya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103C" to "hy" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103C" to "hya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103D" to "hw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u101F\u103D" to "hwa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103B\u103D" to "ayw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103B\u103D" to "aywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103C\u103D" to "ayw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103C\u103D" to "aywa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103E" to "ha" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103E" to "haa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103B" to "ay" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103B" to "aya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103C" to "ay" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103C" to "aya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103D" to "aw" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+    sub { from "\u1021\u103D" to "awa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u103A") }
+  }
+
+  # Block 5: consonants - first (accompanied) value when followed by a vowel sign,
+  # medial or already-romanized vowel/final; second value (with inherent a) otherwise
+  parallel {
+    sub { from "\u1000" to "k" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1000" to "g" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1000" to "ka" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1000" to "ga" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1001" to "k" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1001" to "g" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1001" to "ka" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1001" to "ga" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1002" to "g" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1002" to "ga" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1003" to "g" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1003" to "ga" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1004" to "ng" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1004" to "nga" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1005" to "s" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1005" to "z" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1005" to "sa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1005" to "za" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1006" to "s" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1006" to "z" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1006" to "sa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1006" to "za" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1007" to "z" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1007" to "za" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1008" to "z" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1008" to "za" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u100A" to "ny" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u100A" to "nya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1010" to "t" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1010" to "d" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1010" to "ta" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1010" to "da" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1011" to "t" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1011" to "d" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1011" to "ta" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1011" to "da" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u100B" to "t" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u100B" to "d" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u100B" to "ta" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u100B" to "da" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u100C" to "t" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u100C" to "d" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u100C" to "ta" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u100C" to "da" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1012" to "d" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1012" to "da" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u100D" to "d" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u100D" to "da" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1013" to "d" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1013" to "da" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u100E" to "d" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u100E" to "da" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1014" to "n" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1014" to "na" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u100F" to "n" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u100F" to "na" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1015" to "p" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1015" to "b" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1015" to "pa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1015" to "ba" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1016" to "p" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1016" to "b" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1016" to "pa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") not_before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1016" to "ba" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") before any("aeioung\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1036\u1031\u103A") }
+    sub { from "\u1017" to "b" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1017" to "ba" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1018" to "b" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1018" to "ba" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1019" to "m" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1019" to "ma" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101A" to "y" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101A" to "ya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101B" to "y" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101B" to "ya" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101C" to "l" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101C" to "la" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1020" to "l" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u1020" to "la" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101D" to "w" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101D" to "wa" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101E" to "th" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101E" to "tha" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101F" to "h" after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+    sub { from "\u101F" to "ha" not_after any("\u102C\u102B\u102D\u102E\u102F\u1030\u1032\u1031\u1036\u1037\u1038\u103A\u103B\u103C\u103D\u103Eaeiou\u00E8\u00F4w") }
+  }
+
+  # Block 6: dependent vowel signs -> value (vowel table)
+  parallel {
+    sub "\u102C" "a"
+    sub "\u102B" "a"
+    sub "\u1031" "e"
+    sub "\u1032" "è"
+    sub "\u102D" "i"
+    sub "\u102E" "i"
+    sub "\u102D\u102F" "o"
+    sub "\u102F" "u"
+    sub "\u1030" "u"
+  }
+
+  # Block 7: remaining marks and medials
+  parallel {
+    sub "\u103B" "y"
+    sub "\u103C" "y"
+    sub "\u103D" "w"
+    sub "\u103E" "h"
+    sub "\u103A" ""
+    sub "\u1036" ""
+    sub "\u1039" ""
+  }
+}
+
+}

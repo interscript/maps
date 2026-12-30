@@ -433,8 +433,11 @@ as a letter map.
 
 == Reference tables not yet encoded
 
-Five reference tables in the collection have no map in the corpus: the
-BGN/PCGN systems for Burmese, Hebrew, Khmer, Lao, and Shan, listed in
+Every reference table in the collection has a map in the corpus. The
+five BGN/PCGN systems that were pending — Burmese, Hebrew, Khmer, Lao,
+and Shan — are now encoded as `bgnpcgn-mya-Mymr-Latn-1970`,
+`bgnpcgn-heb-Hebr-Latn-1962`, `bgnpcgn-khm-Khmr-Latn-1972`,
+`bgnpcgn-lao-Laoo-Latn-1966`, and `bgnpcgn-shn-Shan-Latn-2011`; see
 `bgnpcgn-status.adoc`.
 
 == Neural model coverage

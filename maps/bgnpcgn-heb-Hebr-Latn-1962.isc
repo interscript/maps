@@ -1,0 +1,705 @@
+system "BGN-PCGN:heb-Hebr:Latn:1962" {
+
+metadata {
+  authority_id bgnpcgn
+  id 1962
+  language iso-639-2:heb
+  source_script Hebr
+  destination_script Latn
+  name "Romanization System for Hebrew (BGN/PCGN 1962)"
+  url https://www.gov.uk/government/publications/romanization-systems
+  creation_date 1962
+  description {    Romanization system for Hebrew: BGN/PCGN 1962 Agreement. The system,
+    adopted jointly by the BGN and the PCGN in 1962, is based on the Hebrew Academy
+    System as used by the Survey of Israel over a period of many years and as published
+    in Transliteration of Geographical Names in the Topographic Maps of Israel
+    (Cartographic Papers No. 4), Survey of Israel, Tel Aviv, 1969. The first two tables
+    and notes 1 through 5 provide for the romanization of Hebrew names, and notes 6 and
+    7 provide for the romanization of non-Hebrew names of two types: commemorative
+    names - most commonly of European origin - and Arabic names written in Hebrew
+    script.
+
+    Transcribed from "Romanization System for Hebrew, BGN/PCGN 1962 Agreement"
+    (pages 35-38 of the BGN/PCGN romanization-system reprint; the PDF was created
+    2007-12-02 and carries no printed revision date), held in
+    interscript-references/bgn-pcgn as Romanization_Hebrew.pdf. The PDF draws the
+    vowel points and the line-below marks of rows 9 and 21 as graphics, not as text;
+    the tables were transcribed from the rendered pages.
+
+    The Romanization columns show lowercase forms; uppercase and lowercase are
+    applied as appropriate by the caller. This map outputs lower case and does not
+    apply the capitalization rule of note 4.
+  }
+
+  notes {
+    note "Source and scope (document preamble). This system, adopted jointly by the BGN and the PCGN in 1962, is based on the Hebrew Academy System as used by the Survey of Israel over a period of many years and as published in Transliteration of Geographical Names in the Topographic Maps of Israel (Cartographic Papers No. 4), Survey of Israel, Tel Aviv, 1969. The first two tables and notes 1 through 5 provide for the romanization of Hebrew names, and notes 6 and 7 provide for the romanization of non-Hebrew names of two types: commemorative names - most commonly of European origin - and Arabic names written in Hebrew script."
+
+    note "Consonant characters (table transcription, rows 1-29). 1. א -> ’ [See note 1]; 2. בּ (U+FB31) -> b [See note 2]; 3. ב -> v; 4. גּ (U+FB32) ג -> g [See note 2]; 5. דּ (U+FB33) ד -> d [See note 2]; 6. ה -> h [Not romanized in word-final position unless written with a dot (mappiq), i.e., הּ (U+FB34)]; 7. ו -> w; 8. ז -> z; 9. ח -> h with a line below (h + U+0331; this map outputs ẖ U+1E96); 10. ט -> t; 11. י -> y; 12. כּ (U+FB3B) ךּ (U+FB3A) (final) -> k [See note 2]; 13. כ ך or ךְ (final) -> kh; 14. ל -> l; 15. מ ם (final) -> m; 16. נ ן (final) -> n; 17. ס -> s; 18. ע -> ‘ [U+2018]; 19. פּ (U+FB44) -> p [See note 2]; 20. פ ף (final) -> f; 21. צ ץ (final) -> z with a line below (z + U+0331; this map outputs ẕ U+1E95); 22. ק -> q; 23. ר -> r; 24. שׁ -> sh; 25. שׂ -> s; 26. תּ (U+FB4A) ת -> t [See note 2]; 27. ג׳ -> (ǧ); 28. ז׳ -> (ž); 29. צ׳ -> (č). Remarks for rows 27-29: These three Hebrew characters and certain other modified characters not included in this system are used on Israeli maps to render Arabic and other non-Hebrew names. Names in which these characters occur should be romanized in accordance with notes 6 and 7."
+
+    note "Vowel characters (table transcription, rows 1-15). 1. ַ (patah) -> a; 2. ֲ (hataf patah) -> a; 3. ָ (qamats) -> a, o [Usually a; very rarely o.]; 4. ֶ (segol) -> e; 5. ֱ (hataf segol) -> e; 6. ֵ (tsere) -> e [é when stressed.]; 7. ֵי -> e; 8. ְ (sheva) -> e, or not romanized [See note 3]; 9. ִ (hiriq) -> i; 10. ִי -> i; 11. ֳ (hataf qamats) -> o; 12. ֹ (holam) -> o; 13. וֹ -> o; 14. ֻ (qubuts) -> u; 15. וּ -> u."
+
+    note "Note 1. Every medial alef (א) bearing a vowel character or shewa (ְ) should be romanized; e.g., גַּלְאֹון -> Gal’on, בְּאֵר שֶׁבַע -> Be’ér Sheva‘, נֶאְדָּר -> Ne’dar. Alef should not be romanized when initial or when used as mater lectionis; e.g., אֵילָה -> Ela, סָאסָא -> Sasa."
+
+    note "Note 2. The dot placed within the body of the consonant characters ב, ג, ד, כ, פ and ת, when they occur at the beginning of a name or after an unvoweled consonant character in the middle of a name, is known as the “weak” dagesh. The addition of the dot forms the consonant characters בּ, כּ and פּ. The phonetic distinction between ג and גּ, ד and דּ, and ת and תּ has now been lost and these pairs of characters should be romanized identically. The same dot may also be placed within the body of any consonant character (including the six mentioned above but excluding א, ה, ח, ע and ר) to indicate the “strong” dagesh. This is rendered in romanization by doubling the letter; the digraph sh is not doubled. The “strong” dagesh can be distinguished from the “weak” dagesh, since the former is always preceded by a vowel character; e.g., עַכּוֹ -> ‘Akko but כַּרְכֹּם -> Karkom. See note 4."
+
+    note "Note 3. If the vowel character ְ represents shewa nah (“quiescent” shewa), it marks the end of a closed syllable and should not be romanized. If it represents shewa na‘, which is a short neutral vowel, it should be romanized by e."
+
+    note "Note 4. The definite article ה should be capitalized in romanization and written together with the following word. If the initial Hebrew character of the following word bears the dagesh, the corresponding Roman letter should also be capitalized but not doubled; e.g., HaYogév. If the initial character is ע (‘ayin), the Roman-script equivalent of the following Hebrew vowel character should be capitalized; e.g., Ha‘Ogen. If a name is printed in all uppercase letters, a hyphen should be inserted between the definite article and the following word."
+
+    note "Note 5. “Furtive” pattah (ַ), which is written under final he mappiq (הּ), het (ח), and ‘ayin (ע), but pronounced before and not after those three consonant characters, should be romanized before the character under which it is written in Hebrew script: רוֹקֵחַ -> Roqeaẖ."
+
+    note "Note 6. The non-Hebrew elements of commemorative names derived from Roman-alphabet languages should be spelled as in the original; e.g., Kefar Masaryk (not Masariq), Balfouriyya (not Balfuriyya), Kefar Szold (not Sold)."
+
+    note "Note 7. Arabic names written in the Hebrew alphabet should be romanized according to the following special rules. a. Hebrew consonant characters should be romanized according to the table above with the following amendments and additions: 1. א -> not romanized; 2. ג׳ -> j; 3. ד׳ -> dh; 4. ד with holam (דֹ, U+05D3 U+05B9) -> ḍ; 5. ח -> ḥ; 6. (final) ה with ַ / ֶ / ָ -> -a; 7. ז with holam (זֹ, U+05D6 U+05B9) -> dh; 8. ח׳ -> kh; 9. ט -> ṭ; 10. ע׳ -> gh; 11. צ -> ṣ; 12. ת׳ -> th. b. Hebrew vowel characters should be romanized as follows: 1. ְ -> not romanized; 2. ַ -> a (ā before word-final א); 3. ִ -> i; 4. ֻ -> u; 5. ָ -> ā; 6. ִי (U+05B4 U+05D9) -> ī; 7. וּ -> ū (See note (c).); 8. ֵי (U+05B5 U+05D9) -> ei; 9. ַי (U+05B7 U+05D9) -> aiy; 10. יִ (U+05D9 U+05B4) -> īy; 11. ו -> au. c. Except for בּ and כּ, a consonant character containing a dot should be romanized by doubling the equivalent letter or digraph. The character ו should be romanized ū, unless a vowel character is shown beneath it, in which case it should be romanized ww; e.g., חֻּוָרַה -> Ḥuwwāra. d. An unassimilated Arabic article is written אַל or אֶל and should be romanized el, not al. An assimilated Arabic article is written אַ־ or אֶ־ followed by a dotted consonant character, which should be romanized by writing the equivalent letter or digraph once as part of the article and once again as part of the following word, e.g., עֵין אֶ־סַּהְלָה -> ‘Ein es Sahla. e. The character sequences דה, כּה, סה, and תה, may be romanized d·h, k·h, s·h and t·h in order to differentiate those romanizations from the digraphs dh, kh, sh, and th, which are used to render the characters ד׳, ז׳, ח׳, שׁ, and ת׳."
+
+    note "Script note (deterministic + morphologic; D+M). The map is deterministic over pointed (vocalized) Hebrew text as printed in the tables. Unpointed text is an underspecified skeleton - vowels, the shin/sin dot, the dagesh and the shewa readings are not written - so a vocalization model is the intended companion; the map's fallback for unpointed input is deterministic: an unpointed ש is romanized sh (shin being the commoner reading), a qamats is a, and the note 2 dagesh test below is applied literally."
+
+    note "Implementation note - capitalization and register. This map outputs lower case and does not apply note 4 (definite-article capitalization), note 6 (commemorative-name spellings) or note 7 (the Arabic-name register; its tables are transcribed above). Rows 27-29 print the values in parentheses - (ǧ), (ž), (č) - and this map outputs the parenthesized values ǧ, ž, č; note 7a gives ג׳ -> j for Arabic names and is not applied. The printed é of note 1 and note 4 (Be’ér, HaYogév) marks a stressed tsere; stress is not written in the text, so the map outputs e (the tests use be’er, ha-yogev style plain e)."
+
+    note "Implementation note - characters with a line below. Rows 9 and 21 print h and z with a line below; the PDF draws the line as a separate rule so its text layer shows h and z. This map outputs the precomposed ẖ (U+1E96) and ẕ (U+1E95); the decomposed h+U+0331 and z+U+0331 are canonically equivalent."
+
+    note "Implementation note - dagesh. The dot is treated as strong (doubling the equivalent letter or digraph; the digraph sh is not doubled) when the character immediately before the letter is a vowel sign other than sheva; following the printed example כַּרְכֹּם -> Karkom, a sheva before the dot does not count as a vowel character. A holam sign does count, so a letter with a dagesh after a holam-male vowel (as in גְּדוֹלָּה) doubles. Weak dagesh: בּ -> b, כּ -> k, פּ -> p (and גּ, דּ, תּ -> g, d, t as printed). Strong dagesh: bb, gg, dd, kk, pp, tt and zz, ṭṭ, yy, ll, mm, nn, ss, ẕẕ, qq; וּ after a vowel is ww and otherwise the vowel u (vowel row 15); a dagesh on א, ח, ע or ר is ignored."
+
+    note "Implementation note - sheva. Note 3 leaves the shewa reading to the reader; this map uses the deterministic convention of the DIN 31636 map: a sheva on the first letter of a word is romanized e, and a sheva elsewhere is not romanized (the printed example כַּרְכֹּם -> Karkom, and בְּאֵר -> be’er)."
+
+    note "Implementation note - mark order and presentation forms. Unicode canonical order places vowel signs before the dagesh and the shin/sin dot (e.g. שָׁלוֹם = U+05E9 U+05B8 U+05C1), while typed text usually places the dot right after the letter (U+05E9 U+05C1 U+05B8); the map first reorders these marks so that the dots follow their letter, and accepts the Hebrew presentation forms (U+FB2A-U+FB4E) by expanding them to letter + point. U+05BA (holam haser for vav) is normalized to holam U+05B9; meteg U+05BD and rafe U+05BF are deleted; qamats qatan U+05C7 is romanized o (vowel row 3, the rare o value); U+05C4 and U+05C5 are left untouched."
+
+    note "Source anomaly (transcription). Note 2 reads “The addition of the dot forms the consonant characters בּ, כּ and פּ” (three of the six begadkefat letters, the other three pairs being said to have lost the phonetic distinction); transcribed as printed. The source document carries no printed revision or confirmation date; its PDF file was created 2007-12-02 (Adobe InDesign CS2)."
+  }
+}
+
+tests {
+  # row 2: בּ
+  "\u05D1\u05BC" -> "b"
+  # row 2: FB31 presentation form
+  "\uFB31" -> "b"
+  # row 3: ב
+  "\u05D1" -> "v"
+  # row 4: גּ
+  "\u05D2\u05BC" -> "g"
+  # row 4: ג
+  "\u05D2" -> "g"
+  # row 4: FB32
+  "\uFB32" -> "g"
+  # row 5: דּ
+  "\u05D3\u05BC" -> "d"
+  # row 5: ד
+  "\u05D3" -> "d"
+  # row 5: FB33
+  "\uFB33" -> "d"
+  # row 6: final ה not romanized without mappiq
+  "\u05D4" -> ""
+  # row 6: הּ with mappiq
+  "\u05D4\u05BC" -> "h"
+  # row 6: FB34 he with mappiq
+  "\uFB34" -> "h"
+  # row 6: non-final ה
+  "\u05D4\u05B7\u05E8" -> "har"
+  # row 6: word-final mappiq
+  "\u05DC\u05B8\u05D4\u05BC" -> "lah"
+  # row 7: ו
+  "\u05D5" -> "w"
+  # row 7 + note 3: word-initial sheva
+  "\u05D5\u05B0" -> "we"
+  # row 8: ז
+  "\u05D6" -> "z"
+  # row 9: ח (h with line below)
+  "\u05D7" -> "\u1E96"
+  # row 10: ט
+  "\u05D8" -> "t"
+  # row 11: י
+  "\u05D9" -> "y"
+  # row 12: כּ
+  "\u05DB\u05BC" -> "k"
+  # row 12: ךּ (final)
+  "\u05DA\u05BC" -> "k"
+  # row 12: FB3B
+  "\uFB3B" -> "k"
+  # row 12: FB3A
+  "\uFB3A" -> "k"
+  # row 13: כ
+  "\u05DB" -> "kh"
+  # row 13: ך
+  "\u05DA" -> "kh"
+  # row 13: ךְ (final) with sheva
+  "\u05DC\u05B5\u05DA\u05B0" -> "lekh"
+  # row 14: ל
+  "\u05DC" -> "l"
+  # row 15: מ
+  "\u05DE" -> "m"
+  # row 15: ם
+  "\u05DD" -> "m"
+  # row 16: נ
+  "\u05E0" -> "n"
+  # row 16: ן
+  "\u05DF" -> "n"
+  # row 17: ס
+  "\u05E1" -> "s"
+  # row 18: ע
+  "\u05E2" -> "\u2018"
+  # row 19: פּ
+  "\u05E4\u05BC" -> "p"
+  # row 19: FB44
+  "\uFB44" -> "p"
+  # row 20: פ
+  "\u05E4" -> "f"
+  # row 20: ף
+  "\u05E3" -> "f"
+  # row 21: צ (z with line below)
+  "\u05E6" -> "\u1E95"
+  # row 21: ץ
+  "\u05E5" -> "\u1E95"
+  # row 22: ק
+  "\u05E7" -> "q"
+  # row 23: ר
+  "\u05E8" -> "r"
+  # row 24: שׁ
+  "\u05E9\u05C1" -> "sh"
+  # row 24: FB2A
+  "\uFB2A" -> "sh"
+  # row 25: שׂ
+  "\u05E9\u05C2" -> "s"
+  # row 25: FB2B
+  "\uFB2B" -> "s"
+  # row 26: תּ
+  "\u05EA\u05BC" -> "t"
+  # row 26: ת
+  "\u05EA" -> "t"
+  # row 26: FB4A
+  "\uFB4A" -> "t"
+  # row 27: ג׳ (parenthesized value)
+  "\u05D2\u05F3" -> "\u01E7"
+  # row 28: ז׳ (parenthesized value)
+  "\u05D6\u05F3" -> "\u017E"
+  # row 29: צ׳ (parenthesized value)
+  "\u05E6\u05F3" -> "\u010D"
+  # vowel row 1: patah
+  "\u05D0\u05B7" -> "a"
+  # vowel row 2: hataf patah
+  "\u05D0\u05B2" -> "a"
+  # vowel row 3: qamats
+  "\u05D0\u05B8" -> "a"
+  # vowel row 4: segol
+  "\u05D0\u05B6" -> "e"
+  # vowel row 5: hataf segol
+  "\u05D0\u05B1" -> "e"
+  # vowel row 6: tsere
+  "\u05D0\u05B5" -> "e"
+  # vowel row 7: ֵי
+  "\u05D0\u05B5\u05D9" -> "e"
+  # vowel row 8: sheva (word-initial -> e)
+  "\u05D0\u05B0" -> "e"
+  # vowel row 9: hiriq
+  "\u05D0\u05B4" -> "i"
+  # vowel row 10: ִי
+  "\u05D0\u05B4\u05D9" -> "i"
+  # vowel row 11: hataf qamats
+  "\u05D0\u05B3" -> "o"
+  # vowel row 12: holam
+  "\u05D0\u05B9" -> "o"
+  # vowel row 13: וֹ
+  "\u05D0\u05D5\u05B9" -> "o"
+  # vowel row 14: qubuts
+  "\u05D0\u05BB" -> "u"
+  # vowel row 15: וּ
+  "\u05D0\u05D5\u05BC" -> "u"
+  # U+05C7 qamats qatan -> o
+  "\u05D0\u05C7" -> "o"
+  # note 1: גַּלְאֹון -> Gal’on (holam + silent vav spelling)
+  "\u05D2\u05B7\u05DC\u05B0\u05D0\u05B9\u05D5\u05DF" -> "gal\u2019on"
+  # note 1: בְּאֵר שֶׁבַע -> Be’ér Sheva‘ (é printed for stressed tsere)
+  "\u05D1\u05BC\u05B0\u05D0\u05B5\u05E8 \u05E9\u05B6\u05C1\u05D1\u05B7\u05E2" -> "be\u2019er sheva\u2018"
+  # note 1: נֶאְדָּר -> Ne’dar
+  "\u05E0\u05B6\u05D0\u05B0\u05D3\u05BC\u05B8\u05E8" -> "ne\u2019dar"
+  # note 1: אֵילָה -> Ela
+  "\u05D0\u05B5\u05D9\u05DC\u05B8\u05D4" -> "ela"
+  # note 1: סָאסָא -> Sasa
+  "\u05E1\u05B8\u05D0\u05E1\u05B8\u05D0" -> "sasa"
+  # note 2: עַכּוֹ -> ‘Akko (strong dagesh after patah)
+  "\u05E2\u05B7\u05DB\u05BC\u05B9\u05D5" -> "\u2018akko"
+  # note 2: כַּרְכֹּם -> Karkom (weak dagesh after sheva)
+  "\u05DB\u05BC\u05B7\u05E8\u05B0\u05DB\u05B9\u05BC\u05DD" -> "karkom"
+  # note 5: רוֹקֵחַ -> Roqeaẖ (furtive patah)
+  "\u05E8\u05D5\u05B9\u05E7\u05B5\u05D7\u05B7" -> "roqea\u1E96"
+  # note 2: strong dagesh doubled
+  "\u05D0\u05B7\u05D1\u05BC\u05B8\u05D0" -> "abba"
+  # strong dagesh after patah; final he
+  "\u05D4\u05B7\u05D2\u05BC\u05B8\u05D3\u05B8\u05D4" -> "haggada"
+  # strong dagesh tav
+  "\u05D0\u05B7\u05EA\u05BC\u05B8\u05D4" -> "atta"
+  # strong dagesh mem; final kaf with sheva
+  "\u05D4\u05B7\u05DE\u05B6\u05BC\u05DC\u05B6\u05DA\u05B0" -> "hammelekh"
+  # strong dagesh nun after qamats
+  "\u05D4\u05B7\u05E0\u05B8\u05BC\u05D4\u05B8\u05E8" -> "hannahar"
+  # note 2: the digraph sh is not doubled
+  "\u05D0\u05B4\u05E9\u05BC\u05B8\u05C1\u05D4" -> "isha"
+  # strong dagesh yod
+  "\u05D7\u05B7\u05D9\u05BC\u05B8\u05D4" -> "\u1E96ayya"
+  # strong dagesh vav after patah -> ww
+  "\u05E6\u05B7\u05D5\u05BC\u05B8\u05D0\u05E8" -> "\u1E95awwar"
+  # internal sheva not romanized
+  "\u05DE\u05B4\u05E6\u05B0\u05D5\u05B8\u05D4" -> "mi\u1E95wa"
+  # strong dagesh bet
+  "\u05E9\u05B7\u05C1\u05D1\u05B8\u05BC\u05EA" -> "shabbat"
+  # strong dagesh kaf word-initial? no: qamats before kaf
+  "\u05DB\u05B8\u05BC\u05DC" -> "kal"
+  # strong dagesh nun; bet without dagesh -> v
+  "\u05D2\u05B7\u05E0\u05B8\u05BC\u05D1" -> "gannav"
+  # vowel row 10 ִי -> i
+  "\u05D0\u05B4\u05D9\u05E9" -> "ish"
+  # shureq u; final alef not romanized
+  "\u05D4\u05D5\u05BC\u05D0" -> "hu"
+  # hiriq + yod -> i
+  "\u05D4\u05B4\u05D9\u05D0" -> "hi"
+  # word-final ִי -> i
+  "\u05DE\u05B4\u05D9" -> "mi"
+  # final alef not romanized
+  "\u05DC\u05B9\u05D0" -> "lo"
+  # final he not romanized
+  "\u05DE\u05B8\u05D4" -> "ma"
+  # word-initial sheva -> e; internal sheva not romanized; ךְ
+  "\u05D1\u05BC\u05B0\u05EA\u05D5\u05B9\u05DA\u05B0" -> "betokh"
+  # שׁ + segol
+  "\u05E9\u05B6\u05C1\u05DC" -> "shel"
+  # וֹ -> o
+  "\u05D9\u05D5\u05B9\u05DD" -> "yom"
+  # strong dagesh yod; ִי
+  "\u05D7\u05B7\u05D9\u05BC\u05B4\u05D9\u05DD" -> "\u1E96ayyim"
+  # canonical mark order: vowel before shin dot
+  "\u05E9\u05B8\u05C1\u05DC\u05D5\u05B9\u05DD" -> "shalom"
+  # canonical mark order: sheva before dagesh
+  "\u05D1\u05B0\u05BC" -> "be"
+  # final he not romanized (תּוֹרָה)
+  "\u05EA\u05BC\u05D5\u05B9\u05E8\u05B8\u05D4" -> "tora"
+  # בְּרֵאשִׁית
+  "\u05D1\u05BC\u05B0\u05E8\u05B5\u05D0\u05E9\u05C1\u05B4\u05D9\u05EA" -> "bereshit"
+  # יְרוּשָׁלַיִם
+  "\u05D9\u05B0\u05E8\u05D5\u05BC\u05E9\u05B8\u05C1\u05DC\u05B7\u05D9\u05B4\u05DD" -> "yerushalayim"
+  # יִשְׂרָאֵל: medial alef with tsere -> ’
+  "\u05D9\u05B4\u05E9\u05C2\u05E8\u05B8\u05D0\u05B5\u05DC" -> "yisra\u2019el"
+  # קָרָא
+  "\u05E7\u05B8\u05E8\u05B8\u05D0" -> "qara"
+  # מָצָא
+  "\u05DE\u05B8\u05E6\u05B8\u05D0" -> "ma\u1E95a"
+  # בָּא
+  "\u05D1\u05BC\u05B8\u05D0" -> "ba"
+  # בַּיִת
+  "\u05D1\u05BC\u05B7\u05D9\u05B4\u05EA" -> "bayit"
+  # בֵּית: ֵי -> e
+  "\u05D1\u05BC\u05B5\u05D9\u05EA" -> "bet"
+  # מִצְרַיִם
+  "\u05DE\u05B4\u05E6\u05B0\u05E8\u05B7\u05D9\u05B4\u05DD" -> "mi\u1E95rayim"
+  # עִבְרִית
+  "\u05E2\u05B4\u05D1\u05B0\u05E8\u05B4\u05D9\u05EA" -> "\u2018ivrit"
+  # עַל
+  "\u05E2\u05B7\u05DC" -> "\u2018al"
+  # עִם
+  "\u05E2\u05B4\u05DD" -> "\u2018im"
+  # מַיִם
+  "\u05DE\u05B7\u05D9\u05B4\u05DD" -> "mayim"
+  # שָׁנָה
+  "\u05E9\u05B8\u05C1\u05E0\u05B8\u05D4" -> "shana"
+  # שֻׁלְחָן
+  "\u05E9\u05BB\u05C1\u05DC\u05B0\u05D7\u05B8\u05DF" -> "shul\u1E96an"
+  # טוֹב
+  "\u05D8\u05D5\u05B9\u05D1" -> "tov"
+  # חַי
+  "\u05D7\u05B7\u05D9" -> "\u1E96ay"
+  # meteg U+05BD deleted
+  "\u05E9\u05B8\u05BD\u05C1\u05DC\u05D5\u05B9\u05DD" -> "shalom"
+  # U+05BA holam haser for vav -> o
+  "\u05D0\u05D5\u05BA" -> "o"
+  # שּׁ with dagesh: digraph sh not doubled
+  "\u05E9\u05BC\u05C1\u05BB\u05DC\u05B0\u05D7\u05B8\u05DF" -> "shul\u1E96an"
+  # FB2C shin with dagesh and shin dot
+  "\uFB2C" -> "sh"
+  # FB2D shin with dagesh and sin dot -> ss
+  "\uFB2D" -> "ss"
+  # FB35 vav with dagesh -> u
+  "\uFB35" -> "u"
+  # FB4B vav with holam -> o
+  "\uFB4B" -> "o"
+  # FB41 samekh with dagesh
+  "\uFB41" -> "s"
+  # FB31 with strong dagesh after patah
+  "\u05D0\u05B7\uFB31\u05B8\u05D0" -> "abba"
+  # unpointed shin default sh
+  "\u05E9" -> "sh"
+  # note 1 again
+  "\u05D0\u05B5\u05D9\u05DC\u05B8\u05D4" -> "ela"
+}
+
+stage main {
+  # Block 1: presentation forms -> letter + point; meteg/rafe deleted;
+  # holam haser for vav (U+05BA) -> holam (U+05B9)
+  parallel {
+    sub "\uFB2A" "\u05E9\u05C1"
+    sub "\uFB2B" "\u05E9\u05C2"
+    sub "\uFB2C" "\u05E9\u05BC\u05C1"
+    sub "\uFB2D" "\u05E9\u05BC\u05C2"
+    sub "\uFB1D" "\u05D9\u05B4"
+    sub "\uFB2E" "\u05D0\u05B7"
+    sub "\uFB2F" "\u05D0\u05B8"
+    sub "\uFB30" "\u05D0\u05BC"
+    sub "\uFB31" "\u05D1\u05BC"
+    sub "\uFB32" "\u05D2\u05BC"
+    sub "\uFB33" "\u05D3\u05BC"
+    sub "\uFB34" "\u05D4\u05BC"
+    sub "\uFB35" "\u05D5\u05BC"
+    sub "\uFB36" "\u05D6\u05BC"
+    sub "\uFB38" "\u05D8\u05BC"
+    sub "\uFB39" "\u05D9\u05BC"
+    sub "\uFB3A" "\u05DA\u05BC"
+    sub "\uFB3B" "\u05DB\u05BC"
+    sub "\uFB3C" "\u05DC\u05BC"
+    sub "\uFB3E" "\u05DE\u05BC"
+    sub "\uFB40" "\u05E0\u05BC"
+    sub "\uFB41" "\u05E1\u05BC"
+    sub "\uFB43" "\u05E3\u05BC"
+    sub "\uFB44" "\u05E4\u05BC"
+    sub "\uFB46" "\u05E6\u05BC"
+    sub "\uFB47" "\u05E7\u05BC"
+    sub "\uFB48" "\u05E8\u05BC"
+    sub "\uFB49" "\u05E9\u05BC"
+    sub "\uFB4A" "\u05EA\u05BC"
+    sub "\uFB4B" "\u05D5\u05B9"
+    sub "\uFB4C" "\u05D1\u05BF"
+    sub "\uFB4D" "\u05DB\u05BF"
+    sub "\uFB4E" "\u05E4\u05BF"
+    sub "\u05BD" ""
+    sub "\u05BF" ""
+    sub "\u05BA" "\u05B9"
+  }
+
+  # Block 2: mark-order normalization. Move the dagesh and the shin/sin dot
+  # left across a vowel sign so that every dot follows its letter, and put
+  # the dagesh before the shin/sin dot. Four passes (a letter can carry at
+  # most two dots: dagesh + shin/sin dot).
+  parallel {
+    sub "\u05B0\u05BC" "\u05BC\u05B0"
+    sub "\u05B0\u05C1" "\u05C1\u05B0"
+    sub "\u05B0\u05C2" "\u05C2\u05B0"
+    sub "\u05B1\u05BC" "\u05BC\u05B1"
+    sub "\u05B1\u05C1" "\u05C1\u05B1"
+    sub "\u05B1\u05C2" "\u05C2\u05B1"
+    sub "\u05B2\u05BC" "\u05BC\u05B2"
+    sub "\u05B2\u05C1" "\u05C1\u05B2"
+    sub "\u05B2\u05C2" "\u05C2\u05B2"
+    sub "\u05B3\u05BC" "\u05BC\u05B3"
+    sub "\u05B3\u05C1" "\u05C1\u05B3"
+    sub "\u05B3\u05C2" "\u05C2\u05B3"
+    sub "\u05B4\u05BC" "\u05BC\u05B4"
+    sub "\u05B4\u05C1" "\u05C1\u05B4"
+    sub "\u05B4\u05C2" "\u05C2\u05B4"
+    sub "\u05B5\u05BC" "\u05BC\u05B5"
+    sub "\u05B5\u05C1" "\u05C1\u05B5"
+    sub "\u05B5\u05C2" "\u05C2\u05B5"
+    sub "\u05B6\u05BC" "\u05BC\u05B6"
+    sub "\u05B6\u05C1" "\u05C1\u05B6"
+    sub "\u05B6\u05C2" "\u05C2\u05B6"
+    sub "\u05B7\u05BC" "\u05BC\u05B7"
+    sub "\u05B7\u05C1" "\u05C1\u05B7"
+    sub "\u05B7\u05C2" "\u05C2\u05B7"
+    sub "\u05B8\u05BC" "\u05BC\u05B8"
+    sub "\u05B8\u05C1" "\u05C1\u05B8"
+    sub "\u05B8\u05C2" "\u05C2\u05B8"
+    sub "\u05B9\u05BC" "\u05BC\u05B9"
+    sub "\u05B9\u05C1" "\u05C1\u05B9"
+    sub "\u05B9\u05C2" "\u05C2\u05B9"
+    sub "\u05BB\u05BC" "\u05BC\u05BB"
+    sub "\u05BB\u05C1" "\u05C1\u05BB"
+    sub "\u05BB\u05C2" "\u05C2\u05BB"
+    sub "\u05C7\u05BC" "\u05BC\u05C7"
+    sub "\u05C7\u05C1" "\u05C1\u05C7"
+    sub "\u05C7\u05C2" "\u05C2\u05C7"
+    sub "\u05C1\u05BC" "\u05BC\u05C1"
+    sub "\u05C2\u05BC" "\u05BC\u05C2"
+  }
+  parallel {
+    sub "\u05B0\u05BC" "\u05BC\u05B0"
+    sub "\u05B0\u05C1" "\u05C1\u05B0"
+    sub "\u05B0\u05C2" "\u05C2\u05B0"
+    sub "\u05B1\u05BC" "\u05BC\u05B1"
+    sub "\u05B1\u05C1" "\u05C1\u05B1"
+    sub "\u05B1\u05C2" "\u05C2\u05B1"
+    sub "\u05B2\u05BC" "\u05BC\u05B2"
+    sub "\u05B2\u05C1" "\u05C1\u05B2"
+    sub "\u05B2\u05C2" "\u05C2\u05B2"
+    sub "\u05B3\u05BC" "\u05BC\u05B3"
+    sub "\u05B3\u05C1" "\u05C1\u05B3"
+    sub "\u05B3\u05C2" "\u05C2\u05B3"
+    sub "\u05B4\u05BC" "\u05BC\u05B4"
+    sub "\u05B4\u05C1" "\u05C1\u05B4"
+    sub "\u05B4\u05C2" "\u05C2\u05B4"
+    sub "\u05B5\u05BC" "\u05BC\u05B5"
+    sub "\u05B5\u05C1" "\u05C1\u05B5"
+    sub "\u05B5\u05C2" "\u05C2\u05B5"
+    sub "\u05B6\u05BC" "\u05BC\u05B6"
+    sub "\u05B6\u05C1" "\u05C1\u05B6"
+    sub "\u05B6\u05C2" "\u05C2\u05B6"
+    sub "\u05B7\u05BC" "\u05BC\u05B7"
+    sub "\u05B7\u05C1" "\u05C1\u05B7"
+    sub "\u05B7\u05C2" "\u05C2\u05B7"
+    sub "\u05B8\u05BC" "\u05BC\u05B8"
+    sub "\u05B8\u05C1" "\u05C1\u05B8"
+    sub "\u05B8\u05C2" "\u05C2\u05B8"
+    sub "\u05B9\u05BC" "\u05BC\u05B9"
+    sub "\u05B9\u05C1" "\u05C1\u05B9"
+    sub "\u05B9\u05C2" "\u05C2\u05B9"
+    sub "\u05BB\u05BC" "\u05BC\u05BB"
+    sub "\u05BB\u05C1" "\u05C1\u05BB"
+    sub "\u05BB\u05C2" "\u05C2\u05BB"
+    sub "\u05C7\u05BC" "\u05BC\u05C7"
+    sub "\u05C7\u05C1" "\u05C1\u05C7"
+    sub "\u05C7\u05C2" "\u05C2\u05C7"
+    sub "\u05C1\u05BC" "\u05BC\u05C1"
+    sub "\u05C2\u05BC" "\u05BC\u05C2"
+  }
+  parallel {
+    sub "\u05B0\u05BC" "\u05BC\u05B0"
+    sub "\u05B0\u05C1" "\u05C1\u05B0"
+    sub "\u05B0\u05C2" "\u05C2\u05B0"
+    sub "\u05B1\u05BC" "\u05BC\u05B1"
+    sub "\u05B1\u05C1" "\u05C1\u05B1"
+    sub "\u05B1\u05C2" "\u05C2\u05B1"
+    sub "\u05B2\u05BC" "\u05BC\u05B2"
+    sub "\u05B2\u05C1" "\u05C1\u05B2"
+    sub "\u05B2\u05C2" "\u05C2\u05B2"
+    sub "\u05B3\u05BC" "\u05BC\u05B3"
+    sub "\u05B3\u05C1" "\u05C1\u05B3"
+    sub "\u05B3\u05C2" "\u05C2\u05B3"
+    sub "\u05B4\u05BC" "\u05BC\u05B4"
+    sub "\u05B4\u05C1" "\u05C1\u05B4"
+    sub "\u05B4\u05C2" "\u05C2\u05B4"
+    sub "\u05B5\u05BC" "\u05BC\u05B5"
+    sub "\u05B5\u05C1" "\u05C1\u05B5"
+    sub "\u05B5\u05C2" "\u05C2\u05B5"
+    sub "\u05B6\u05BC" "\u05BC\u05B6"
+    sub "\u05B6\u05C1" "\u05C1\u05B6"
+    sub "\u05B6\u05C2" "\u05C2\u05B6"
+    sub "\u05B7\u05BC" "\u05BC\u05B7"
+    sub "\u05B7\u05C1" "\u05C1\u05B7"
+    sub "\u05B7\u05C2" "\u05C2\u05B7"
+    sub "\u05B8\u05BC" "\u05BC\u05B8"
+    sub "\u05B8\u05C1" "\u05C1\u05B8"
+    sub "\u05B8\u05C2" "\u05C2\u05B8"
+    sub "\u05B9\u05BC" "\u05BC\u05B9"
+    sub "\u05B9\u05C1" "\u05C1\u05B9"
+    sub "\u05B9\u05C2" "\u05C2\u05B9"
+    sub "\u05BB\u05BC" "\u05BC\u05BB"
+    sub "\u05BB\u05C1" "\u05C1\u05BB"
+    sub "\u05BB\u05C2" "\u05C2\u05BB"
+    sub "\u05C7\u05BC" "\u05BC\u05C7"
+    sub "\u05C7\u05C1" "\u05C1\u05C7"
+    sub "\u05C7\u05C2" "\u05C2\u05C7"
+    sub "\u05C1\u05BC" "\u05BC\u05C1"
+    sub "\u05C2\u05BC" "\u05BC\u05C2"
+  }
+  parallel {
+    sub "\u05B0\u05BC" "\u05BC\u05B0"
+    sub "\u05B0\u05C1" "\u05C1\u05B0"
+    sub "\u05B0\u05C2" "\u05C2\u05B0"
+    sub "\u05B1\u05BC" "\u05BC\u05B1"
+    sub "\u05B1\u05C1" "\u05C1\u05B1"
+    sub "\u05B1\u05C2" "\u05C2\u05B1"
+    sub "\u05B2\u05BC" "\u05BC\u05B2"
+    sub "\u05B2\u05C1" "\u05C1\u05B2"
+    sub "\u05B2\u05C2" "\u05C2\u05B2"
+    sub "\u05B3\u05BC" "\u05BC\u05B3"
+    sub "\u05B3\u05C1" "\u05C1\u05B3"
+    sub "\u05B3\u05C2" "\u05C2\u05B3"
+    sub "\u05B4\u05BC" "\u05BC\u05B4"
+    sub "\u05B4\u05C1" "\u05C1\u05B4"
+    sub "\u05B4\u05C2" "\u05C2\u05B4"
+    sub "\u05B5\u05BC" "\u05BC\u05B5"
+    sub "\u05B5\u05C1" "\u05C1\u05B5"
+    sub "\u05B5\u05C2" "\u05C2\u05B5"
+    sub "\u05B6\u05BC" "\u05BC\u05B6"
+    sub "\u05B6\u05C1" "\u05C1\u05B6"
+    sub "\u05B6\u05C2" "\u05C2\u05B6"
+    sub "\u05B7\u05BC" "\u05BC\u05B7"
+    sub "\u05B7\u05C1" "\u05C1\u05B7"
+    sub "\u05B7\u05C2" "\u05C2\u05B7"
+    sub "\u05B8\u05BC" "\u05BC\u05B8"
+    sub "\u05B8\u05C1" "\u05C1\u05B8"
+    sub "\u05B8\u05C2" "\u05C2\u05B8"
+    sub "\u05B9\u05BC" "\u05BC\u05B9"
+    sub "\u05B9\u05C1" "\u05C1\u05B9"
+    sub "\u05B9\u05C2" "\u05C2\u05B9"
+    sub "\u05BB\u05BC" "\u05BC\u05BB"
+    sub "\u05BB\u05C1" "\u05C1\u05BB"
+    sub "\u05BB\u05C2" "\u05C2\u05BB"
+    sub "\u05C7\u05BC" "\u05BC\u05C7"
+    sub "\u05C7\u05C1" "\u05C1\u05C7"
+    sub "\u05C7\u05C2" "\u05C2\u05C7"
+    sub "\u05C1\u05BC" "\u05BC\u05C1"
+    sub "\u05C2\u05BC" "\u05BC\u05C2"
+  }
+
+  # Block 3: word-initial sheva -> e (note 3; the word-initial convention).
+  # The sheva is word-initial when its letter is the first letter of a
+  # word; the letter may already carry its dots (normalized above).
+  parallel {
+    sub { from "\u05B0" to "e" before boundary + any("\u05D0\u05D1\u05D2\u05D3\u05D4\u05D5\u05D6\u05D7\u05D8\u05D9\u05DA\u05DB\u05DC\u05DD\u05DE\u05DF\u05E0\u05E1\u05E2\u05E3\u05E4\u05E5\u05E6\u05E7\u05E8\u05E9\u05EA") }
+  }
+  parallel {
+    sub { from "\u05B0" to "e" before boundary + any("\u05D0\u05D1\u05D2\u05D3\u05D4\u05D5\u05D6\u05D7\u05D8\u05D9\u05DA\u05DB\u05DC\u05DD\u05DE\u05DF\u05E0\u05E1\u05E2\u05E3\u05E4\u05E5\u05E6\u05E7\u05E8\u05E9\u05EA") + any("\u05BC\u05C1\u05C2") }
+  }
+  parallel {
+    sub { from "\u05B0" to "e" before boundary + any("\u05D0\u05D1\u05D2\u05D3\u05D4\u05D5\u05D6\u05D7\u05D8\u05D9\u05DA\u05DB\u05DC\u05DD\u05DE\u05DF\u05E0\u05E1\u05E2\u05E3\u05E4\u05E5\u05E6\u05E7\u05E8\u05E9\u05EA") + any("\u05BC\u05C1\u05C2") + any("\u05BC\u05C1\u05C2") }
+  }
+
+  # Block 4: note 5 - furtive patah under word-final ח, ע or הּ (mappiq):
+  # the a is romanized before the consonant.
+  parallel {
+    sub { from "\u05D7\u05B7" to "a\u1E96" after boundary }
+    sub { from "\u05E2\u05B7" to "a\u2018" after boundary }
+    sub { from "\u05D4\u05BC\u05B7" to "ah" after boundary }
+  }
+
+  # Block 5: letter + dot patterns whose value does not depend on context:
+  # shin/sin (row 24-25), he mappiq (row 6), dagesh on א/ח/ע/ר (ignored).
+  parallel {
+    sub "\u05E9\u05BC\u05C1" "sh"
+    sub "\u05E9\u05BC\u05C2" "ss"
+    sub "\u05E9\u05C1" "sh"
+    sub "\u05E9\u05C2" "s"
+    sub "\u05D4\u05BC" "h"
+    sub "\u05D0\u05BC" "\u05D0"
+    sub "\u05D7\u05BC" "\u1E96"
+    sub "\u05E2\u05BC" "\u2018"
+    sub "\u05E8\u05BC" "r"
+  }
+
+  # Block 6: note 2 - dagesh. Strong (doubled) when the letter is preceded
+  # by a vowel sign other than sheva; otherwise weak (single values: the
+  # begadkefat letters b, k, p; the rest as their plain value).
+  parallel {
+    sub { from "\u05D1\u05BC" to "bb" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D1\u05BC" to "b" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D2\u05BC" to "gg" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D2\u05BC" to "g" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D3\u05BC" to "dd" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D3\u05BC" to "d" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D6\u05BC" to "zz" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D6\u05BC" to "z" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D8\u05BC" to "tt" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D8\u05BC" to "t" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D9\u05BC" to "yy" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D9\u05BC" to "y" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DA\u05BC" to "kk" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DA\u05BC" to "k" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DB\u05BC" to "kk" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DB\u05BC" to "k" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DC\u05BC" to "ll" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DC\u05BC" to "l" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DD\u05BC" to "mm" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DD\u05BC" to "m" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DE\u05BC" to "mm" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DE\u05BC" to "m" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DF\u05BC" to "nn" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05DF\u05BC" to "n" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E0\u05BC" to "nn" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E0\u05BC" to "n" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E1\u05BC" to "ss" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E1\u05BC" to "s" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E3\u05BC" to "pp" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E3\u05BC" to "p" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E4\u05BC" to "pp" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E4\u05BC" to "p" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E5\u05BC" to "\u1E95\u1E95" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E5\u05BC" to "\u1E95" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E6\u05BC" to "\u1E95\u1E95" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E6\u05BC" to "\u1E95" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E7\u05BC" to "qq" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E7\u05BC" to "q" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E9\u05BC" to "sh" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05E9\u05BC" to "sh" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05EA\u05BC" to "tt" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05EA\u05BC" to "t" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D5\u05BC" to "ww" before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D5\u05BC" to "u" not_before any("\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+  }
+
+  # Block 7: note 1 - alef is not romanized when initial or final.
+  parallel {
+    sub { from "\u05D0" to "" before boundary }
+    sub { from "\u05D0" to "" after boundary }
+  }
+
+  # Block 8: note 1 - medial alef bearing a vowel character or sheva is
+  # romanized ’; otherwise (mater lectionis) it is not romanized.
+  parallel {
+    sub { from "\u05D0" to "\u2019" after any("\u05B0\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+    sub { from "\u05D0" to "" not_after any("\u05B0\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") }
+  }
+
+  # Block 9: row 6 - he is not romanized in word-final position unless
+  # written with a dot (mappiq, handled in block 5).
+  parallel {
+    sub { from "\u05D4" to "" after boundary }
+    sub { from "\u05D4" to "" after any("\u05B0\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05C7") + boundary }
+  }
+
+  # Block 10: vowel rows 7 (ֵי -> e), 10 (ִי -> i), 13 (וֹ -> o) and the
+  # spelling with holam before the silent vav (אֹו); rows 27-29 geresh forms.
+  parallel {
+    sub "\u05B5\u05D9" "e"
+    sub "\u05B4\u05D9" "i"
+    sub "\u05D5\u05B9" "o"
+    sub "\u05B9\u05D5" "o"
+    sub "\u05D2\u05F3" "ǧ"
+    sub "\u05D6\u05F3" "ž"
+    sub "\u05E6\u05F3" "č"
+  }
+
+  # Block 11: remaining single characters - consonant rows 1, 3, 6, 7, 8, 9,
+  # 10, 11, 13-18, 20-23, 25-26; vowel rows 1-6, 8-9, 11-12, 14; the
+  # sheva placeholder; leftover sheva (not romanized, note 3) and dots.
+  parallel {
+    sub "\u05D1" "v"
+    sub "\u05D2" "g"
+    sub "\u05D3" "d"
+    sub "\u05D4" "h"
+    sub "\u05D5" "w"
+    sub "\u05D6" "z"
+    sub "\u05D7" "\u1E96"
+    sub "\u05D8" "t"
+    sub "\u05D9" "y"
+    sub "\u05DA" "kh"
+    sub "\u05DB" "kh"
+    sub "\u05DC" "l"
+    sub "\u05DD" "m"
+    sub "\u05DE" "m"
+    sub "\u05DF" "n"
+    sub "\u05E0" "n"
+    sub "\u05E1" "s"
+    sub "\u05E2" "\u2018"
+    sub "\u05E3" "f"
+    sub "\u05E4" "f"
+    sub "\u05E5" "\u1E95"
+    sub "\u05E6" "\u1E95"
+    sub "\u05E7" "q"
+    sub "\u05E8" "r"
+    sub "\u05E9" "sh"
+    sub "\u05EA" "t"
+    sub "\u05B7" "a"
+    sub "\u05B2" "a"
+    sub "\u05B8" "a"
+    sub "\u05C7" "o"
+    sub "\u05B6" "e"
+    sub "\u05B1" "e"
+    sub "\u05B5" "e"
+    sub "\u05B4" "i"
+    sub "\u05B3" "o"
+    sub "\u05B9" "o"
+    sub "\u05BB" "u"
+    sub "\u05B0" ""
+    sub "\u05BC" ""
+    sub "\u05C1" ""
+    sub "\u05C2" ""
+    sub "\u05D0" ""
+  }
+}
+
+}
