@@ -787,6 +787,42 @@
   "one_to_many_examples": {},
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "alalc-ful-Adlm-Latn-2023": {
+  "system": "ALA-LC:ful-Adlm:Latn:2023",
+  "file": "alalc-ful-Adlm-Latn-2023.isc",
+  "pairs": 217,
+  "context_rules": 0,
+  "many_to_one": 8,
+  "many_to_one_examples": {
+   "MB": [
+    "𞤐𞤄",
+    "𞤐𞥋𞤄"
+   ],
+   "ND": [
+    "𞤐𞤁",
+    "𞤐𞥋𞤁"
+   ],
+   "NG": [
+    "𞤐𞤘",
+    "𞤐𞥋𞤘"
+   ],
+   "NJ": [
+    "𞤐𞤔",
+    "𞤐𞥋𞤔"
+   ],
+   "mb": [
+    "𞤲𞤦",
+    "𞤲𞥋𞤦"
+   ],
+   "nd": [
+    "𞤲𞤣",
+    "𞤲𞥋𞤣"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "alalc-guj-Gujr-Latn-1997": {
   "system": "ALA-LC:guj-Gujr:Latn:1997",
   "file": "alalc-guj-Gujr-Latn-1997.isc",
@@ -857,6 +893,47 @@
    "o": [
     "ઑ",
     "ૉ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "alalc-heb-Hebr-Latn-2011": {
+  "system": "ALA-LC:heb-Hebr:Latn:2011",
+  "file": "alalc-heb-Hebr-Latn-2011.isc",
+  "pairs": 106,
+  "context_rules": 0,
+  "many_to_one": 20,
+  "many_to_one_examples": {
+   "": [
+    "ּ",
+    "ֿ",
+    "ׁ",
+    "ׂ"
+   ],
+   "a": [
+    "ֲ",
+    "ַ",
+    "ָ"
+   ],
+   "b": [
+    "בּ",
+    "בּ"
+   ],
+   "e": [
+    "ְ",
+    "ֱ",
+    "ֵ",
+    "ֵי"
+   ],
+   "f": [
+    "ף",
+    "פ"
+   ],
+   "i": [
+    "ִ",
+    "ִי"
    ]
   },
   "one_to_many": 0,
@@ -1195,6 +1272,48 @@
    "o": [
     "ಒ",
     "ೊ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "alalc-kas-Arab-Latn-2012": {
+  "system": "ALA-LC:kas-Arab:Latn:2012",
+  "file": "alalc-kas-Arab-Latn-2012.isc",
+  "pairs": 892,
+  "context_rules": 52,
+  "many_to_one": 229,
+  "many_to_one_examples": {
+   "": [
+    "̂",
+    "̑",
+    "ـ",
+    "ْ"
+   ],
+   "ai": [
+    "َى̂",
+    "َى̑",
+    "َىْ",
+    "َے̂"
+   ],
+   "an": [
+    "اً",
+    "ً",
+    "ًا"
+   ],
+   "au": [
+    "َو̂",
+    "َو̑",
+    "َوْ"
+   ],
+   "chcha": [
+    "چهَّ",
+    "چَهّ"
+   ],
+   "chchi": [
+    "چهِّ",
+    "چِهّ"
    ]
   },
   "one_to_many": 0,
@@ -1807,6 +1926,46 @@
   "one_to_many_examples": {},
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "alalc-mop-Arab-Latn-2012": {
+  "system": "ALA-LC:mop-Arab:Latn:2012",
+  "file": "alalc-mop-Arab-Latn-2012.isc",
+  "pairs": 613,
+  "context_rules": 3,
+  "many_to_one": 118,
+  "many_to_one_examples": {
+   "": [
+    "̂",
+    "̑",
+    "ـ",
+    "ْ"
+   ],
+   " ": [
+    "ﱞ",
+    "ﱟ",
+    "ﱠ",
+    "ﱡ"
+   ],
+   "!": [
+    "︕",
+    "﹗"
+   ],
+   "(": [
+    "︵",
+    "﹙"
+   ],
+   ")": [
+    "︶",
+    "﹚"
+   ],
+   ",": [
+    "︐",
+    "﹐"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "alalc-mya-Mymr-Latn-2011": {
   "system": "ALA-LC:mya-Mymr:Latn:2011",
   "file": "alalc-mya-Mymr-Latn-2011.isc",
@@ -2135,6 +2294,46 @@
     "ة",
     "ه",
     "ھ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "alalc-ron-Cyrl-Latn-2014": {
+  "system": "ALA-LC:ron-Cyrl:Latn:2014",
+  "file": "alalc-ron-Cyrl-Latn-2014.isc",
+  "pairs": 225,
+  "context_rules": 20,
+  "many_to_one": 14,
+  "many_to_one_examples": {
+   "": [
+    "̀",
+    "́",
+    "̂",
+    "̃"
+   ],
+   "E": [
+    "Є",
+    "Е"
+   ],
+   "Ia": [
+    "ІА",
+    "Ꙗ"
+   ],
+   "Ie": [
+    "ІЕ",
+    "Ѥ"
+   ],
+   "O": [
+    "О",
+    "Ѻ"
+   ],
+   "U": [
+    "Ȣ",
+    "ОУ",
+    "У",
+    "Ѹ"
    ]
   },
   "one_to_many": 0,
@@ -2831,6 +3030,108 @@
   "one_to_many_examples": {},
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "alalc-uzb-Arab-Latn-2017-1920s": {
+  "system": "ALA-LC:uzb-Arab:Latn:2017-1920s",
+  "file": "alalc-uzb-Arab-Latn-2017-1920s.isc",
+  "pairs": 152,
+  "context_rules": 5,
+  "many_to_one": 33,
+  "many_to_one_examples": {
+   "": [
+    "ئ",
+    "ـ",
+    "◌"
+   ],
+   "h": [
+    "ه",
+    "ﻫ",
+    "ﻬ"
+   ],
+   "u": [
+    "وُ",
+    "ُئو",
+    "ُو"
+   ],
+   "ă": [
+    "ﻩ",
+    "ﻪ"
+   ],
+   "ئ": [
+    "ﺉ",
+    "ﺊ",
+    "ﺋ",
+    "ﺌ"
+   ],
+   "ا": [
+    "ﺍ",
+    "ﺎ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "alalc-uzb-Arab-Latn-2017-afghanistan": {
+  "system": "ALA-LC:uzb-Arab:Latn:2017-afghanistan",
+  "file": "alalc-uzb-Arab-Latn-2017-afghanistan.isc",
+  "pairs": 170,
+  "context_rules": 8,
+  "many_to_one": 38,
+  "many_to_one_examples": {
+   "ah": [
+    "ﻩ",
+    "ﻪ"
+   ],
+   "h": [
+    "ه",
+    "ﻫ",
+    "ﻬ"
+   ],
+   "ā": [
+    "آ",
+    "ا"
+   ],
+   "آ": [
+    "آ",
+    "ٓآ",
+    "ﺁ",
+    "ﺂ"
+   ],
+   "ئ": [
+    "ﺉ",
+    "ﺊ",
+    "ﺋ",
+    "ﺌ"
+   ],
+   "ا": [
+    "ﺍ",
+    "ﺎ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "alalc-uzb-Cyrl-Latn-2017": {
+  "system": "ALA-LC:uzb-Cyrl:Latn:2017",
+  "file": "alalc-uzb-Cyrl-Latn-2017.isc",
+  "pairs": 70,
+  "context_rules": 0,
+  "many_to_one": 2,
+  "many_to_one_examples": {
+   "ʹ": [
+    "Ь",
+    "ь"
+   ],
+   "ʺ": [
+    "Ъ",
+    "ъ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "alalc-vai-Vaii-Latn-2010": {
   "system": "ALA-LC:vai-Vaii:Latn:2010",
   "file": "alalc-vai-Vaii-Latn-2010.isc",
@@ -2841,6 +3142,45 @@
   "one_to_many": 0,
   "one_to_many_examples": {},
   "verdict": "LOSSLESS_ONE_TO_ONE"
+ },
+ "alalc-yid-Hebr-Latn-2011": {
+  "system": "ALA-LC:yid-Hebr:Latn:2011",
+  "file": "alalc-yid-Hebr-Latn-2011.isc",
+  "pairs": 95,
+  "context_rules": 0,
+  "many_to_one": 21,
+  "many_to_one_examples": {
+   "": [
+    "ּ",
+    "ֿ",
+    "ׁ",
+    "ׂ"
+   ],
+   "a": [
+    "א",
+    "אַ"
+   ],
+   "ay": [
+    "אײ",
+    "ײ"
+   ],
+   "b": [
+    "ב",
+    "בּ",
+    "בּ"
+   ],
+   "f": [
+    "ף",
+    "פ"
+   ],
+   "i": [
+    "אי",
+    "י"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
  },
  "alalc-zgh-Tfng-Latn-2012": {
   "system": "ALA-LC:zgh-Tfng:Latn:2012",

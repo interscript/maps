@@ -1,0 +1,183 @@
+system "ALA-LC:uzb-Cyrl:Latn:2017" {
+
+metadata {
+  authority_id alalc
+  id 2017
+  language iso-639-2:uzb
+  source_script Cyrl
+  destination_script Latn
+  name "Romanization Table -- Uzbek (Cyrillic script) (2017)"
+  url https://www.loc.gov/catdir/cpso/romanization/uzbek.pdf
+  creation_date 2017
+  confirmation_date 2017
+  description {    ALA-LC Romanization table for Uzbek (2017), Cyrillic script,
+    upper-case and lower-case letter rows (p. 6).}
+
+  notes {
+    note "Uzbek Romanization Table, 2017 version (PDF title 'Uzbek romanization table 2017'; page 1 prints 'No earlier versions.'). The PDF's page 2 is blank (running header and page number only)."
+
+    note "Source, Cyrillic script, p. 6 (32 rows, transcribed in full, upper / lower): А A / а a; Б B / б b; В V / в v; Г G / г g; Д D / д d; Е E / е e; Ё Ë / ё ë; Ж Zh / ж zh; З Z / з z; И I / и i; Й Ĭ / й ĭ; К K / к k; Л L / л l; М M / м m; Н N / н n; О O / о o; П P / п p; Р R / р r; С S / с s; Т T / т t; У U / у u; Ф F / ф f; Х Kh / х kh; Ц T͡S / ц t͡s; Ч Ch / ч ch; Ш Sh / ш sh; Ъ ʺ (hard sign) / ъ ʺ (hard sign); Ь ʹ (soft sign) / ь ʹ (soft sign); Э Ė / э ė; Ю I͡U / ю i͡u; Я I͡A / я i͡a; Ғ Gh / ғ gh; Қ Q / қ q; Ў Ŭ / ў ŭ; Ҳ Ḣ / ҳ ḣ."
+
+    note "The table gives no rules or examples for the Cyrillic script; Notes 1 and 2 on p. 7 concern the two Arabic-script tables only."
+
+    note "The Romanization column prints the explanatory glosses '(hard sign)' and '(soft sign)' next to ʺ (U+02BA) and ʹ (U+02B9); the map outputs the signs only. The tie in Ц/ц, Ю/ю, Я/я is U+0361 COMBINING DOUBLE INVERTED BREVE as printed (T͡S, I͡U, I͡A, t͡s, i͡u, i͡a)."
+
+    note "Source text-layer anomaly, recorded not corrected: the upper-case Romanization cells for Ц, Ю and Я are embedded raster images in the PDF (the text layer has no characters there); the printed glyphs show the tied T͡S, I͡U, I͡A, matching the lower-case text-layer values t͡s, i͡u, i͡a. The map renders the upper-case cells as T͡S, I͡U, I͡A."
+
+  }
+}
+
+tests {
+  # Cyrillic script (p. 6): every upper-case and lower-case row.
+   "А" ->  "A"  # upper case
+   "а" ->  "a"  # lower case
+   "Б" ->  "B"  # upper case
+   "б" ->  "b"  # lower case
+   "В" ->  "V"  # upper case
+   "в" ->  "v"  # lower case
+   "Г" ->  "G"  # upper case
+   "г" ->  "g"  # lower case
+   "Д" ->  "D"  # upper case
+   "д" ->  "d"  # lower case
+   "Е" ->  "E"  # upper case
+   "е" ->  "e"  # lower case
+   "Ё" ->  "Ë"  # upper case
+   "ё" ->  "ë"  # lower case
+   "Ж" ->  "Zh"  # upper case
+   "ж" ->  "zh"  # lower case
+   "З" ->  "Z"  # upper case
+   "з" ->  "z"  # lower case
+   "И" ->  "I"  # upper case
+   "и" ->  "i"  # lower case
+   "Й" ->  "Ĭ"  # upper case
+   "й" ->  "ĭ"  # lower case
+   "К" ->  "K"  # upper case
+   "к" ->  "k"  # lower case
+   "Л" ->  "L"  # upper case
+   "л" ->  "l"  # lower case
+   "М" ->  "M"  # upper case
+   "м" ->  "m"  # lower case
+   "Н" ->  "N"  # upper case
+   "н" ->  "n"  # lower case
+   "О" ->  "O"  # upper case
+   "о" ->  "o"  # lower case
+   "П" ->  "P"  # upper case
+   "п" ->  "p"  # lower case
+   "Р" ->  "R"  # upper case
+   "р" ->  "r"  # lower case
+   "С" ->  "S"  # upper case
+   "с" ->  "s"  # lower case
+   "Т" ->  "T"  # upper case
+   "т" ->  "t"  # lower case
+   "У" ->  "U"  # upper case
+   "у" ->  "u"  # lower case
+   "Ф" ->  "F"  # upper case
+   "ф" ->  "f"  # lower case
+   "Х" ->  "Kh"  # upper case
+   "х" ->  "kh"  # lower case
+   "Ц" ->  "T͡S"  # upper case
+   "ц" ->  "t͡s"  # lower case
+   "Ч" ->  "Ch"  # upper case
+   "ч" ->  "ch"  # lower case
+   "Ш" ->  "Sh"  # upper case
+   "ш" ->  "sh"  # lower case
+   "Ъ" ->  "ʺ"  # upper case
+   "ъ" ->  "ʺ"  # lower case
+   "Ь" ->  "ʹ"  # upper case
+   "ь" ->  "ʹ"  # lower case
+   "Э" ->  "Ė"  # upper case
+   "э" ->  "ė"  # lower case
+   "Ю" ->  "I͡U"  # upper case
+   "ю" ->  "i͡u"  # lower case
+   "Я" ->  "I͡A"  # upper case
+   "я" ->  "i͡a"  # lower case
+   "Ғ" ->  "Gh"  # upper case
+   "ғ" ->  "gh"  # lower case
+   "Қ" ->  "Q"  # upper case
+   "қ" ->  "q"  # lower case
+   "Ў" ->  "Ŭ"  # upper case
+   "ў" ->  "ŭ"  # lower case
+   "Ҳ" ->  "Ḣ"  # upper case
+   "ҳ" ->  "ḣ"  # lower case
+  # Signs as printed: hard sign ʺ (U+02BA), soft sign ʹ (U+02B9).
+   "Ъ" ->  "ʺ"  # U+02BA
+   "Ь" ->  "ʹ"  # U+02B9
+   "Ц" ->  "T͡S"  # tie U+0361 (upper-case cell is an image in the PDF)
+   "Ю" ->  "I͡U"  # tie U+0361 (upper-case cell is an image in the PDF)
+   "Я" ->  "I͡A"  # tie U+0361 (upper-case cell is an image in the PDF)
+}
+
+stage main {
+  parallel {
+    sub "А" "A"
+    sub "а" "a"
+    sub "Б" "B"
+    sub "б" "b"
+    sub "В" "V"
+    sub "в" "v"
+    sub "Г" "G"
+    sub "г" "g"
+    sub "Д" "D"
+    sub "д" "d"
+    sub "Е" "E"
+    sub "е" "e"
+    sub "Ё" "Ë"
+    sub "ё" "ë"
+    sub "Ж" "Zh"
+    sub "ж" "zh"
+    sub "З" "Z"
+    sub "з" "z"
+    sub "И" "I"
+    sub "и" "i"
+    sub "Й" "Ĭ"
+    sub "й" "ĭ"
+    sub "К" "K"
+    sub "к" "k"
+    sub "Л" "L"
+    sub "л" "l"
+    sub "М" "M"
+    sub "м" "m"
+    sub "Н" "N"
+    sub "н" "n"
+    sub "О" "O"
+    sub "о" "o"
+    sub "П" "P"
+    sub "п" "p"
+    sub "Р" "R"
+    sub "р" "r"
+    sub "С" "S"
+    sub "с" "s"
+    sub "Т" "T"
+    sub "т" "t"
+    sub "У" "U"
+    sub "у" "u"
+    sub "Ф" "F"
+    sub "ф" "f"
+    sub "Х" "Kh"
+    sub "х" "kh"
+    sub "Ц" "T͡S"
+    sub "ц" "t͡s"
+    sub "Ч" "Ch"
+    sub "ч" "ch"
+    sub "Ш" "Sh"
+    sub "ш" "sh"
+    sub "Ъ" "ʺ"
+    sub "ъ" "ʺ"
+    sub "Ь" "ʹ"
+    sub "ь" "ʹ"
+    sub "Э" "Ė"
+    sub "э" "ė"
+    sub "Ю" "I͡U"
+    sub "ю" "i͡u"
+    sub "Я" "I͡A"
+    sub "я" "i͡a"
+    sub "Ғ" "Gh"
+    sub "ғ" "gh"
+    sub "Қ" "Q"
+    sub "қ" "q"
+    sub "Ў" "Ŭ"
+    sub "ў" "ŭ"
+    sub "Ҳ" "Ḣ"
+    sub "ҳ" "ḣ"
+  }
+}}

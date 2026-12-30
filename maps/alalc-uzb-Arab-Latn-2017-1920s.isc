@@ -1,0 +1,447 @@
+system "ALA-LC:uzb-Arab:Latn:2017-1920s" {
+
+metadata {
+  authority_id alalc
+  id 2017-1920s
+  language iso-639-2:uzb
+  source_script Arab
+  destination_script Latn
+  name "Romanization Table -- Uzbek (Arabic script, 1920s) (2017)"
+  url https://www.loc.gov/catdir/cpso/romanization/uzbek.pdf
+  creation_date 2017
+  confirmation_date 2017
+  description {    ALA-LC Romanization table for Uzbek (2017), Arabic script (1920s),
+    consonants and vowels, with Note 1 and two printed examples.}
+
+  notes {
+    note "Uzbek Romanization Table, 2017 version (PDF title 'Uzbek romanization table 2017'; page 1 prints 'No earlier versions.'). The PDF's page 2 is blank (running header and page number only)."
+
+    note "Source, Arabic script (1920s), p. 1 Consonants (27 rows, transcribed in full): ئ (See Note 1); ب b; پ p; ت t; ج j; چ ch; ح ḥ; خ kh; د d; ر r; ز z; س s; ش sh; ع ‘; غ gh; ف f; ق q; ك k; گ g; ڭ ng; ل l; م m; ن n; ه h; ۋ v; ي y; ء ’. The ئ row prints only the independent and initial forms; the ء row prints the independent, medial and final forms (initial cell blank)."
+
+    note "Source, p. 3 Vowels (8 rows, transcribed in full): ا a; ې e; ى i; ي ī; و o; و\u064f u; ه ă; \u25cc\u0650 ĭ. Each row is printed with independent, initial, medial and final forms: initial vowels are written with the carrier ﺋ (the isolated ligatures ﰃ = ئ + ى and ﰄ = ئ + ي are used for i and ī)."
+
+    note "Source text, p. 3: 'Initial vowels are represented by ﺋ\u0640 followed by a vowel letter. The initial ﺋ\u0640 is not represented in romanization. In some cases, the short vowel ى = i is not written in Arabic script. In those cases, the cataloger should supply the unwritten vowel in romanization as ĭ.'"
+
+    note "Source examples, p. 3: بىزنىڭ bizning; بزنڭ bĭznĭng (the second word is printed without the vowel letter ى, and the romanization supplies the two unwritten short vowels as ĭ)."
+
+    note "Source, p. 7 Note 1: 'In the initial position ء is not represented in romanization. In the Uzbek orthography of the 1920s, initial vowels were represented by a complex of two characters, a kursī/hamzah and a long vowel. In these cases, the kursi/hamzah is ignored in romanization.' Note 2 on the same page belongs to the Afghanistan table."
+
+    note "Map conventions: the PDF text layer prints the Arabic letters in Unicode presentation forms. The map normalizes the presentation forms of the letters in this table to their base letters (and ﰃ/ﰄ to ئ + ى / ئ + ي; tatweel U+0640 is removed) before applying the letter rules, so shaped and unshaped input give the same result. The PDF text layer prints the damma of the u row before the waw (U+064F و and U+064F ﺋﻮ); logical order is waw + damma. Both orders are handled."
+
+    note "Homograph ي: listed as consonant y and as vowel ī. The initial forms distinguish them (word-initial y is written ي; word-initial ī is written with the carrier ﰄ, i.e. ئي). This map reads ي as ī after a consonant letter or after the carrier ئ, and as y elsewhere (word-initial, after a vowel letter ا/ى/و); the word-initial consonant reading is exercised by the consonant row and the vowel reading by the vowel row. The opposite readings are lexical."
+
+    note "Homograph ه: listed as consonant h and as vowel ă. The initial forms distinguish them (word-initial h is written ه/ﻫ; word-initial ă is written with the carrier ﺋﻪ). The vowel row prints the non-connecting heh shapes (isolated/final ﻪ, FEE9/FEEA) for medial and final ă, while the consonant row prints the connecting shapes (initial ﻫ FEEB, medial ﻬ FEEC). This map reads ه after the carrier ئ and word-finally (including a standalone ه) as ă, and ه elsewhere (word-initial, medial) as h; presentation forms FEE9/FEEA read ă and FEEB/FEEC read h. The final-position h reading (as in Persian/Arabic loans) and the medial-position ă reading are lexical."
+
+    note "Source text-layer anomalies, recorded not corrected: (1) p. 1 ج row: the Initial cell is encoded U+FEA0 (medial form) in the text layer; the printed glyph is the initial form. (2) p. 1 ڭ row: the Medial cell prints the medial form with a tatweel (ﯖ\u0640); the map removes U+0640. (3) p. 3 example 2: the text layer lacks the ب glyph and encodes U+02CA in its place (the printed glyph is ب), and the word is printed without the vowel letter ى; the text layer is \u02caﺰﻧﯔ for printed بزنڭ. (4) p. 3 u row: the damma is encoded before its waw/carrier in the text layer (see above). (5) p. 1 د row: the Independent and Initial cells are encoded with the base د (U+062F), not with presentation forms."
+
+    note "Word-initial ء is not represented (Note 1); medial and final ء are romanized ’. A standalone ء is word-initial and therefore maps to the empty string; the medial/final reading is tested in context (بء -> b’)."
+
+  }
+}
+
+tests {
+  # Consonants (p. 1): every row, base and printed forms.
+   "ئ" ->  ""  # row 1: see Note 1 (kursi/hamzah ignored)
+   "ﺋ" ->  ""  # row 1 printed form
+   "ﺌ" ->  ""  # row 1 printed form
+   "ﺉ" ->  ""  # row 1 printed form
+   "ﺊ" ->  ""  # row 1 printed form
+   "ب" ->  "b"  # consonant row
+   "ﺏ" ->  "b"  # printed form
+   "ﺐ" ->  "b"  # printed form
+   "ﺑ" ->  "b"  # printed form
+   "ﺒ" ->  "b"  # printed form
+   "پ" ->  "p"  # consonant row
+   "ﭖ" ->  "p"  # printed form
+   "ﭗ" ->  "p"  # printed form
+   "ﭘ" ->  "p"  # printed form
+   "ﭙ" ->  "p"  # printed form
+   "ت" ->  "t"  # consonant row
+   "ﺕ" ->  "t"  # printed form
+   "ﺖ" ->  "t"  # printed form
+   "ﺗ" ->  "t"  # printed form
+   "ﺘ" ->  "t"  # printed form
+   "ج" ->  "j"  # consonant row
+   "ﺝ" ->  "j"  # printed form
+   "ﺞ" ->  "j"  # printed form
+   "ﺟ" ->  "j"  # printed form
+   "ﺠ" ->  "j"  # printed form
+   "چ" ->  "ch"  # consonant row
+   "ﭺ" ->  "ch"  # printed form
+   "ﭻ" ->  "ch"  # printed form
+   "ﭼ" ->  "ch"  # printed form
+   "ﭽ" ->  "ch"  # printed form
+   "ح" ->  "ḥ"  # consonant row
+   "ﺡ" ->  "ḥ"  # printed form
+   "ﺢ" ->  "ḥ"  # printed form
+   "ﺣ" ->  "ḥ"  # printed form
+   "ﺤ" ->  "ḥ"  # printed form
+   "خ" ->  "kh"  # consonant row
+   "ﺥ" ->  "kh"  # printed form
+   "ﺦ" ->  "kh"  # printed form
+   "ﺧ" ->  "kh"  # printed form
+   "ﺨ" ->  "kh"  # printed form
+   "د" ->  "d"  # consonant row
+   "ﺩ" ->  "d"  # printed form
+   "ﺪ" ->  "d"  # printed form
+   "ر" ->  "r"  # consonant row
+   "ﺭ" ->  "r"  # printed form
+   "ﺮ" ->  "r"  # printed form
+   "ز" ->  "z"  # consonant row
+   "ﺯ" ->  "z"  # printed form
+   "ﺰ" ->  "z"  # printed form
+   "س" ->  "s"  # consonant row
+   "ﺱ" ->  "s"  # printed form
+   "ﺲ" ->  "s"  # printed form
+   "ﺳ" ->  "s"  # printed form
+   "ﺴ" ->  "s"  # printed form
+   "ش" ->  "sh"  # consonant row
+   "ﺵ" ->  "sh"  # printed form
+   "ﺶ" ->  "sh"  # printed form
+   "ﺷ" ->  "sh"  # printed form
+   "ﺸ" ->  "sh"  # printed form
+   "ع" ->  "‘"  # consonant row
+   "ﻉ" ->  "‘"  # printed form
+   "ﻊ" ->  "‘"  # printed form
+   "ﻋ" ->  "‘"  # printed form
+   "ﻌ" ->  "‘"  # printed form
+   "غ" ->  "gh"  # consonant row
+   "ﻍ" ->  "gh"  # printed form
+   "ﻎ" ->  "gh"  # printed form
+   "ﻏ" ->  "gh"  # printed form
+   "ﻐ" ->  "gh"  # printed form
+   "ف" ->  "f"  # consonant row
+   "ﻑ" ->  "f"  # printed form
+   "ﻒ" ->  "f"  # printed form
+   "ﻓ" ->  "f"  # printed form
+   "ﻔ" ->  "f"  # printed form
+   "ق" ->  "q"  # consonant row
+   "ﻕ" ->  "q"  # printed form
+   "ﻖ" ->  "q"  # printed form
+   "ﻗ" ->  "q"  # printed form
+   "ﻘ" ->  "q"  # printed form
+   "ك" ->  "k"  # consonant row
+   "ﻙ" ->  "k"  # printed form
+   "ﻚ" ->  "k"  # printed form
+   "ﻛ" ->  "k"  # printed form
+   "ﻜ" ->  "k"  # printed form
+   "گ" ->  "g"  # consonant row
+   "ﮒ" ->  "g"  # printed form
+   "ﮓ" ->  "g"  # printed form
+   "ﮔ" ->  "g"  # printed form
+   "ﮕ" ->  "g"  # printed form
+   "ڭ" ->  "ng"  # consonant row
+   "ﯓ" ->  "ng"  # printed form
+   "ﯔ" ->  "ng"  # printed form
+   "ﯕ" ->  "ng"  # printed form
+   "ﯖ" ->  "ng"  # printed form
+   "ل" ->  "l"  # consonant row
+   "ﻝ" ->  "l"  # printed form
+   "ﻞ" ->  "l"  # printed form
+   "ﻟ" ->  "l"  # printed form
+   "ﻠ" ->  "l"  # printed form
+   "م" ->  "m"  # consonant row
+   "ﻡ" ->  "m"  # printed form
+   "ﻢ" ->  "m"  # printed form
+   "ﻣ" ->  "m"  # printed form
+   "ﻤ" ->  "m"  # printed form
+   "ن" ->  "n"  # consonant row
+   "ﻥ" ->  "n"  # printed form
+   "ﻦ" ->  "n"  # printed form
+   "ﻧ" ->  "n"  # printed form
+   "ﻨ" ->  "n"  # printed form
+   "ه" ->  "ă"  # heh: word-final vowel reading (homograph; see notes)
+   "هب" ->  "hb"  # heh initial = h
+   "بهم" ->  "bhm"  # heh medial = h
+   "ﻫ" ->  "h"  # consonant heh initial form
+   "ﻬ" ->  "h"  # consonant heh medial form
+   "ﻪ" ->  "ă"  # final form read as the vowel ă (homograph; see notes)
+   "ۋ" ->  "v"  # consonant row
+   "ﯞ" ->  "v"  # printed form
+   "ﯟ" ->  "v"  # printed form
+   "ي" ->  "y"  # yeh: word-initial consonant reading
+   "ﻱ" ->  "y"  # yeh printed form
+   "ﻲ" ->  "y"  # yeh printed form
+   "ﻳ" ->  "y"  # yeh printed form
+   "ﻴ" ->  "y"  # yeh printed form
+   "اي" ->  "ay"  # yeh after vowel letter = consonant y
+   "ء" ->  ""  # row 27: word-initial ء not represented (Note 1)
+   "بء" ->  "b’"  # row 27: medial/final ء = ’
+   "بﺀ" ->  "b’"  # row 27: isolated-form hamza
+   "بءب" ->  "b’b"  # medial ء
+  # Vowels (p. 3).
+   "ا" ->  "a"
+   "ﺋﺎ" ->  "a"  # initial a (carrier ignored)
+   "ﺎ" ->  "a"  # medial/final form
+   "بﺎ" ->  "ba"
+   "ې" ->  "e"
+   "ﺋﯥ" ->  "e"  # initial e
+   "ﯧ" ->  "e"  # medial form
+   "ﯥ" ->  "e"  # final form
+   "ﺑﯧ" ->  "be"
+   "ى" ->  "i"
+   "ﰃ" ->  "i"  # initial i (ligature FC03 = ئ + ى)
+   "ﯩ" ->  "i"  # medial form
+   "ﻰ" ->  "i"  # final form
+   "ﺑﯩ" ->  "bi"
+   "ي" ->  "y"  # independent yeh: word-initial consonant reading
+   "ﰄ" ->  "ī"  # initial ī (ligature FC04 = ئ + ي)
+   "ئي" ->  "ī"  # initial ī base letters
+   "ﻴ" ->  "y"  # medial form standalone (no preceding consonant)
+   "ﻲ" ->  "y"  # final form standalone
+   "ﺑﻴ" ->  "bī"  # ī after consonant
+   "بي" ->  "bī"  # ī after consonant (base)
+   "و" ->  "o"
+   "ﺋﻮ" ->  "o"  # initial o
+   "ﻮ" ->  "o"  # medial/final form
+   "ﺑﻮ" ->  "bo"
+   "و\u064f" ->  "u"  # u: waw + damma (logical order)
+   "\u064fو" ->  "u"  # u: PDF text layer order (damma before waw)
+   "ﺋﻮ\u064f" ->  "u"  # initial u (logical order)
+   "\u064fﺋﻮ" ->  "u"  # initial u (PDF text layer order)
+   "ﻮ\u064f" ->  "u"  # medial/final u
+   "\u064fﻮ" ->  "u"  # medial/final u (PDF text layer order)
+   "ﺑﻮ\u064f" ->  "bu"
+   "ﺑ\u064fﻮ" ->  "bu"  # PDF text layer order in a word
+   "ه" ->  "ă"  # vowel ă row (independent/final form)
+   "ﺋﻪ" ->  "ă"  # initial ă
+   "ئه" ->  "ă"  # initial ă (base letters)
+   "ﻪ" ->  "ă"  # medial/final form of ă
+   "ﺑﻪ" ->  "bă"
+   "\u25cc\u0650" ->  "ĭ"  # ĭ row: kasra on dotted circle
+   "\u0650\u25cc" ->  "ĭ"  # ĭ row: PDF text layer order
+   "ب\u0650" ->  "bĭ"  # kasra after consonant
+  # Examples (p. 3).
+   "بىزنىڭ" ->  "bizning"  # example 1
+   "ﺑىﺰﻧﯩﯔ" ->  "bizning"  # example 1, as printed (presentation forms)
+   "بزنڭ" ->  "bznng"  # example 2 printed without the vowel letter ى; source romanizes bĭznĭng with supplied unwritten short vowels (not implemented)
+}
+
+stage main {
+  # 1. Heh presentation forms. The vowel ă row prints the non-connecting
+  # heh shapes (FEE9 isolated, FEEA final); the consonant h row prints the
+  # connecting shapes (FEEB initial, FEEC medial). See notes.
+  parallel {
+    sub "\ufee9" "ă"
+    sub "\ufeea" "ă"
+    sub "\ufeeb" "h"
+    sub "\ufeec" "h"
+  }
+
+  # 2. Normalize the Arabic presentation forms used in the table to base
+  # letters (and the two isolated hamza-vowel ligatures to their sequences;
+  # tatweel is removed).
+  parallel {
+    sub "ﺋ" "ئ"
+    sub "ﺌ" "ئ"
+    sub "ﺉ" "ئ"
+    sub "ﺊ" "ئ"
+    sub "ﺍ" "ا"
+    sub "ﺎ" "ا"
+    sub "ﺏ" "ب"
+    sub "ﺐ" "ب"
+    sub "ﺑ" "ب"
+    sub "ﺒ" "ب"
+    sub "ﭖ" "پ"
+    sub "ﭗ" "پ"
+    sub "ﭘ" "پ"
+    sub "ﭙ" "پ"
+    sub "ﺕ" "ت"
+    sub "ﺖ" "ت"
+    sub "ﺗ" "ت"
+    sub "ﺘ" "ت"
+    sub "ﺝ" "ج"
+    sub "ﺞ" "ج"
+    sub "ﺟ" "ج"
+    sub "ﺠ" "ج"
+    sub "ﭺ" "چ"
+    sub "ﭻ" "چ"
+    sub "ﭼ" "چ"
+    sub "ﭽ" "چ"
+    sub "ﺡ" "ح"
+    sub "ﺢ" "ح"
+    sub "ﺣ" "ح"
+    sub "ﺤ" "ح"
+    sub "ﺥ" "خ"
+    sub "ﺦ" "خ"
+    sub "ﺧ" "خ"
+    sub "ﺨ" "خ"
+    sub "ﺩ" "د"
+    sub "ﺪ" "د"
+    sub "ﺭ" "ر"
+    sub "ﺮ" "ر"
+    sub "ﺯ" "ز"
+    sub "ﺰ" "ز"
+    sub "ﺱ" "س"
+    sub "ﺲ" "س"
+    sub "ﺳ" "س"
+    sub "ﺴ" "س"
+    sub "ﺵ" "ش"
+    sub "ﺶ" "ش"
+    sub "ﺷ" "ش"
+    sub "ﺸ" "ش"
+    sub "ﻉ" "ع"
+    sub "ﻊ" "ع"
+    sub "ﻋ" "ع"
+    sub "ﻌ" "ع"
+    sub "ﻍ" "غ"
+    sub "ﻎ" "غ"
+    sub "ﻏ" "غ"
+    sub "ﻐ" "غ"
+    sub "ﻑ" "ف"
+    sub "ﻒ" "ف"
+    sub "ﻓ" "ف"
+    sub "ﻔ" "ف"
+    sub "ﻕ" "ق"
+    sub "ﻖ" "ق"
+    sub "ﻗ" "ق"
+    sub "ﻘ" "ق"
+    sub "ﻙ" "ك"
+    sub "ﻚ" "ك"
+    sub "ﻛ" "ك"
+    sub "ﻜ" "ك"
+    sub "ﮒ" "گ"
+    sub "ﮓ" "گ"
+    sub "ﮔ" "گ"
+    sub "ﮕ" "گ"
+    sub "ﯓ" "ڭ"
+    sub "ﯔ" "ڭ"
+    sub "ﯕ" "ڭ"
+    sub "ﯖ" "ڭ"
+    sub "ﻝ" "ل"
+    sub "ﻞ" "ل"
+    sub "ﻟ" "ل"
+    sub "ﻠ" "ل"
+    sub "ﻡ" "م"
+    sub "ﻢ" "م"
+    sub "ﻣ" "م"
+    sub "ﻤ" "م"
+    sub "ﻥ" "ن"
+    sub "ﻦ" "ن"
+    sub "ﻧ" "ن"
+    sub "ﻨ" "ن"
+    sub "ﯞ" "ۋ"
+    sub "ﯟ" "ۋ"
+    sub "ﻱ" "ي"
+    sub "ﻲ" "ي"
+    sub "ﻳ" "ي"
+    sub "ﻴ" "ي"
+    sub "ﯼ" "ي"
+    sub "ﯽ" "ي"
+    sub "ﯾ" "ي"
+    sub "ﯿ" "ي"
+    sub "ﺀ" "ء"
+    sub "ﯤ" "ې"
+    sub "ﯥ" "ې"
+    sub "ﯦ" "ې"
+    sub "ﯧ" "ې"
+    sub "ﯨ" "ى"
+    sub "ﯩ" "ى"
+    sub "ﻯ" "ى"
+    sub "ﻰ" "ى"
+    sub "ﻭ" "و"
+    sub "ﻮ" "و"
+    sub "ﰃ" "ئى"
+    sub "ﰄ" "ئي"
+    sub "\u0640" ""
+  }
+
+  # 3. Note 1, u vowel, ĭ, hamza, and the positional readings of ي and ه.
+  # u: the PDF text layer prints the damma before the waw; logical order is
+  # waw + damma. Both orders are accepted.
+    # u, initial: PDF text layer order (damma, carrier, waw)
+    sub {
+      from "\u064fئو"
+      to "u"
+    }
+    # u: PDF text layer order (damma, waw)
+    sub {
+      from "\u064fو"
+      to "u"
+    }
+    # u: logical order (waw, damma)
+    sub {
+      from "و\u064f"
+      to "u"
+    }
+    # ĭ: kasra
+    sub {
+      from "\u0650"
+      to "ĭ"
+    }
+    # dotted circle placeholder in the ĭ cell
+    sub {
+      from "\u25cc"
+      to ""
+    }
+    # Note 1: word-initial ء not represented
+    sub {
+      from "ء"
+      to ""
+      before boundary
+    }
+    # medial/final ء
+    sub {
+      from "ء"
+      to "’"
+    }
+    # vowel ī after the carrier (initial ﰄ)
+    sub {
+      from "ي"
+      to "ī"
+      before "ئ"
+    }
+    # vowel ī after a consonant letter
+    sub {
+      from "ي"
+      to "ī"
+      before any("بپتجچحخدرزسشعغفقكگڭلمنهۋ")
+    }
+    # initial vowel ă after the carrier (ﺋﻪ)
+    sub {
+      from "ه"
+      to "ă"
+      before "ئ"
+    }
+    # word-final ه read as the vowel ă (homograph; see notes)
+    sub {
+      from "ه"
+      to "ă"
+      after boundary
+    }
+
+  # 4. Base letters.
+  parallel {
+    sub "ا" "a"
+    sub "ې" "e"
+    sub "ى" "i"
+    sub "ي" "y"
+    sub "و" "o"
+    sub "ه" "h"
+    sub "ئ" ""
+    sub "ء" "’"
+    sub "ب" "b"
+    sub "پ" "p"
+    sub "ت" "t"
+    sub "ج" "j"
+    sub "چ" "ch"
+    sub "ح" "ḥ"
+    sub "خ" "kh"
+    sub "د" "d"
+    sub "ر" "r"
+    sub "ز" "z"
+    sub "س" "s"
+    sub "ش" "sh"
+    sub "ع" "‘"
+    sub "غ" "gh"
+    sub "ف" "f"
+    sub "ق" "q"
+    sub "ك" "k"
+    sub "گ" "g"
+    sub "ڭ" "ng"
+    sub "ل" "l"
+    sub "م" "m"
+    sub "ن" "n"
+    sub "ۋ" "v"
+  }
+}}

@@ -7,6 +7,13 @@ system "hebr-latn" {
 # document positions; the two tables order he differently (Ladino before
 # bet/gimel/dalet, Judeo-Arabic after), so hebr_common_f is referenced on
 # either side of hebr_common_g.
+#
+# The Hebrew and Yiddish table (alalc-heb-Hebr-Latn-2011 and
+# alalc-yid-Hebr-Latn-2011) reuses the rulesets whose rows match its tables:
+# hebr_common_b, c, d, e, f, h, i and j in both maps; hebr_common_g in the
+# Yiddish map (bet reads b in Yiddish, v in Hebrew); hebr_common_k in the
+# Hebrew map (tav reads t in Hebrew, s in Yiddish). hebr_common_a is not
+# used by those maps: the Hebrew and Yiddish table has no geresh rows.
 
 ruleset hebr_common_a {
     # ALA-LC pe with geresh reads f in both the Ladino and the

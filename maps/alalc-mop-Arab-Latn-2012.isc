@@ -1,0 +1,1592 @@
+system "ALA-LC:mop-Arab:Latn:2012" {
+
+metadata {
+  authority_id alalc
+  id 2012
+  language iso-639-2:mop
+  source_script Arab
+  destination_script Latn
+  name "Romanization Table -- Moplah (in Arabic script) (2012)"
+  url https://www.loc.gov/catdir/cpso/romanization/moplah.pdf
+  creation_date 2012
+  confirmation_date 2012
+  description {    ALA-LC Romanization table for Moplah (Arabi-Malayalam) in Arabic
+    script (2012 version, earlier version 1997): consonants, aspirate
+    digraphs, vowels and diphthongs, the non-Malayalam consonants and
+    the rules of application with the printed examples.}
+
+  notes {
+    note "Moplah Romanization Table, 2012 version (PDF title 'Moplah (in Arabic script) romanization table 2012'; page 1 prints 'Earlier versions: 1997')."
+
+    note "Source, p. 1 Consonants (Initial/Medial/Final/Alone/Romanization): Gutturals k (kaf/keheh/swash-kaf forms, alone ک and ڪ), kh, g, gh, ṅ; Palatals c, ch, j, jh, ñ; Cerebrals ṭ, ṭh, ḍ, ḍh, ṇ; Dentals t, th, d, dh, n; Labials p, ph. p. 2: b, bh, m; Semivowels y, r (ڔ), l, v, r\u0331 (ر with underline), t\u035ft (ر\u0651, romanization tt with underline), ḷ (ض + dot below), ḻ (ژ, romanization l with underline); Sibilants ś (ش), ṣ (ش + dot below), s (س); Aspirate h (ه)."
+
+    note "Source, p. 3 Arabic Letters Representing Non-Malayalam Consonants: ث t\u035fhh (underline under th); ح ḥ; خ k\u035fh; ذ z\u0331; ز z; ص s\u0331; ض z\u0324; ط t\u0331; ظ ẓ; ع ‘ (ayn); غ g\u035fh; ف f; ق q; ة h (Initial and Medial shown as -)."
+
+    note "Source, p. 2 Vowels and Diphthongs (Initial only; see the p. 3 NOTE): a ا\u064e; ā آ or ا\u02c8; i ا\u0650; ī ا + yeh + vertical line below; u ا\u064f; ū او\u064f; ṛ ا + circumflex + ر + circumflex; e ا + breve; ē ا + breve + ے; ai ا + fatha + ي + circumflex; o (bitmap, alif with slanted mark); ō (bitmap, alif + waw with slanted mark); au ا + fatha + و + circumflex."
+
+    note "Source, p. 3 NOTE: 'Only the vowel forms that appear at the beginning of syllables are listed. The forms used for vowels following a consonant exclude ا (alif), except in the case of ā (آ or \u02c8ا). No distinction between the two is made in romanization.'"
+
+    note "Source, p. 3 rules 1-3: rule 1 jazm — the three signs (sukun \u25cc\u0652, \u25cc\u0311, \u25cc\u0302) indicate the absence of a vowel and are not represented (prākṛtam); rule 2 shaddah doubles the consonant or digraph (uṇṭākkappeṭṭat); rule 3 alif maqṣūrah ى used in place of \u02c8ا for the long vowel is romanized á (Mūsá موسى, ʻĪsá عيسى)."
+
+    note "Source, p. 4 rules 4-6: rule 4 ة in the construct state is romanized t (Tarjamat al-sirru al-jalīl ترجمة السر الجليل, Sūrat al-Fātiḥah سورة الفاتحة); rule 5 medial or final ء is romanized ʼ (Khulafāʼ خلفاء, ʻĀʼiśah عائشة, Z\u0324āʼah ضائة); rule 6 the Arabic article ال (also written ال with a small circle over the alif) is romanized al- (ʻalaihi al-salām عليه السلام)."
+
+    note "Map conventions and anomalies recorded, not silently corrected: (1) The o and ō vowel cells are embedded JPEG bitmaps; the map reads them as alif + U+0311 (inverted breve) and alif + waw + U+0311, the slanted mark shown; the exact Unicode combining mark of the source is not in the text layer. (2) The ī cell is printed ا + yeh (isolated form) + U+0329 combining vertical line below; the map accepts the printed FEF1 form and the base yeh. (3) The underlined romanizations (ث t\u035fhh, خ k\u035fh, ذ z\u0331, ص s\u0331, ط t\u0331, غ g\u035fh, ر r\u0331, ر\u0651 t\u035ft, ژ ḻ) are printed as vector rules in the PDF with no combining characters in the text layer; the map outputs U+0331 for single-letter underlines and U+035F between the letters of the underlined digraphs (t\u035fhh as t + U+035F + h + h; t\u035ft as t + U+035F + t). (4) The ṅ, ñ, ṭ, ṇ, ḷ, ṣ letters are printed with a small circle below/above the base letter; the PDF text layer encodes them as the base letter plus U+0323/U+0307 and a dotted-circle placeholder U+25CC (removed by the map). (5) The p. 1 k row mixes keheh (ﮐ ﮏ ک) and kaf (ﻜ) forms; the map reads ك, ک and ڪ as k. (6) Rule 3 (ى as á), rule 4 (ة as t in the construct state), and the supplied short vowels in the printed examples are lexical and not implemented mechanically; the map reads ى as á and ة as h by default. (7) The rule 5 examples عائشة and ضائة use the hamza seat on yeh (ئ) which the map reads as ʼ."
+
+  }
+}
+
+tests {
+  # Consonants (pp. 1-2): every row.
+   "ک" ->  "k"  # consonant row
+   "ﮎ" ->  "k"  # printed form
+   "ﮏ" ->  "k"  # printed form
+   "ﮐ" ->  "k"  # printed form
+   "ﮑ" ->  "k"  # printed form
+   "گ" ->  "g"  # consonant row
+   "ﮒ" ->  "g"  # printed form
+   "ﮓ" ->  "g"  # printed form
+   "ﮔ" ->  "g"  # printed form
+   "ﮕ" ->  "g"  # printed form
+   "چ" ->  "c"  # consonant row
+   "ﭺ" ->  "c"  # printed form
+   "ﭻ" ->  "c"  # printed form
+   "ﭼ" ->  "c"  # printed form
+   "ﭽ" ->  "c"  # printed form
+   "ج" ->  "j"  # consonant row
+   "ﺝ" ->  "j"  # printed form
+   "ﺞ" ->  "j"  # printed form
+   "ﺟ" ->  "j"  # printed form
+   "ﺠ" ->  "j"  # printed form
+   "ڊ" ->  "ṭ"  # consonant row
+   "ڗ" ->  "ḍ"  # consonant row
+   "ت" ->  "t"  # consonant row
+   "ﺕ" ->  "t"  # printed form
+   "ﺖ" ->  "t"  # printed form
+   "ﺗ" ->  "t"  # printed form
+   "ﺘ" ->  "t"  # printed form
+   "د" ->  "d"  # consonant row
+   "ﺩ" ->  "d"  # printed form
+   "ﺪ" ->  "d"  # printed form
+   "ن" ->  "n"  # consonant row
+   "ﻥ" ->  "n"  # printed form
+   "ﻦ" ->  "n"  # printed form
+   "ﻧ" ->  "n"  # printed form
+   "ﻨ" ->  "n"  # printed form
+   "پ" ->  "p"  # consonant row
+   "ﭖ" ->  "p"  # printed form
+   "ﭗ" ->  "p"  # printed form
+   "ﭘ" ->  "p"  # printed form
+   "ﭙ" ->  "p"  # printed form
+   "ب" ->  "b"  # consonant row
+   "ﺏ" ->  "b"  # printed form
+   "ﺐ" ->  "b"  # printed form
+   "ﺑ" ->  "b"  # printed form
+   "ﺒ" ->  "b"  # printed form
+   "م" ->  "m"  # consonant row
+   "ﻡ" ->  "m"  # printed form
+   "ﻢ" ->  "m"  # printed form
+   "ﻣ" ->  "m"  # printed form
+   "ﻤ" ->  "m"  # printed form
+   "ي" ->  "y"  # consonant row
+   "ﯼ" ->  "y"  # printed form
+   "ﯽ" ->  "y"  # printed form
+   "ﯾ" ->  "y"  # printed form
+   "ﯿ" ->  "y"  # printed form
+   "ﻱ" ->  "y"  # printed form
+   "ﻲ" ->  "y"  # printed form
+   "ﻳ" ->  "y"  # printed form
+   "ﻴ" ->  "y"  # printed form
+   "ل" ->  "l"  # consonant row
+   "ﻝ" ->  "l"  # printed form
+   "ﻞ" ->  "l"  # printed form
+   "ﻟ" ->  "l"  # printed form
+   "ﻠ" ->  "l"  # printed form
+   "و" ->  "v"  # consonant row
+   "ﺅ" ->  "v"  # printed form
+   "ﺆ" ->  "v"  # printed form
+   "ﻭ" ->  "v"  # printed form
+   "ﻮ" ->  "v"  # printed form
+   "ر" ->  "r\u0331"  # consonant row
+   "ﱜ" ->  "r\u0331"  # printed form
+   "ﺭ" ->  "r\u0331"  # printed form
+   "ﺮ" ->  "r\u0331"  # printed form
+   "ژ" ->  "l\u0331"  # consonant row
+   "ﮊ" ->  "l\u0331"  # printed form
+   "ﮋ" ->  "l\u0331"  # printed form
+   "س" ->  "s"  # consonant row
+   "ﺱ" ->  "s"  # printed form
+   "ﺲ" ->  "s"  # printed form
+   "ﺳ" ->  "s"  # printed form
+   "ﺴ" ->  "s"  # printed form
+   "ش" ->  "ś"  # consonant row
+   "ﺵ" ->  "ś"  # printed form
+   "ﺶ" ->  "ś"  # printed form
+   "ﺷ" ->  "ś"  # printed form
+   "ﺸ" ->  "ś"  # printed form
+   "ه" ->  "h"  # consonant row
+   "ﳙ" ->  "h"  # printed form
+   "ﻩ" ->  "h"  # printed form
+   "ﻪ" ->  "h"  # printed form
+   "ﻫ" ->  "h"  # printed form
+   "ﻬ" ->  "h"  # printed form
+   "ڪ" ->  "k"  # k row alternate alone form
+   "ك" ->  "k"  # k row kaf form
+   "ک" ->  "k"  # k row keheh form
+   "غ\u0323" ->  "ṅ"  # ṅ row (ghain + dot below)
+   "غ\u0323\u25cc" ->  "ṅ"  # ṅ row as printed (with dotted circle)
+   "چ\u0307" ->  "ñ"  # ñ row (cheh + dot above)
+   "د\u0323" ->  "ṭ"  # ṭ row medial/final (dal + dot below)
+   "ن\u0323" ->  "ṇ"  # ṇ row (noon + dot below)
+   "ض\u0323" ->  "ḷ"  # ḷ row (dad + dot below)
+   "ش\u0323" ->  "ṣ"  # ṣ row (sheen + dot below)
+   "ڔ" ->  "r"  # first r row (reh with small v)
+   "ر" ->  "r\u0331"  # second r row (reh with underline)
+   "ر\u0651" ->  "t\u035ft"  # tt row (reh with shaddah)
+   "ڗـ" ->  "ḍ"  # ḍ row medial/final (with tatweel)
+   "ڔـ" ->  "r"  # r row medial/final (with tatweel)
+  
+  # Digraphs (aspirates, pp. 1-2).
+   "كه" ->  "k\u035fh"  # digraph
+   "گه" ->  "g\u035fh"  # digraph
+   "چه" ->  "ch"  # digraph
+   "جه" ->  "jh"  # digraph
+   "ڊه" ->  "ṭh"  # digraph
+   "د\u0323ه" ->  "ṭh"  # digraph
+   "ڗه" ->  "ḍh"  # digraph
+   "ته" ->  "th"  # digraph
+   "ده" ->  "dh"  # digraph
+   "په" ->  "ph"  # digraph
+   "به" ->  "bh"  # digraph
+   "ﻛﻬ" ->  "k\u035fh"  # digraph as printed
+   "ﮔﻬ" ->  "g\u035fh"  # digraph as printed
+   "ﭼﻬ" ->  "ch"  # digraph as printed
+   "ﺟﻬ" ->  "jh"  # digraph as printed
+   "ڊﻫ" ->  "ṭh"  # digraph as printed
+   "ڗﻫ" ->  "ḍh"  # digraph as printed
+   "ﺗﻬ" ->  "th"  # digraph as printed
+   "ﺩﻫ" ->  "dh"  # digraph as printed
+   "ﭘﻬ" ->  "ph"  # digraph as printed
+   "ﺑﻬ" ->  "bh"  # digraph as printed
+  
+  # Arabic letters representing non-Malayalam consonants (p. 3).
+   "ث" ->  "t\u035fhh"  # p. 3 row
+   "ح" ->  "ḥ"  # p. 3 row
+   "خ" ->  "k\u035fh"  # p. 3 row
+   "ذ" ->  "z\u0331"  # p. 3 row
+   "ز" ->  "z"  # p. 3 row
+   "ص" ->  "s\u0331"  # p. 3 row
+   "ض" ->  "z\u0324"  # p. 3 row
+   "ط" ->  "t\u0331"  # p. 3 row
+   "ظ" ->  "ẓ"  # p. 3 row
+   "ع" ->  "‘"  # p. 3 row
+   "غ" ->  "g\u035fh"  # p. 3 row
+   "ف" ->  "f"  # p. 3 row
+   "ق" ->  "q"  # p. 3 row
+   "ة" ->  "h"  # p. 3 row
+   "ة" ->  "h"  # p. 3 h row (Initial/Medial shown as -)
+  
+  # Vowels and diphthongs (p. 2, Initial forms).
+   "ا\u064e" ->  "a"  # a
+   "ب\u064e" ->  "ba"  # a after consonant
+   "آ" ->  "ā"  # ā (alif maddah)
+   "ا\u02c8" ->  "ā"  # ā (alif with the ˈ sign)
+   "\u02c8ا" ->  "ā"  # ā (ˈ before alif in visual order)
+   "با" ->  "bā"  # ā after consonant (alif kept)
+   "ا\u0650" ->  "i"  # i
+   "ب\u0650" ->  "bi"  # i after consonant
+   "اﻱ\u0329" ->  "ī"  # ī as printed (alif + yeh with vertical line below)
+   "اي\u0329" ->  "ī"  # ī
+   "ي\u0329" ->  "ī"  # ī after consonant
+   "ا\u064f" ->  "u"  # u
+   "ب\u064f" ->  "bu"  # u after consonant
+   "او\u064f" ->  "ū"  # ū as printed
+   "و\u064f" ->  "ū"  # ū after consonant
+   "ا\u0302ر\u0302" ->  "ṛ"  # ṛ
+   "ا\u0306" ->  "e"  # e
+   "ا\u0306ے" ->  "ē"  # ē
+   "ا\u064eي\u0302" ->  "ai"  # ai
+   "ا\u064eو\u0302" ->  "au"  # au
+   "ا\u0311" ->  "o"  # o (bitmap cell; read as alif + inverted breve)
+   "او\u0311" ->  "ō"  # ō (bitmap cell; read as alif + waw + inverted breve)
+  
+  # Rules of application (pp. 3-4).
+   "پراكرتم" ->  "pr\u0331ākr\u0331tm"  # rule 1: jazm not represented; source prints prākṛtam (ṟ for ر, supplied vowels)
+   "ب\u064eك\u0651" ->  "bakk"  # rule 2: shaddah doubles ك
+   "په\u0651" ->  "phph"  # rule 2: shaddah doubles the digraph ph
+   "به\u0651\u064e" ->  "bhbha"  # rule 2: shaddah doubles the digraph bh with fatha
+   "مو\u064fسى" ->  "mūsá"  # rule 3: alif maqsurah = á (Mūsá; source prints the damma on the waw and a superscript alef)
+   "عيسى" ->  "‘ysá"  # rule 3: source prints ʻĪsá (yeh after ʿ read as y; ī not implemented)
+   "عليه السلام" ->  "‘lyh al-slām"  # rule 6: article al- (source ʻalaihi al-salām)
+   "خلفاء" ->  "k\u035fhlfāʼ"  # rule 5: final hamzah = ʼ (source Khulafāʼ; خ = k͟h)
+   "عائشة" ->  "‘āʼśh"  # rule 5: medial hamzah on yeh = ʼ (source ʻĀʼiśah; final a supplied)
+   "ضائة" ->  "z\u0324āʼh"  # rule 5: medial hamzah on yeh = ʼ (Z̤āʼah)
+}
+
+stage main {
+  # Normalize the Arabic presentation forms printed in the table.
+  parallel {
+    sub "ـ" ""
+    sub "ﭐ" "ٱ"
+    sub "ﭑ" "ٱ"
+    sub "ﭒ" "ٻ"
+    sub "ﭓ" "ٻ"
+    sub "ﭔ" "ٻ"
+    sub "ﭕ" "ٻ"
+    sub "ﭖ" "پ"
+    sub "ﭗ" "پ"
+    sub "ﭘ" "پ"
+    sub "ﭙ" "پ"
+    sub "ﭚ" "ڀ"
+    sub "ﭛ" "ڀ"
+    sub "ﭜ" "ڀ"
+    sub "ﭝ" "ڀ"
+    sub "ﭞ" "ٺ"
+    sub "ﭟ" "ٺ"
+    sub "ﭠ" "ٺ"
+    sub "ﭡ" "ٺ"
+    sub "ﭢ" "ٿ"
+    sub "ﭣ" "ٿ"
+    sub "ﭤ" "ٿ"
+    sub "ﭥ" "ٿ"
+    sub "ﭦ" "ٹ"
+    sub "ﭧ" "ٹ"
+    sub "ﭨ" "ٹ"
+    sub "ﭩ" "ٹ"
+    sub "ﭪ" "ڤ"
+    sub "ﭫ" "ڤ"
+    sub "ﭬ" "ڤ"
+    sub "ﭭ" "ڤ"
+    sub "ﭮ" "ڦ"
+    sub "ﭯ" "ڦ"
+    sub "ﭰ" "ڦ"
+    sub "ﭱ" "ڦ"
+    sub "ﭲ" "ڄ"
+    sub "ﭳ" "ڄ"
+    sub "ﭴ" "ڄ"
+    sub "ﭵ" "ڄ"
+    sub "ﭶ" "ڃ"
+    sub "ﭷ" "ڃ"
+    sub "ﭸ" "ڃ"
+    sub "ﭹ" "ڃ"
+    sub "ﭺ" "چ"
+    sub "ﭻ" "چ"
+    sub "ﭼ" "چ"
+    sub "ﭽ" "چ"
+    sub "ﭾ" "ڇ"
+    sub "ﭿ" "ڇ"
+    sub "ﮀ" "ڇ"
+    sub "ﮁ" "ڇ"
+    sub "ﮂ" "ڍ"
+    sub "ﮃ" "ڍ"
+    sub "ﮄ" "ڌ"
+    sub "ﮅ" "ڌ"
+    sub "ﮆ" "ڎ"
+    sub "ﮇ" "ڎ"
+    sub "ﮈ" "ڈ"
+    sub "ﮉ" "ڈ"
+    sub "ﮊ" "ژ"
+    sub "ﮋ" "ژ"
+    sub "ﮌ" "ڑ"
+    sub "ﮍ" "ڑ"
+    sub "ﮎ" "ک"
+    sub "ﮏ" "ک"
+    sub "ﮐ" "ک"
+    sub "ﮑ" "ک"
+    sub "ﮒ" "گ"
+    sub "ﮓ" "گ"
+    sub "ﮔ" "گ"
+    sub "ﮕ" "گ"
+    sub "ﮖ" "ڳ"
+    sub "ﮗ" "ڳ"
+    sub "ﮘ" "ڳ"
+    sub "ﮙ" "ڳ"
+    sub "ﮚ" "ڱ"
+    sub "ﮛ" "ڱ"
+    sub "ﮜ" "ڱ"
+    sub "ﮝ" "ڱ"
+    sub "ﮞ" "ں"
+    sub "ﮟ" "ں"
+    sub "ﮠ" "ڻ"
+    sub "ﮡ" "ڻ"
+    sub "ﮢ" "ڻ"
+    sub "ﮣ" "ڻ"
+    sub "ﮤ" "ە"
+    sub "ﮥ" "ە"
+    sub "ﮦ" "ہ"
+    sub "ﮧ" "ہ"
+    sub "ﮨ" "ہ"
+    sub "ﮩ" "ہ"
+    sub "ﮪ" "ھ"
+    sub "ﮫ" "ھ"
+    sub "ﮬ" "ھ"
+    sub "ﮭ" "ھ"
+    sub "ﮮ" "ے"
+    sub "ﮯ" "ے"
+    sub "ﮰ" "ے"
+    sub "ﮱ" "ے"
+    sub "ﯓ" "ڭ"
+    sub "ﯔ" "ڭ"
+    sub "ﯕ" "ڭ"
+    sub "ﯖ" "ڭ"
+    sub "ﯗ" "ۇ"
+    sub "ﯘ" "ۇ"
+    sub "ﯙ" "ۆ"
+    sub "ﯚ" "ۆ"
+    sub "ﯛ" "ۈ"
+    sub "ﯜ" "ۈ"
+    sub "ﯞ" "ۋ"
+    sub "ﯟ" "ۋ"
+    sub "ﯠ" "ۅ"
+    sub "ﯡ" "ۅ"
+    sub "ﯢ" "ۉ"
+    sub "ﯣ" "ۉ"
+    sub "ﯤ" "ې"
+    sub "ﯥ" "ې"
+    sub "ﯦ" "ې"
+    sub "ﯧ" "ې"
+    sub "ﯨ" "ى"
+    sub "ﯩ" "ى"
+    sub "ﯼ" "ي"
+    sub "ﯽ" "ي"
+    sub "ﯾ" "ي"
+    sub "ﯿ" "ي"
+    sub "ﱛ" "ذ"
+    sub "ﱜ" "ر"
+    sub "ﱝ" "ى"
+    sub "ﱞ" " "
+    sub "ﱟ" " "
+    sub "ﱠ" " "
+    sub "ﱡ" " "
+    sub "ﱢ" " "
+    sub "ﱣ" " "
+    sub "ﲐ" "ى"
+    sub "ﳙ" "ه"
+    sub "ﳲ" "ـ"
+    sub "ﳳ" "ـ"
+    sub "ﳴ" "ـ"
+    sub "ﴼ" "ا"
+    sub "ﴽ" "ا"
+    sub "︐" ","
+    sub "︑" "、"
+    sub "︒" "。"
+    sub "︓" ":"
+    sub "︔" ";"
+    sub "︕" "!"
+    sub "︖" "?"
+    sub "︗" "〖"
+    sub "︘" "〗"
+    sub "︱" "—"
+    sub "︲" "–"
+    sub "︳" "_"
+    sub "︴" "_"
+    sub "︵" "("
+    sub "︶" ")"
+    sub "︷" "{"
+    sub "︸" "}"
+    sub "︹" "〔"
+    sub "︺" "〕"
+    sub "︻" "【"
+    sub "︼" "】"
+    sub "︽" "《"
+    sub "︾" "》"
+    sub "︿" "〈"
+    sub "﹀" "〉"
+    sub "﹁" "「"
+    sub "﹂" "」"
+    sub "﹃" "『"
+    sub "﹄" "』"
+    sub "﹇" "["
+    sub "﹈" "]"
+    sub "﹍" "_"
+    sub "﹎" "_"
+    sub "﹏" "_"
+    sub "﹐" ","
+    sub "﹑" "、"
+    sub "﹒" "."
+    sub "﹔" ";"
+    sub "﹕" ":"
+    sub "﹖" "?"
+    sub "﹗" "!"
+    sub "﹘" "—"
+    sub "﹙" "("
+    sub "﹚" ")"
+    sub "﹛" "{"
+    sub "﹜" "}"
+    sub "﹝" "〔"
+    sub "﹞" "〕"
+    sub "﹟" "#"
+    sub "﹠" "&"
+    sub "﹡" "*"
+    sub "﹢" "+"
+    sub "﹣" "-"
+    sub "﹤" "<"
+    sub "﹥" ">"
+    sub "﹦" "="
+    sub "﹨" "\\"
+    sub "﹩" "$"
+    sub "﹪" "%"
+    sub "﹫" "@"
+    sub "ﹰ" " "
+    sub "ﹱ" "ـ"
+    sub "ﹲ" " "
+    sub "ﹴ" " "
+    sub "ﹶ" " "
+    sub "ﹷ" "ـ"
+    sub "ﹸ" " "
+    sub "ﹹ" "ـ"
+    sub "ﹺ" " "
+    sub "ﹻ" "ـ"
+    sub "ﹼ" " "
+    sub "ﹽ" "ـ"
+    sub "ﹾ" " "
+    sub "ﹿ" "ـ"
+    sub "ﺀ" "ء"
+    sub "ﺁ" "ا"
+    sub "ﺂ" "ا"
+    sub "ﺃ" "ا"
+    sub "ﺄ" "ا"
+    sub "ﺅ" "و"
+    sub "ﺆ" "و"
+    sub "ﺇ" "ا"
+    sub "ﺈ" "ا"
+    sub "ﺉ" "ئ"
+    sub "ﺊ" "ئ"
+    sub "ﺋ" "ئ"
+    sub "ﺌ" "ئ"
+    sub "ﺍ" "ا"
+    sub "ﺎ" "ا"
+    sub "ﺏ" "ب"
+    sub "ﺐ" "ب"
+    sub "ﺑ" "ب"
+    sub "ﺒ" "ب"
+    sub "ﺓ" "ة"
+    sub "ﺔ" "ة"
+    sub "ﺕ" "ت"
+    sub "ﺖ" "ت"
+    sub "ﺗ" "ت"
+    sub "ﺘ" "ت"
+    sub "ﺙ" "ث"
+    sub "ﺚ" "ث"
+    sub "ﺛ" "ث"
+    sub "ﺜ" "ث"
+    sub "ﺝ" "ج"
+    sub "ﺞ" "ج"
+    sub "ﺟ" "ج"
+    sub "ﺠ" "ج"
+    sub "ﺡ" "ح"
+    sub "ﺢ" "ح"
+    sub "ﺣ" "ح"
+    sub "ﺤ" "ح"
+    sub "ﺥ" "خ"
+    sub "ﺦ" "خ"
+    sub "ﺧ" "خ"
+    sub "ﺨ" "خ"
+    sub "ﺩ" "د"
+    sub "ﺪ" "د"
+    sub "ﺫ" "ذ"
+    sub "ﺬ" "ذ"
+    sub "ﺭ" "ر"
+    sub "ﺮ" "ر"
+    sub "ﺯ" "ز"
+    sub "ﺰ" "ز"
+    sub "ﺱ" "س"
+    sub "ﺲ" "س"
+    sub "ﺳ" "س"
+    sub "ﺴ" "س"
+    sub "ﺵ" "ش"
+    sub "ﺶ" "ش"
+    sub "ﺷ" "ش"
+    sub "ﺸ" "ش"
+    sub "ﺹ" "ص"
+    sub "ﺺ" "ص"
+    sub "ﺻ" "ص"
+    sub "ﺼ" "ص"
+    sub "ﺽ" "ض"
+    sub "ﺾ" "ض"
+    sub "ﺿ" "ض"
+    sub "ﻀ" "ض"
+    sub "ﻁ" "ط"
+    sub "ﻂ" "ط"
+    sub "ﻃ" "ط"
+    sub "ﻄ" "ط"
+    sub "ﻅ" "ظ"
+    sub "ﻆ" "ظ"
+    sub "ﻇ" "ظ"
+    sub "ﻈ" "ظ"
+    sub "ﻉ" "ع"
+    sub "ﻊ" "ع"
+    sub "ﻋ" "ع"
+    sub "ﻌ" "ع"
+    sub "ﻍ" "غ"
+    sub "ﻎ" "غ"
+    sub "ﻏ" "غ"
+    sub "ﻐ" "غ"
+    sub "ﻑ" "ف"
+    sub "ﻒ" "ف"
+    sub "ﻓ" "ف"
+    sub "ﻔ" "ف"
+    sub "ﻕ" "ق"
+    sub "ﻖ" "ق"
+    sub "ﻗ" "ق"
+    sub "ﻘ" "ق"
+    sub "ﻙ" "ك"
+    sub "ﻚ" "ك"
+    sub "ﻛ" "ك"
+    sub "ﻜ" "ك"
+    sub "ﻝ" "ل"
+    sub "ﻞ" "ل"
+    sub "ﻟ" "ل"
+    sub "ﻠ" "ل"
+    sub "ﻡ" "م"
+    sub "ﻢ" "م"
+    sub "ﻣ" "م"
+    sub "ﻤ" "م"
+    sub "ﻥ" "ن"
+    sub "ﻦ" "ن"
+    sub "ﻧ" "ن"
+    sub "ﻨ" "ن"
+    sub "ﻩ" "ه"
+    sub "ﻪ" "ه"
+    sub "ﻫ" "ه"
+    sub "ﻬ" "ه"
+    sub "ﻭ" "و"
+    sub "ﻮ" "و"
+    sub "ﻯ" "ى"
+    sub "ﻰ" "ى"
+    sub "ﻱ" "ي"
+    sub "ﻲ" "ي"
+    sub "ﻳ" "ي"
+    sub "ﻴ" "ي"
+  }
+
+  # Rule 6: the Arabic article (ال, also written with a small circle over the
+  # alif) is romanized al- (no assimilation).
+    # al-
+    sub {
+      from boundary + "ال"
+      to "al-"
+    }
+    # al- with waslah
+    sub {
+      from boundary + "ٱل"
+      to "al-"
+    }
+    # waslah alif
+    sub {
+      from "ٱ"
+      to "ا"
+    }
+    # rule 5 names medial/final; word-initial hamzah dropped
+    sub {
+      from "ء"
+      to ""
+      before boundary
+    }
+
+  # Vowels and diphthongs (p. 2): the printed Initial forms use the alif
+  # carrier; after a consonant the carrier is absent (except ā).
+    sub {
+      from "ا\u064eي\u0302"
+      to "ai"
+    }
+    sub {
+      from "ا\u064eو\u0302"
+      to "au"
+    }
+    sub {
+      from "ا\u0302ر\u0302"
+      to "ṛ"
+    }
+    sub {
+      from "ا\u0306ے"
+      to "ē"
+    }
+    sub {
+      from "ا\u0306"
+      to "e"
+    }
+    sub {
+      from "او\u0311"
+      to "ō"
+    }
+    sub {
+      from "ا\u0311"
+      to "o"
+    }
+    sub {
+      from "ا\u064e"
+      to "a"
+    }
+    sub {
+      from "ا\u0650"
+      to "i"
+    }
+    sub {
+      from "ا\u064f"
+      to "u"
+    }
+    sub {
+      from "اي\u0329"
+      to "ī"
+    }
+    sub {
+      from "اﻱ\u0329"
+      to "ī"
+    }
+    sub {
+      from "ي\u0329"
+      to "ī"
+    }
+    sub {
+      from "او\u064f"
+      to "ū"
+    }
+    sub {
+      from "و\u064f"
+      to "ū"
+    }
+    sub {
+      from "ا\u02c8"
+      to "ā"
+    }
+    sub {
+      from "\u02c8ا"
+      to "ā"
+    }
+    sub {
+      from "ا\u0306ے"
+      to "ē"
+    }
+
+  # Rule 2: shaddah doubles the consonant or digraph.
+    sub {
+      from "كه\u064e\u0651"
+      to "k\u035fhk\u035fha"
+    }
+    sub {
+      from "كه\u0650\u0651"
+      to "k\u035fhk\u035fhi"
+    }
+    sub {
+      from "كه\u064f\u0651"
+      to "k\u035fhk\u035fhu"
+    }
+    sub {
+      from "كه\u0651"
+      to "k\u035fhk\u035fh"
+    }
+    sub {
+      from "که\u064e\u0651"
+      to "k\u035fhk\u035fha"
+    }
+    sub {
+      from "که\u0650\u0651"
+      to "k\u035fhk\u035fhi"
+    }
+    sub {
+      from "که\u064f\u0651"
+      to "k\u035fhk\u035fhu"
+    }
+    sub {
+      from "که\u0651"
+      to "k\u035fhk\u035fh"
+    }
+    sub {
+      from "ڪه\u064e\u0651"
+      to "k\u035fhk\u035fha"
+    }
+    sub {
+      from "ڪه\u0650\u0651"
+      to "k\u035fhk\u035fhi"
+    }
+    sub {
+      from "ڪه\u064f\u0651"
+      to "k\u035fhk\u035fhu"
+    }
+    sub {
+      from "ڪه\u0651"
+      to "k\u035fhk\u035fh"
+    }
+    sub {
+      from "گه\u064e\u0651"
+      to "g\u035fhg\u035fha"
+    }
+    sub {
+      from "گه\u0650\u0651"
+      to "g\u035fhg\u035fhi"
+    }
+    sub {
+      from "گه\u064f\u0651"
+      to "g\u035fhg\u035fhu"
+    }
+    sub {
+      from "گه\u0651"
+      to "g\u035fhg\u035fh"
+    }
+    sub {
+      from "چه\u064e\u0651"
+      to "chcha"
+    }
+    sub {
+      from "چه\u0650\u0651"
+      to "chchi"
+    }
+    sub {
+      from "چه\u064f\u0651"
+      to "chchu"
+    }
+    sub {
+      from "چه\u0651"
+      to "chch"
+    }
+    sub {
+      from "جه\u064e\u0651"
+      to "jhjha"
+    }
+    sub {
+      from "جه\u0650\u0651"
+      to "jhjhi"
+    }
+    sub {
+      from "جه\u064f\u0651"
+      to "jhjhu"
+    }
+    sub {
+      from "جه\u0651"
+      to "jhjh"
+    }
+    sub {
+      from "ڊه\u064e\u0651"
+      to "ṭhṭha"
+    }
+    sub {
+      from "ڊه\u0650\u0651"
+      to "ṭhṭhi"
+    }
+    sub {
+      from "ڊه\u064f\u0651"
+      to "ṭhṭhu"
+    }
+    sub {
+      from "ڊه\u0651"
+      to "ṭhṭh"
+    }
+    sub {
+      from "د\u0323ه\u064e\u0651"
+      to "ṭhṭha"
+    }
+    sub {
+      from "د\u0323ه\u0650\u0651"
+      to "ṭhṭhi"
+    }
+    sub {
+      from "د\u0323ه\u064f\u0651"
+      to "ṭhṭhu"
+    }
+    sub {
+      from "د\u0323ه\u0651"
+      to "ṭhṭh"
+    }
+    sub {
+      from "ڗه\u064e\u0651"
+      to "ḍhḍha"
+    }
+    sub {
+      from "ڗه\u0650\u0651"
+      to "ḍhḍhi"
+    }
+    sub {
+      from "ڗه\u064f\u0651"
+      to "ḍhḍhu"
+    }
+    sub {
+      from "ڗه\u0651"
+      to "ḍhḍh"
+    }
+    sub {
+      from "ته\u064e\u0651"
+      to "ththa"
+    }
+    sub {
+      from "ته\u0650\u0651"
+      to "ththi"
+    }
+    sub {
+      from "ته\u064f\u0651"
+      to "ththu"
+    }
+    sub {
+      from "ته\u0651"
+      to "thth"
+    }
+    sub {
+      from "ده\u064e\u0651"
+      to "dhdha"
+    }
+    sub {
+      from "ده\u0650\u0651"
+      to "dhdhi"
+    }
+    sub {
+      from "ده\u064f\u0651"
+      to "dhdhu"
+    }
+    sub {
+      from "ده\u0651"
+      to "dhdh"
+    }
+    sub {
+      from "په\u064e\u0651"
+      to "phpha"
+    }
+    sub {
+      from "په\u0650\u0651"
+      to "phphi"
+    }
+    sub {
+      from "په\u064f\u0651"
+      to "phphu"
+    }
+    sub {
+      from "په\u0651"
+      to "phph"
+    }
+    sub {
+      from "به\u064e\u0651"
+      to "bhbha"
+    }
+    sub {
+      from "به\u0650\u0651"
+      to "bhbhi"
+    }
+    sub {
+      from "به\u064f\u0651"
+      to "bhbhu"
+    }
+    sub {
+      from "به\u0651"
+      to "bhbh"
+    }
+    sub {
+      from "ک\u064e\u0651"
+      to "kka"
+    }
+    sub {
+      from "ک\u0650\u0651"
+      to "kki"
+    }
+    sub {
+      from "ک\u064f\u0651"
+      to "kku"
+    }
+    sub {
+      from "ک\u0651"
+      to "kk"
+    }
+    sub {
+      from "ك\u064e\u0651"
+      to "kka"
+    }
+    sub {
+      from "ك\u0650\u0651"
+      to "kki"
+    }
+    sub {
+      from "ك\u064f\u0651"
+      to "kku"
+    }
+    sub {
+      from "ك\u0651"
+      to "kk"
+    }
+    sub {
+      from "ڪ\u064e\u0651"
+      to "kka"
+    }
+    sub {
+      from "ڪ\u0650\u0651"
+      to "kki"
+    }
+    sub {
+      from "ڪ\u064f\u0651"
+      to "kku"
+    }
+    sub {
+      from "ڪ\u0651"
+      to "kk"
+    }
+    sub {
+      from "گ\u064e\u0651"
+      to "gga"
+    }
+    sub {
+      from "گ\u0650\u0651"
+      to "ggi"
+    }
+    sub {
+      from "گ\u064f\u0651"
+      to "ggu"
+    }
+    sub {
+      from "گ\u0651"
+      to "gg"
+    }
+    sub {
+      from "چ\u064e\u0651"
+      to "cca"
+    }
+    sub {
+      from "چ\u0650\u0651"
+      to "cci"
+    }
+    sub {
+      from "چ\u064f\u0651"
+      to "ccu"
+    }
+    sub {
+      from "چ\u0651"
+      to "cc"
+    }
+    sub {
+      from "ج\u064e\u0651"
+      to "jja"
+    }
+    sub {
+      from "ج\u0650\u0651"
+      to "jji"
+    }
+    sub {
+      from "ج\u064f\u0651"
+      to "jju"
+    }
+    sub {
+      from "ج\u0651"
+      to "jj"
+    }
+    sub {
+      from "ڊ\u064e\u0651"
+      to "ṭṭa"
+    }
+    sub {
+      from "ڊ\u0650\u0651"
+      to "ṭṭi"
+    }
+    sub {
+      from "ڊ\u064f\u0651"
+      to "ṭṭu"
+    }
+    sub {
+      from "ڊ\u0651"
+      to "ṭṭ"
+    }
+    sub {
+      from "ڗ\u064e\u0651"
+      to "ḍḍa"
+    }
+    sub {
+      from "ڗ\u0650\u0651"
+      to "ḍḍi"
+    }
+    sub {
+      from "ڗ\u064f\u0651"
+      to "ḍḍu"
+    }
+    sub {
+      from "ڗ\u0651"
+      to "ḍḍ"
+    }
+    sub {
+      from "ت\u064e\u0651"
+      to "tta"
+    }
+    sub {
+      from "ت\u0650\u0651"
+      to "tti"
+    }
+    sub {
+      from "ت\u064f\u0651"
+      to "ttu"
+    }
+    sub {
+      from "ت\u0651"
+      to "tt"
+    }
+    sub {
+      from "د\u064e\u0651"
+      to "dda"
+    }
+    sub {
+      from "د\u0650\u0651"
+      to "ddi"
+    }
+    sub {
+      from "د\u064f\u0651"
+      to "ddu"
+    }
+    sub {
+      from "د\u0651"
+      to "dd"
+    }
+    sub {
+      from "ن\u064e\u0651"
+      to "nna"
+    }
+    sub {
+      from "ن\u0650\u0651"
+      to "nni"
+    }
+    sub {
+      from "ن\u064f\u0651"
+      to "nnu"
+    }
+    sub {
+      from "ن\u0651"
+      to "nn"
+    }
+    sub {
+      from "پ\u064e\u0651"
+      to "ppa"
+    }
+    sub {
+      from "پ\u0650\u0651"
+      to "ppi"
+    }
+    sub {
+      from "پ\u064f\u0651"
+      to "ppu"
+    }
+    sub {
+      from "پ\u0651"
+      to "pp"
+    }
+    sub {
+      from "ب\u064e\u0651"
+      to "bba"
+    }
+    sub {
+      from "ب\u0650\u0651"
+      to "bbi"
+    }
+    sub {
+      from "ب\u064f\u0651"
+      to "bbu"
+    }
+    sub {
+      from "ب\u0651"
+      to "bb"
+    }
+    sub {
+      from "م\u064e\u0651"
+      to "mma"
+    }
+    sub {
+      from "م\u0650\u0651"
+      to "mmi"
+    }
+    sub {
+      from "م\u064f\u0651"
+      to "mmu"
+    }
+    sub {
+      from "م\u0651"
+      to "mm"
+    }
+    sub {
+      from "ي\u064e\u0651"
+      to "yya"
+    }
+    sub {
+      from "ي\u0650\u0651"
+      to "yyi"
+    }
+    sub {
+      from "ي\u064f\u0651"
+      to "yyu"
+    }
+    sub {
+      from "ي\u0651"
+      to "yy"
+    }
+    sub {
+      from "ل\u064e\u0651"
+      to "lla"
+    }
+    sub {
+      from "ل\u0650\u0651"
+      to "lli"
+    }
+    sub {
+      from "ل\u064f\u0651"
+      to "llu"
+    }
+    sub {
+      from "ل\u0651"
+      to "ll"
+    }
+    sub {
+      from "و\u064e\u0651"
+      to "vva"
+    }
+    sub {
+      from "و\u0650\u0651"
+      to "vvi"
+    }
+    sub {
+      from "و\u064f\u0651"
+      to "vvu"
+    }
+    sub {
+      from "و\u0651"
+      to "vv"
+    }
+    sub {
+      from "ژ\u064e\u0651"
+      to "l\u0331l\u0331a"
+    }
+    sub {
+      from "ژ\u0650\u0651"
+      to "l\u0331l\u0331i"
+    }
+    sub {
+      from "ژ\u064f\u0651"
+      to "l\u0331l\u0331u"
+    }
+    sub {
+      from "ژ\u0651"
+      to "l\u0331l\u0331"
+    }
+    sub {
+      from "س\u064e\u0651"
+      to "ssa"
+    }
+    sub {
+      from "س\u0650\u0651"
+      to "ssi"
+    }
+    sub {
+      from "س\u064f\u0651"
+      to "ssu"
+    }
+    sub {
+      from "س\u0651"
+      to "ss"
+    }
+    sub {
+      from "ش\u064e\u0651"
+      to "śśa"
+    }
+    sub {
+      from "ش\u0650\u0651"
+      to "śśi"
+    }
+    sub {
+      from "ش\u064f\u0651"
+      to "śśu"
+    }
+    sub {
+      from "ش\u0651"
+      to "śś"
+    }
+    sub {
+      from "ه\u064e\u0651"
+      to "hha"
+    }
+    sub {
+      from "ه\u0650\u0651"
+      to "hhi"
+    }
+    sub {
+      from "ه\u064f\u0651"
+      to "hhu"
+    }
+    sub {
+      from "ه\u0651"
+      to "hh"
+    }
+    sub {
+      from "ث\u064e\u0651"
+      to "t\u035fhht\u035fhha"
+    }
+    sub {
+      from "ث\u0650\u0651"
+      to "t\u035fhht\u035fhhi"
+    }
+    sub {
+      from "ث\u064f\u0651"
+      to "t\u035fhht\u035fhhu"
+    }
+    sub {
+      from "ث\u0651"
+      to "t\u035fhht\u035fhh"
+    }
+    sub {
+      from "ح\u064e\u0651"
+      to "ḥḥa"
+    }
+    sub {
+      from "ح\u0650\u0651"
+      to "ḥḥi"
+    }
+    sub {
+      from "ح\u064f\u0651"
+      to "ḥḥu"
+    }
+    sub {
+      from "ح\u0651"
+      to "ḥḥ"
+    }
+    sub {
+      from "خ\u064e\u0651"
+      to "k\u035fhk\u035fha"
+    }
+    sub {
+      from "خ\u0650\u0651"
+      to "k\u035fhk\u035fhi"
+    }
+    sub {
+      from "خ\u064f\u0651"
+      to "k\u035fhk\u035fhu"
+    }
+    sub {
+      from "خ\u0651"
+      to "k\u035fhk\u035fh"
+    }
+    sub {
+      from "ذ\u064e\u0651"
+      to "z\u0331z\u0331a"
+    }
+    sub {
+      from "ذ\u0650\u0651"
+      to "z\u0331z\u0331i"
+    }
+    sub {
+      from "ذ\u064f\u0651"
+      to "z\u0331z\u0331u"
+    }
+    sub {
+      from "ذ\u0651"
+      to "z\u0331z\u0331"
+    }
+    sub {
+      from "ز\u064e\u0651"
+      to "zza"
+    }
+    sub {
+      from "ز\u0650\u0651"
+      to "zzi"
+    }
+    sub {
+      from "ز\u064f\u0651"
+      to "zzu"
+    }
+    sub {
+      from "ز\u0651"
+      to "zz"
+    }
+    sub {
+      from "ص\u064e\u0651"
+      to "s\u0331s\u0331a"
+    }
+    sub {
+      from "ص\u0650\u0651"
+      to "s\u0331s\u0331i"
+    }
+    sub {
+      from "ص\u064f\u0651"
+      to "s\u0331s\u0331u"
+    }
+    sub {
+      from "ص\u0651"
+      to "s\u0331s\u0331"
+    }
+    sub {
+      from "ض\u064e\u0651"
+      to "z\u0324z\u0324a"
+    }
+    sub {
+      from "ض\u0650\u0651"
+      to "z\u0324z\u0324i"
+    }
+    sub {
+      from "ض\u064f\u0651"
+      to "z\u0324z\u0324u"
+    }
+    sub {
+      from "ض\u0651"
+      to "z\u0324z\u0324"
+    }
+    sub {
+      from "ط\u064e\u0651"
+      to "t\u0331t\u0331a"
+    }
+    sub {
+      from "ط\u0650\u0651"
+      to "t\u0331t\u0331i"
+    }
+    sub {
+      from "ط\u064f\u0651"
+      to "t\u0331t\u0331u"
+    }
+    sub {
+      from "ط\u0651"
+      to "t\u0331t\u0331"
+    }
+    sub {
+      from "ظ\u064e\u0651"
+      to "ẓẓa"
+    }
+    sub {
+      from "ظ\u0650\u0651"
+      to "ẓẓi"
+    }
+    sub {
+      from "ظ\u064f\u0651"
+      to "ẓẓu"
+    }
+    sub {
+      from "ظ\u0651"
+      to "ẓẓ"
+    }
+    sub {
+      from "ع\u064e\u0651"
+      to "‘‘a"
+    }
+    sub {
+      from "ع\u0650\u0651"
+      to "‘‘i"
+    }
+    sub {
+      from "ع\u064f\u0651"
+      to "‘‘u"
+    }
+    sub {
+      from "ع\u0651"
+      to "‘‘"
+    }
+    sub {
+      from "غ\u064e\u0651"
+      to "g\u035fhg\u035fha"
+    }
+    sub {
+      from "غ\u0650\u0651"
+      to "g\u035fhg\u035fhi"
+    }
+    sub {
+      from "غ\u064f\u0651"
+      to "g\u035fhg\u035fhu"
+    }
+    sub {
+      from "غ\u0651"
+      to "g\u035fhg\u035fh"
+    }
+    sub {
+      from "ف\u064e\u0651"
+      to "ffa"
+    }
+    sub {
+      from "ف\u0650\u0651"
+      to "ffi"
+    }
+    sub {
+      from "ف\u064f\u0651"
+      to "ffu"
+    }
+    sub {
+      from "ف\u0651"
+      to "ff"
+    }
+    sub {
+      from "ق\u064e\u0651"
+      to "qqa"
+    }
+    sub {
+      from "ق\u0650\u0651"
+      to "qqi"
+    }
+    sub {
+      from "ق\u064f\u0651"
+      to "qqu"
+    }
+    sub {
+      from "ق\u0651"
+      to "qq"
+    }
+    sub {
+      from "ة\u064e\u0651"
+      to "hha"
+    }
+    sub {
+      from "ة\u0650\u0651"
+      to "hhi"
+    }
+    sub {
+      from "ة\u064f\u0651"
+      to "hhu"
+    }
+    sub {
+      from "ة\u0651"
+      to "hh"
+    }
+
+  # Letters with an added dot (pp. 1-3) and the aspirate digraphs.
+    sub {
+      from "غ\u0323"
+      to "ṅ"
+    }
+    sub {
+      from "چ\u0307"
+      to "ñ"
+    }
+    sub {
+      from "د\u0323"
+      to "ṭ"
+    }
+    sub {
+      from "ن\u0323"
+      to "ṇ"
+    }
+    sub {
+      from "ض\u0323"
+      to "ḷ"
+    }
+    sub {
+      from "ش\u0323"
+      to "ṣ"
+    }
+    sub {
+      from "ر\u0651"
+      to "t\u035ft"
+    }
+    sub {
+      from "ڔ"
+      to "r"
+    }
+    sub {
+      from "كه"
+      to "k\u035fh"
+    }
+    sub {
+      from "که"
+      to "k\u035fh"
+    }
+    sub {
+      from "ڪه"
+      to "k\u035fh"
+    }
+    sub {
+      from "گه"
+      to "g\u035fh"
+    }
+    sub {
+      from "چه"
+      to "ch"
+    }
+    sub {
+      from "جه"
+      to "jh"
+    }
+    sub {
+      from "ڊه"
+      to "ṭh"
+    }
+    sub {
+      from "د\u0323ه"
+      to "ṭh"
+    }
+    sub {
+      from "ڗه"
+      to "ḍh"
+    }
+    sub {
+      from "ته"
+      to "th"
+    }
+    sub {
+      from "ده"
+      to "dh"
+    }
+    sub {
+      from "په"
+      to "ph"
+    }
+    sub {
+      from "به"
+      to "bh"
+    }
+
+  # Rule 1: sukun and the two jazm signs are not represented (after the
+  # vowel signs that use the same marks have been read).
+    sub {
+      from "\u0652"
+      to ""
+    }
+    sub {
+      from "\u0302"
+      to ""
+    }
+    sub {
+      from "\u0311"
+      to ""
+    }
+    # dotted circle placeholder
+    sub {
+      from "\u25cc"
+      to ""
+    }
+    # superscript alef
+    sub {
+      from "\u0670"
+      to ""
+    }
+
+  # Base letters.
+  parallel {
+    sub "\u064e" "a"
+    sub "\u0650" "i"
+    sub "\u064f" "u"
+    sub "ا" "ā"
+    sub "آ" "ā"
+    sub "ى" "á"
+    sub "ء" "ʼ"
+    sub "ئ" "ʼ"
+    sub "ؤ" "ʼ"
+    sub "ٱ" "ا"
+    sub "ک" "k"
+    sub "ك" "k"
+    sub "ڪ" "k"
+    sub "گ" "g"
+    sub "چ" "c"
+    sub "ج" "j"
+    sub "ڊ" "ṭ"
+    sub "ڗ" "ḍ"
+    sub "ت" "t"
+    sub "د" "d"
+    sub "ن" "n"
+    sub "پ" "p"
+    sub "ب" "b"
+    sub "م" "m"
+    sub "ي" "y"
+    sub "ل" "l"
+    sub "و" "v"
+    sub "ر" "r\u0331"
+    sub "ژ" "l\u0331"
+    sub "س" "s"
+    sub "ش" "ś"
+    sub "ه" "h"
+    sub "ث" "t\u035fhh"
+    sub "ح" "ḥ"
+    sub "خ" "k\u035fh"
+    sub "ذ" "z\u0331"
+    sub "ز" "z"
+    sub "ص" "s\u0331"
+    sub "ض" "z\u0324"
+    sub "ط" "t\u0331"
+    sub "ظ" "ẓ"
+    sub "ع" "‘"
+    sub "غ" "g\u035fh"
+    sub "ف" "f"
+    sub "ق" "q"
+    sub "ة" "h"
+  }
+}
+}

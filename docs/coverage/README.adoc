@@ -382,15 +382,13 @@ The official catalogue of 78 ALA-LC romanization tables is captured in
 `alalc-diff.txt`. The public collection contains one table document,
 `alalc/1997/mongolia.pdf`; the private-references collection holds 92
 ALA-LC guide PDFs (`alalc/alalc-<lang>.pdf`), from which the newer
-batches were encoded. The corpus contains 93 ALA-LC maps covering 67 of
+batches were encoded. The corpus contains 102 ALA-LC maps covering 73 of
 the 78 catalogued tables. Two further tables are covered by non-ALA-LC
 maps: Inuktitut by `bgnpcgn-iu-Cans-Latn-2013` and Syriac by
 `bgnpcgn-syc-Syrc-Latn-2011`. The Non-Slavic Languages (in Cyrillic
 script) table is a collective table of language-specific rules with no
-single romanization. Eight tables remain without a map: ADLaM Script
-Fula Language (2023), Hebrew and Yiddish (2011), Kashmiri (2012),
-Mandekan languages (in N'ko script) (2026), Moplah (2012), Romanian (in
-Cyrillic script) (2014), Tod-Oirat-Old Kalmyk (2012), and Uzbek (2017),
+single romanization. Two tables remain without a map: Mandekan
+languages (in N'ko script) (2026) and Tod-Oirat-Old Kalmyk (2012),
 listed in `alalc-diff.txt`.
 
 == ICAO

@@ -1,0 +1,388 @@
+system "ALA-LC:heb-Hebr:Latn:2011" {
+
+metadata {
+  authority_id alalc
+  id 2011
+  language iso-639-2:heb
+  source_script Hebr
+  destination_script Latn
+  name "Romanization Table -- Hebrew (2011)"
+  url https://www.loc.gov/catdir/cpso/romanization/hebrew.pdf
+  creation_date 2011
+  confirmation_date 2011
+  description {    ALA-LC Hebrew and Yiddish romanization table (2011; the PDF
+    is titled "Hebrew and Yiddish romanization table" and carries no
+    earlier versions). This map encodes the Hebrew half: the consonant
+    table (with the Hebrew readings) and the "In Hebrew" vowel column.
+    The Yiddish half (the "in Yiddish" consonant readings and the "In
+    Yiddish" vowel column) is alalc-yid-Hebr-Latn-2011. The table
+    approximates the modern Israeli, primarily Sephardic, pronunciation
+    for Hebrew. Transcribed from the loc.gov document's complete text
+    layer and rendered pages.
+  }
+
+  notes {
+    note "Shared rulesets: the rows that match the ALA-LC table are spliced from libs/hebr-latn.isc (dependency hebr-latn): hebr_common_b, hebr_common_c, hebr_common_d, hebr_common_e, hebr_common_f, hebr_common_h, hebr_common_i, hebr_common_j, hebr_common_k."
+
+    note "Introduction (p. 1): The following romanization table attempts
+    to represent the sound of Hebrew or Yiddish words but is applicable
+    to all Hebraic languages. For Hebrew, it approximates the modern
+    Israeli, primarily Sephardic, pronunciation. For Yiddish, the table
+    follows the standardized, principally Lithuanian, pronunciation. In
+    romanizing Yiddish, the etymology of the word is ignored."
+
+    note "Consonants (Hebrew readings; p. 1): א ʼ (alif) or disregarded;
+    ב with dagesh (בּ) b; ב v (in Yiddish, b); ג g; ד d; ה h; ו ṿ (only
+    if a consonant); װ ṿ (only if a consonant); ז z; ח ḥ; ט ṭ; י y
+    (only if a consonant); כ with dagesh (כּ, final ךּ) k; כ (final ך)
+    kh; ל l; מ (final ם) m; נ (final ן) n; ס s; ע ʻ (ayn); פּ (final ףּ)
+    p; פ (final ף) f; צ (final ץ) ts; ק ḳ; ר r; שׁ sh; שׂ ś; תּ t; ת t
+    (in Yiddish, s). The map renders the first printed option where a
+    row gives alternatives: א ʼ (the disregarded reading is the quiescent
+    use), ו and י as consonants ṿ and y (the vowel-letter uses are
+    reading-side), and תּ/ת both t. Composed forms (letter + dagesh or
+    shin/sin dot) are equivalent to the printed presentation forms and
+    are handled; plain ש without its dot is not printed and reads sh
+    (the shin row default). Dagesh on other letters, and residual
+    shin/sin dots and rafe, are not romanized by the table and are
+    deleted."
+
+    note "Vowels (In Hebrew column; pp. 1-2): ַ a; ָ a or o; ֶ e; ֵ e;
+    ִ i; ֹ o; ֻ u; ֶי e; ַי ai; ֵי e; ִי i; וֹ o; וּ u; ְ e or
+    disregarded; ֲ a; ֱ e; ֳ o. The map renders the first printed option
+    for the two alternatives: ָ as a (the o reading, qamats qatan, is
+    lexical) and ְ as e (the disregarded reading is the silent sheva).
+    וֹ and וּ are the vav with holam and vav with shuruq-dagesh; their
+    composed forms וֹ and וּ are handled equivalently."
+
+    note "Prime rule (p. 2): A single prime ( ʹ ) is placed between two
+    letters representing two distinct consonantal sounds when the
+    combination might otherwise be read as a digraph. Printed example:
+    hisʹhid (הסהיד). The map inserts the prime where the table's own
+    digraphs (sh שׁ, kh כ, ts צ) would result across a letter boundary:
+    סה (the example pair), כּה / כּה, and תס / תּס / תּס. The printed
+    example word's i vowels are supplied from pronunciation (see the
+    Rules of Application), so the mechanical letter rules give hsʹhyd
+    for the unpointed הסהיד; the example row is recorded in the tests as
+    a comment."
+
+    note "Rules of Application (p. 2): In romanizing Hebrew, it is often
+    necessary to consult dictionaries and other sources as an appendage
+    to the romanization table presented here, primarily for the purpose
+    of supplying vowels. The principal dictionary used is ha-Milon
+    he-ḥadash (Jerusalem: Ḳiryat-sefer, 1966-1970) by Avraham
+    Even-Shoshan. More detailed instructions on romanization of Hebrew
+    and Yiddish, including cataloging guidelines, can be found in
+    Hebraica Cataloging (Washington, D.C.: Library of Congress,
+    Cataloging Distribution Service, 1987) by Paul Maher."
+
+    note "Source anomaly recorded, not corrected: the tav row's Yiddish
+    parenthetical carries a combining grave accent over the s in the
+    PDF text layer (U+0073 U+0300, drawn over the s); the table reads
+    't (in Yiddish, s)'. This map reads the Yiddish value as s."
+
+    note "Source anomaly recorded, not corrected: the alef row names the
+    Hebrew letter 'alif' (the Arabic form of the letter name), as
+    printed."
+  }
+}
+
+tests {
+  # row prints ʼ (alif) or disregarded; map renders ʼ
+   "א" ->  "ʼ"
+   "בּ" ->  "b"
+   "ב" ->  "v"
+   "ג" ->  "g"
+   "ד" ->  "d"
+   "ה" ->  "h"
+  # row prints ṿ (only if a consonant); map renders ṿ
+   "ו" ->  "ṿ"
+  # row prints ṿ (only if a consonant); map renders ṿ
+   "װ" ->  "ṿ"
+   "ז" ->  "z"
+   "ח" ->  "ḥ"
+   "ט" ->  "ṭ"
+  # row prints y (only if a consonant); map renders y
+   "י" ->  "y"
+   "כּ" ->  "k"
+   "ךּ" ->  "k"
+   "כ" ->  "kh"
+   "ך" ->  "kh"
+   "ל" ->  "l"
+   "מ" ->  "m"
+   "ם" ->  "m"
+   "נ" ->  "n"
+   "ן" ->  "n"
+   "ס" ->  "s"
+   "ע" ->  "ʻ"
+   "פּ" ->  "p"
+   "ףּ" ->  "p"
+   "פ" ->  "f"
+   "ף" ->  "f"
+   "צ" ->  "ts"
+   "ץ" ->  "ts"
+   "ק" ->  "ḳ"
+   "ר" ->  "r"
+   "שׁ" ->  "sh"
+   "שׂ" ->  "ś"
+   "תּ" ->  "t"
+  # row prints t (in Yiddish, s); Hebrew table value t
+   "ת" ->  "t"
+   "ַ" ->  "a"
+  # row prints a or o; map renders a
+   "ָ" ->  "a"
+   "ֶ" ->  "e"
+   "ֵ" ->  "e"
+   "ִ" ->  "i"
+   "ֹ" ->  "o"
+   "ֻ" ->  "u"
+   "ֶי" ->  "e"
+   "ַי" ->  "ai"
+   "ֵי" ->  "e"
+   "ִי" ->  "i"
+   "וֹ" ->  "o"
+   "וּ" ->  "u"
+  # row prints e or disregarded; map renders e
+   "ְ" ->  "e"
+   "ֲ" ->  "a"
+   "ֱ" ->  "e"
+   "ֳ" ->  "o"
+  # composed bet with dagesh
+   "בּ" ->  "b"
+   "כּ" ->  "k"
+   "ךּ" ->  "k"
+   "פּ" ->  "p"
+   "ףּ" ->  "p"
+   "תּ" ->  "t"
+   "וֹ" ->  "o"
+   "וּ" ->  "u"
+   "שׁ" ->  "sh"
+   "שׂ" ->  "ś"
+  # plain shin without its dot is not printed; reads sh (shin row default)
+   "ש" ->  "sh"
+  # bet with dagesh + patach (presentation form)
+   "בַּ" ->  "ba"
+  # bet + dagesh + patach
+   "בַּ" ->  "ba"
+  # bet + patach + dagesh (canonical mark order)
+   "בַּ" ->  "ba"
+  # bet without dagesh + qamats
+   "בָ" ->  "va"
+  # shin + patach + shin dot (canonical mark order)
+   "שַׁ" ->  "sha"
+  # prime between samekh and he (the printed example pair)
+   "סה" ->  "sʹh"
+  # printed example consonants; hisʹhid supplies the unwritten i vowels (rule-of-application dictionaries note)
+   "הסהיד" ->  "hsʹhyd"
+  # Printed example (p. 2): hisʹhid / הסהיד. The romanization
+  # supplies the unwritten i vowels and the vocalic yod from
+  # pronunciation (Rules of Application: dictionaries supply vowels).
+}
+
+dependency "hebr-latn" as hebr
+
+stage main {
+  # Mark-order normalization: move dagesh (U+05BC), shin dot (U+05C1)
+  # and sin dot (U+05C2) directly after their base letter when a vowel
+  # mark intervenes in canonical combining order (ccc 10-20 before
+  # ccc 21/24/25).
+  sub {
+    from "ְּ"
+    to "ְּ"
+  }
+  sub {
+    from "ְׁ"
+    to "ְׁ"
+  }
+  sub {
+    from "ְׂ"
+    to "ְׂ"
+  }
+  sub {
+    from "ֱּ"
+    to "ֱּ"
+  }
+  sub {
+    from "ֱׁ"
+    to "ֱׁ"
+  }
+  sub {
+    from "ֱׂ"
+    to "ֱׂ"
+  }
+  sub {
+    from "ֲּ"
+    to "ֲּ"
+  }
+  sub {
+    from "ֲׁ"
+    to "ֲׁ"
+  }
+  sub {
+    from "ֲׂ"
+    to "ֲׂ"
+  }
+  sub {
+    from "ֳּ"
+    to "ֳּ"
+  }
+  sub {
+    from "ֳׁ"
+    to "ֳׁ"
+  }
+  sub {
+    from "ֳׂ"
+    to "ֳׂ"
+  }
+  sub {
+    from "ִּ"
+    to "ִּ"
+  }
+  sub {
+    from "ִׁ"
+    to "ִׁ"
+  }
+  sub {
+    from "ִׂ"
+    to "ִׂ"
+  }
+  sub {
+    from "ֵּ"
+    to "ֵּ"
+  }
+  sub {
+    from "ֵׁ"
+    to "ֵׁ"
+  }
+  sub {
+    from "ֵׂ"
+    to "ֵׂ"
+  }
+  sub {
+    from "ֶּ"
+    to "ֶּ"
+  }
+  sub {
+    from "ֶׁ"
+    to "ֶׁ"
+  }
+  sub {
+    from "ֶׂ"
+    to "ֶׂ"
+  }
+  sub {
+    from "ַּ"
+    to "ַּ"
+  }
+  sub {
+    from "ַׁ"
+    to "ַׁ"
+  }
+  sub {
+    from "ַׂ"
+    to "ַׂ"
+  }
+  sub {
+    from "ָּ"
+    to "ָּ"
+  }
+  sub {
+    from "ָׁ"
+    to "ָׁ"
+  }
+  sub {
+    from "ָׂ"
+    to "ָׂ"
+  }
+  sub {
+    from "ֹּ"
+    to "ֹּ"
+  }
+  sub {
+    from "ֹׁ"
+    to "ֹׁ"
+  }
+  sub {
+    from "ֹׂ"
+    to "ֹׂ"
+  }
+  sub {
+    from "ֻּ"
+    to "ֻּ"
+  }
+  sub {
+    from "ֻׁ"
+    to "ֻׁ"
+  }
+  sub {
+    from "ֻׂ"
+    to "ֻׂ"
+  }
+
+  # Character rules (parallel pass: longest match wins).
+  parallel {
+    use hebr.hebr_common_b
+    use hebr.hebr_common_c
+    use hebr.hebr_common_d
+    use hebr.hebr_common_e
+    use hebr.hebr_common_f
+    use hebr.hebr_common_h
+    use hebr.hebr_common_i
+    use hebr.hebr_common_j
+    use hebr.hebr_common_k
+
+    sub "סה" "sʹh"
+    sub "כּה" "kʹh"
+    sub "כּה" "kʹh"
+    sub "תס" "tʹs"
+    sub "תּס" "tʹs"
+    sub "תּס" "tʹs"
+    sub "ֶי" "e"
+    sub "ַי" "ai"
+    sub "ֵי" "e"
+    sub "ִי" "i"
+    sub "וֹ" "o"
+    sub "וּ" "u"
+    sub "שׁ" "sh"
+    sub "פּ" "p"
+    sub "ףּ" "p"
+    sub "פּ" "p"
+    sub "ףּ" "p"
+    sub "שׁ" "sh"
+    sub "וֹ" "o"
+    sub "וּ" "u"
+    sub "א" "ʼ"
+    sub "ב" "v"
+    sub "ג" "g"
+    sub "ד" "d"
+    sub "ו" "ṿ"
+    sub "װ" "ṿ"
+    sub "י" "y"
+    sub "כ" "kh"
+    sub "ך" "kh"
+    sub "ע" "ʻ"
+    sub "פ" "f"
+    sub "ף" "f"
+    sub "צ" "ts"
+    sub "ץ" "ts"
+    sub "ק" "ḳ"
+    sub "ש" "sh"
+    sub "ַ" "a"
+    sub "ָ" "a"
+    sub "ֶ" "e"
+    sub "ֵ" "e"
+    sub "ִ" "i"
+    sub "ֹ" "o"
+    sub "ֻ" "u"
+    sub "ְ" "e"
+    sub "ֲ" "a"
+    sub "ֱ" "e"
+    sub "ֳ" "o"
+    sub "ּ" ""
+    sub "ׁ" ""
+    sub "ׂ" ""
+    sub "ֿ" ""
+  }
+}
+
+}
