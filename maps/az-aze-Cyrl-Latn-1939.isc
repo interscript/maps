@@ -23,6 +23,115 @@ tests {
   # from internet
    "Азәрбайҹан әлифбасы" ->  "Azərbaycan əlifbası"
    "Бүтүн инсанлар ләйагәт вә һүгугларына ҝөрә азад бәрабәр доғулурлар.\nОнларын шүурлары вә виҹданлары вар вә бир-бирләринә мүнасибәтдә гардашлыг руһунда давранмалыдырлар." ->  "Bütün insanlar ləyaqət və hüquqlarına görə azad bərabər doğulurlar.\nOnların şüurları və vicdanları var və bir-birlərinə münasibətdə qardaşlıq ruhunda davranmalıdırlar."
+# Exhaustive per-row tests for az-aze-Cyrl-Latn-1939, generated from the source
+# document's table.
+# Source: Omniglot "Azerbaijani (Azərbaycanca)" page
+# https://omniglot.com/writing/azeri.htm (the map's declared url; fetched
+# 2026-12-30, sha256
+# 32227b5f5d779423bc46140474efa736a878b2caa05f8740d78195971698f3fc), section
+# "Cyrillic alphabet for Azerbaijani (Азәрбајҹан әлифбасы)": "In 1939 Joseph
+# Stalin ordered the Cyrillic alphabet to be used by Azeri speakers in the
+# Soviet Union." The 1939 chart is the page image
+# https://omniglot.com/images/writing/azeri_cyrillic.gif (sha256
+# 70e1450202a92757329675cea9eb12ff4e7454e6c4ac21aa0520f70f32fa0aff) and the
+# downloadable Excel chart https://omniglot.com/charts/azeri.xls (sha256
+# 8e4b5b1382020f2cbbc394ef054cb34143c4f82f9a5b06840c01822e5d28fb3b), sheet
+# "Cyrillic 1939". Each chart cell prints the Cyrillic upper/lower pair
+# (e.g. "А а"), the letter name, the Latin transliteration in lowercase
+# ("a"), and the IPA value ("[ɑ]"). The sheet has 35 Cyrillic letter cells
+# (А through Я) plus the apostrophe ' cell: 35 carry a printed Latin value,
+# the apostrophe cell has a blank Latin row and only the IPA value [ʔ]. The
+# transcription takes the printed Latin cell for the lowercase letter and
+# its capitalized form for the uppercase letter (İ for и -> i, I for ы -> ı:
+# the chart prints one lowercase Latin value per cell, and the Azerbaijani
+# Latin capitals of i and ı are İ and I). Testing frame: letter rows test
+# the bare letter alone (the chart is a letter-for-letter table; the map
+# carries no contextual rules). The installed interscript runtime
+# (interscript 3.9.6 Ruby gem, native engine) classified every candidate
+# row; every generated row's value is the printed value, verified
+# byte-identical on both the NativeEngine and the Regexp interpreter.
+# Observations (not rows; 0 rules changed): 1. The Е cell prints the Latin
+# value "e, ye" (IPA [e/je]), two alternatives; the map emits e/E only (no
+# ye form); the row is transcribed with the primary printed value e. 2. The
+# apostrophe cell ('; Latin blank, IPA [ʔ]): the map deletes it (' -> "");
+# no Latin row is printed, so no row is transcribed. 3. Ц is not in the 1939
+# chart (the map's note says it was used until 1951); the map maps Ц/ц -> s;
+# not transcribed. Bookkeeping: 35 printed Latin cells x 2 cases = 70
+# generated rows (35 uppercase + 35 lowercase); 0 findings; 0 duplicates.
+# Regenerating via scripts/gen-row-tests.mjs from this artifact reproduces
+# the embedded block byte-for-byte.
+# Provenance artifact: scripts/row-sources/az-aze-Cyrl-Latn-1939.json (70 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "А" -> "A"
+  "а" -> "a"
+  "Б" -> "B"
+  "б" -> "b"
+  "В" -> "V"
+  "в" -> "v"
+  "Г" -> "Q"
+  "г" -> "q"
+  "Ғ" -> "Ğ"
+  "ғ" -> "ğ"
+  "Д" -> "D"
+  "д" -> "d"
+  "Е" -> "E"
+  "е" -> "e"
+  "Ә" -> "Ə"
+  "ә" -> "ə"
+  "Ж" -> "J"
+  "ж" -> "j"
+  "З" -> "Z"
+  "з" -> "z"
+  "И" -> "İ"
+  "и" -> "i"
+  "Й" -> "Y"
+  "й" -> "y"
+  "К" -> "K"
+  "к" -> "k"
+  "Ҝ" -> "G"
+  "ҝ" -> "g"
+  "Л" -> "L"
+  "л" -> "l"
+  "М" -> "M"
+  "м" -> "m"
+  "Н" -> "N"
+  "н" -> "n"
+  "О" -> "O"
+  "о" -> "o"
+  "Ө" -> "Ö"
+  "ө" -> "ö"
+  "П" -> "P"
+  "п" -> "p"
+  "Р" -> "R"
+  "р" -> "r"
+  "С" -> "S"
+  "с" -> "s"
+  "Т" -> "T"
+  "т" -> "t"
+  "У" -> "U"
+  "у" -> "u"
+  "Ү" -> "Ü"
+  "ү" -> "ü"
+  "Ф" -> "F"
+  "ф" -> "f"
+  "Х" -> "X"
+  "х" -> "x"
+  "Һ" -> "H"
+  "һ" -> "h"
+  "Ч" -> "Ç"
+  "ч" -> "ç"
+  "Ҹ" -> "C"
+  "ҹ" -> "c"
+  "Ш" -> "Ş"
+  "ш" -> "ş"
+  "Ы" -> "I"
+  "ы" -> "ı"
+  "Э" -> "E"
+  "э" -> "e"
+  "Ю" -> "Yu"
+  "ю" -> "yu"
+  "Я" -> "Ya"
+  "я" -> "ya"
 }
 
 stage main {
