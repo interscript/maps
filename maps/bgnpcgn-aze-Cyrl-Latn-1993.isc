@@ -30,6 +30,117 @@ metadata {
 tests {
    "Азәрбајҹан әлифбасы" ->  "Azərbaycan əlifbası"
    "Бүтүн инсанлар ләјагәт вә һүгугларына ҝөрә азад бәрабәр доғулурлар.\nОнларын шүурлары вә виҹданлары вар вә бир-бирләринә мүнасибәтдә гардашлыг руһунда давранмалыдырлар." ->  "Bütün insanlar ləyaqət və hüquqlarına görə azad bərabər doğulurlar.\nOnların şüurları və vicdanları var və bir-birlərinə münasibətdə qardaşlıq ruhunda davranmalıdırlar."
+# Exhaustive per-row tests for bgnpcgn-aze-Cyrl-Latn-1993, generated from the source
+# document's table.
+# Source: Table of Correspondences for Azerbaijani: Cyrillic-Roman, BGN/PCGN
+# 1993 Agreement, pp. 1-2; held source interscript-references/bgn-pcgn/TABLE
+# OF CORRESPONDENCES FOR AZERBAIJANI.pdf (sha256
+# 5fab77b45804a3f8ae41a232182acdce6094c133a385ceeeb84ec3512b9e457a). The
+# reference set also holds the June 2019 reissue
+# (TABLE_OF_CORRESPONDENCES_FOR_AZERBAIJANI.pdf, sha256
+# 47f0a735245c9a1846fc1b850b089e4246cdacda950db91d96e0ae20376ce49d), which
+# prints the same row 4 and row 15 values (g). Extraction: the PDF text
+# layer is real Unicode (Acrobat PDFMaker 11, checked October 2017); every
+# printed row was cross-checked against rendered page images (250-1600 dpi
+# crops). Correction table: row 8's Roman cell is the Cyrillic schwa glyph ә
+# (U+04D9) in the text layer and font; Note 1 specifies the Roman letters Ə
+# (U+018F) and ə (U+0259), so the row is transcribed as Ә -> Ə and ә -> ə
+# (Note 5 uppercase forms); row 13's Cyrillic glyphs are identical to Latin
+# J/j (text layer U+004A/U+006A), the Unicode value column gives ?; 0458,
+# and Note 3 states no uppercase Cyrillic J encoding is known, so the row is
+# transcribed with the Cyrillic je U+0408/U+0458 that the map keys; row 11's
+# Roman cell prints lowercase i (Note 5: Roman columns show lowercase forms;
+# uppercase И -> İ per the Note 4 inventory İ (U+0130) / ı (U+0131)); Note
+# 2's superscript dot-above glyphs are separate '.' spans at ascent height
+# in the text layer (the June 2019 reissue likewise) and are read visually
+# as ẏ (U+1E8F), ė (U+0117), yu̇ (y u U+0307), yȧ (y U+0227). Testing frame:
+# every printed letter row is tested in both cases, mapping uppercase
+# Cyrillic to the uppercase Roman form per Note 5 (e.g. И -> İ, Ы -> I, Ә ->
+# Ə); row 33 is a single apostrophe character (U+2019). The installed
+# interscript runtime (interscript 3.9.6 Ruby gem, native engine) classified
+# every candidate row; every generated row's value is the printed value,
+# verified byte-identical at runtime. Findings (map-vs-source; transcribed
+# rows EXCLUDED from the generated tests, never forced green; record for the
+# maps-fix pipeline; 0 rules changed): 1. ROW 4 Г г ROMANIZATION (p. 1): the
+# print gives g for row 4 Г г (the same glyph as row 15 Ҝ ҝ -> g) in both
+# the held 2017 copy and the June 2019 reissue; the map keys Г -> Q and г ->
+# q (the national Latin correspondence, Cyrillic Г = Latin Q; cf.
+# az-aze-Cyrl-Latn-1939 which carries the same Г -> Q). Runtime Г -> Q, г ->
+# q. Row 4 both cells excluded; row 15 Ҝ -> G / ҝ -> g passes and is
+# generated. 2. NOTE 2 OBSOLETE CHARACTERS UNENCODED (p. 2): the print
+# romanizes obsolete й, э, ю, я as ẏ, ė, yu̇ and yȧ; the map has no rules
+# for these Cyrillic characters and leaks them unchanged: й -> й, э -> э, ю
+# -> ю, я -> я. Excluded. Bookkeeping: 33 printed rows (32 two-case letter
+# rows = 64 cells, row 33 single apostrophe cell = 65 cells); 63 rows
+# generated (row 4's two cells excluded; all other 63 cells pass); 6 failed
+# candidates recorded (2 row 4 cells + 4 Note 2 letters). Regenerating via
+# scripts/gen-row-tests.mjs from this artifact reproduces the embedded block
+# byte-for-byte.
+# Provenance artifact: scripts/row-sources/bgnpcgn-aze-Cyrl-Latn-1993.json (63 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "А" -> "A"
+  "а" -> "a"
+  "Б" -> "B"
+  "б" -> "b"
+  "В" -> "V"
+  "в" -> "v"
+  "Ғ" -> "Ğ"
+  "ғ" -> "ğ"
+  "Д" -> "D"
+  "д" -> "d"
+  "Е" -> "E"
+  "е" -> "e"
+  "Ә" -> "Ə"
+  "ә" -> "ə"
+  "Ж" -> "J"
+  "ж" -> "j"
+  "З" -> "Z"
+  "з" -> "z"
+  "И" -> "İ"
+  "и" -> "i"
+  "Ы" -> "I"
+  "ы" -> "ı"
+  "Ј" -> "Y"
+  "ј" -> "y"
+  "К" -> "K"
+  "к" -> "k"
+  "Ҝ" -> "G"
+  "ҝ" -> "g"
+  "Л" -> "L"
+  "л" -> "l"
+  "М" -> "M"
+  "м" -> "m"
+  "Н" -> "N"
+  "н" -> "n"
+  "О" -> "O"
+  "о" -> "o"
+  "Ө" -> "Ö"
+  "ө" -> "ö"
+  "П" -> "P"
+  "п" -> "p"
+  "Р" -> "R"
+  "р" -> "r"
+  "С" -> "S"
+  "с" -> "s"
+  "Т" -> "T"
+  "т" -> "t"
+  "У" -> "U"
+  "у" -> "u"
+  "Ү" -> "Ü"
+  "ү" -> "ü"
+  "Ф" -> "F"
+  "ф" -> "f"
+  "Х" -> "X"
+  "х" -> "x"
+  "Һ" -> "H"
+  "һ" -> "h"
+  "Ч" -> "Ç"
+  "ч" -> "ç"
+  "Ҹ" -> "C"
+  "ҹ" -> "c"
+  "Ш" -> "Ş"
+  "ш" -> "ş"
+  "’" -> "’"
 }
 
 stage main {
