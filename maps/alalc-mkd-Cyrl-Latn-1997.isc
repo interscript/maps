@@ -24,6 +24,97 @@ tests {
    "ЛУЃЕ луѓе" ->  "LUǴE luǵe"
    "ЅВЕЗДА ѕвезда Ѕвезда" ->  "DZVEZDA dzvezda Dzvezda"
    "ЌАРУВАЊЕ ќарување" ->  "ḰARUVANJE ḱaruvanje"
+# Exhaustive per-row tests for alalc-mkd-Cyrl-Latn-1997, generated from the source
+# document's table.
+# Source: ALA-LC Serbian and Macedonian Romanization Table, 2011 version,
+# pp. 1-2; held source
+# interscript-private-references/alalc/alalc-serbian-macedonian.pdf (sha256
+# 20bfcf21835951b842d4ce04602c0716bd9140c9ef0789a48bea243d451d06af). The map
+# is the 1997 table (titled Serbian and Macedonian); the only locally-held
+# printed source for that table is the 2011 version (the table page lists
+# "Previous versions: 1997"); the 1997 print is not held, so the version
+# difference is recorded here. The held 2011 print is the shared Serbian and
+# Macedonian table (also transcribed for alalc-srp-Cyrl-Latn-1997); this map
+# implements every letter of the held table. Extraction: the PDF text layer
+# is real Unicode throughout; every printed row was cross-checked against
+# the rendered page images (150 dpi page + 600 dpi cell crops). Testing
+# frame: bare upper-case and lower-case letters, transcribed as printed
+# (each printed row is a single-letter cell: A/a, B/b, ...). The installed
+# interscript runtime (interscript 3.9.6 Ruby gem, native engine;
+# NFC-composed output) classified every row; all 66 rows are the printed
+# values, verified byte-identical at runtime on both the NativeEngine and
+# the Regexp interpreter. Findings: none (0 rules changed). Bookkeeping: 33
+# letters x 2 cases = 66 written rows (all generated), no sign or
+# punctuation rows in the print. Regenerating via scripts/gen-row-tests.mjs
+# from this artifact reproduces the embedded block byte-for-byte.
+# Provenance artifact: scripts/row-sources/alalc-mkd-Cyrl-Latn-1997.json (66 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "А" -> "A"
+  "а" -> "a"
+  "Б" -> "B"
+  "б" -> "b"
+  "В" -> "V"
+  "в" -> "v"
+  "Г" -> "G"
+  "г" -> "g"
+  "Ѓ" -> "Ǵ"
+  "ѓ" -> "ǵ"
+  "Д" -> "D"
+  "д" -> "d"
+  "Ђ" -> "Đ"
+  "ђ" -> "đ"
+  "Е" -> "E"
+  "е" -> "e"
+  "Ж" -> "Ž"
+  "ж" -> "ž"
+  "З" -> "Z"
+  "з" -> "z"
+  "Ѕ" -> "Dz"
+  "ѕ" -> "dz"
+  "И" -> "I"
+  "и" -> "i"
+  "Ј" -> "J"
+  "ј" -> "j"
+  "К" -> "K"
+  "к" -> "k"
+  "Ќ" -> "Ḱ"
+  "ќ" -> "ḱ"
+  "Л" -> "L"
+  "л" -> "l"
+  "Љ" -> "Lj"
+  "љ" -> "lj"
+  "М" -> "M"
+  "м" -> "m"
+  "Н" -> "N"
+  "н" -> "n"
+  "Њ" -> "Nj"
+  "њ" -> "nj"
+  "О" -> "O"
+  "о" -> "o"
+  "П" -> "P"
+  "п" -> "p"
+  "Р" -> "R"
+  "р" -> "r"
+  "С" -> "S"
+  "с" -> "s"
+  "Т" -> "T"
+  "т" -> "t"
+  "Ћ" -> "Ć"
+  "ћ" -> "ć"
+  "У" -> "U"
+  "у" -> "u"
+  "Ф" -> "F"
+  "ф" -> "f"
+  "Х" -> "H"
+  "х" -> "h"
+  "Ц" -> "C"
+  "ц" -> "c"
+  "Ч" -> "Č"
+  "ч" -> "č"
+  "Џ" -> "Dž"
+  "џ" -> "dž"
+  "Ш" -> "Š"
+  "ш" -> "š"
 }
 
 dependency "posix"
