@@ -34,6 +34,109 @@ tests {
    "पीएम स्वनिधी कर्ज योजनेला मुंबईतून अल्प प्रतिसाद" ->  "pīema svanidhī karja yojanelā mumbaītūna alpa pratisāda"
    "सांताक्रूझ-चेंबूर लिंक रोडवरील उन्नत मार्गाला स्थगिती" ->  "sāntākrūjha-cembūra liṅka roḍavarīla unnata mārgālā sthagitī"
    "संपादक अर्णब गोस्वामी यांच्याविरूद्ध खडक पोलिस ठाण्यात तक्रार" ->  "sampādaka arṇaba gosvāmī yāñcyāvirūddha khaḍaka polisa ṭhāṇyāta takrāra"
+# Exhaustive per-row tests for din-mar-Deva-Latn-33904-2018, generated from the source
+# document's table.
+# Source: DIN 33904:2018-10, Information und Dokumentation --
+# Transliteration Devanagari / Information and documentation -- Romanization
+# Devanagari, Oktober 2018, clause 7 "Transliteration Marathi", Tables 8-10:
+# Tabelle 8 Transliteration für Marathi Vokale pp. 18-19 (refs 1-16a);
+# Tabelle 9 Transliteration für Marathi Konsonanten pp. 20-21 (refs 17-50
+# incl. 25a); Tabelle 10 Sonderzeichen für Marathi p. 22 (refs 51-55); held
+# source interscript-private-references/din/din-33904.pdf (sha256
+# e1eea467e78d055749f97c95a706570673d54f57c5e11aa74e0e115d7d5c20f8). The
+# din-mar map wraps the din-san base stage with its own ॲ and ऑ rules.
+# Extraction: digital Word/Acrobat PDFMaker 10.1 PDF with a genuine Unicode
+# text layer (Devanagari and Latin); every cell was cross-checked against
+# rendered 200-500 dpi page images and against the printed Unicode codepoint
+# column. Testing frame: dependent vowel signs (refs 2a-16a; the dotted
+# circle is a placeholder for the respective consonant per the ANMERKUNG)
+# are tested in the carrier frame क + sign (e.g. का -> kā); the virama row
+# ("inhärentes -a wird unterdrückt") is tested in the frame क् -> k; all
+# other characters are bare as printed. Findings (map-vs-source; transcribed
+# rows EXCLUDED from the generated tests, never forced green; 0 rules
+# changed): 1. VOCALIC L SIGNS (refs 9a/10a): the print gives ◌ॢ -> ḷ and ◌ॣ
+# -> ḹ; in the carrier frame the map emits kaḷ / kaḹ (inherent a kept)
+# instead of kḷ / kḹ because the base din-san map's deva_chars_1 list
+# (U+093E..U+094C) omits the vocalic-l signs U+0962/U+0963, so the consonant
+# before them is not truncated; the bare signs themselves map correctly. 2.
+# VOCALIC L (ref 10): ॡ (U+0961) -> ḹ (U+1E39) has no rule in the base map;
+# the output leaves U+0961 unchanged. 3. AVAGRAHA (ref 55): the printed
+# codepoint column gives 0027 APOSTROPHE (the transliteration cell text
+# layer carries U+0315 U+0027 and the glyph is shown as a right-quote-shaped
+# apostrophe); the map emits U+2019 RIGHT SINGLE QUOTATION MARK. Excluded
+# style row: ref 25a "zweite Schreibweise" of jha (a glyph variant with no
+# distinct character or codepoint printed; same value jha as ref 25). Source
+# anomaly: ref 16a prints codepoint 0948 beside the ◌ौ sign (ौ is U+094C;
+# the same copy error appears in Tables 1/5/8); the printed glyph ौ is
+# transcribed. Bookkeeping: 69 printed table rows (29 + 35 + 5); 64
+# generated rows (all pass byte-identical at runtime); 1 style-variant row
+# excluded (25a); 4 findings excluded (9a, 10, 10a, 55); 0 duplicates.
+# Provenance artifact: scripts/row-sources/din-mar-Deva-Latn-33904-2018.json (64 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "अ" -> "a"
+  "आ" -> "ā"
+  "का" -> "kā"
+  "इ" -> "i"
+  "कि" -> "ki"
+  "ई" -> "ī"
+  "की" -> "kī"
+  "उ" -> "u"
+  "कु" -> "ku"
+  "ऊ" -> "ū"
+  "कू" -> "kū"
+  "ऋ" -> "ṛ"
+  "कृ" -> "kṛ"
+  "ॠ" -> "ṝ"
+  "कॄ" -> "kṝ"
+  "ऌ" -> "ḷ"
+  "ए" -> "e"
+  "के" -> "ke"
+  "ॲ" -> "ê"
+  "ऐ" -> "ai"
+  "कै" -> "kai"
+  "ओ" -> "o"
+  "को" -> "ko"
+  "ऑ" -> "ô"
+  "औ" -> "au"
+  "कौ" -> "kau"
+  "क" -> "ka"
+  "ख" -> "kha"
+  "ग" -> "ga"
+  "घ" -> "gha"
+  "ङ" -> "ṅa"
+  "च" -> "ca"
+  "छ" -> "cha"
+  "ज" -> "ja"
+  "झ" -> "jha"
+  "ञ" -> "ña"
+  "ट" -> "ṭa"
+  "ठ" -> "ṭha"
+  "ड" -> "ḍa"
+  "ढ" -> "ḍha"
+  "ण" -> "ṇa"
+  "त" -> "ta"
+  "थ" -> "tha"
+  "द" -> "da"
+  "ध" -> "dha"
+  "न" -> "na"
+  "प" -> "pa"
+  "फ" -> "pha"
+  "ब" -> "ba"
+  "भ" -> "bha"
+  "म" -> "ma"
+  "य" -> "ya"
+  "र" -> "ra"
+  "ल" -> "la"
+  "ळ" -> "ḷa"
+  "व" -> "va"
+  "श" -> "śa"
+  "ष" -> "ṣa"
+  "स" -> "sa"
+  "ह" -> "ha"
+  "ं" -> "ṃ"
+  "ँ" -> "ṁ"
+  "क्" -> "k"
+  "ः" -> "ḥ"
 }
 
 dependency "din-san-Deva-Latn-33904-2018" as devalatn
