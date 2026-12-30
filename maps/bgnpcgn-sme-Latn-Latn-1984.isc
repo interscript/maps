@@ -28,6 +28,48 @@ tests {
    "giđa" ->  "giđa"
    "ruoŧŧelaš" ->  "ruoŧŧelaš"
    "skálžu" ->  "skálžu"
+# Exhaustive per-row tests for bgnpcgn-sme-Latn-Latn-1984, generated from the source
+# document's table.
+# Source: Roman-Script Spelling Conventions, NORTHERN SAMI BGN/PCGN 1984
+# Agreement (as North Lappish), p. 1; held source
+# interscript-references/bgn-pcgn/ROMAN-SCRIPT SPELLING CONVENTIONS.pdf
+# (sha256 0f33b659421737f860f6b5443e13d4b05bcb728fc47260c1aa562072c32291a3).
+# Extraction: the PDF text layer is real Unicode throughout (Acrobat
+# PDFMaker 11, checked October 2017); the section was cross-checked against
+# the rendered page image. The section is prose, not a table: it states that
+# the special letter Ŋ ŋ (eng, U+014A/U+014B) should be reproduced in that
+# form whenever encountered and that where it cannot be reproduced the
+# letter Ń ń (U+0143/U+0144) may be substituted for it; a further note to
+# the 1984 agreement lists other special letters to be retained as found: Á
+# á (U+00C1/U+00E1), Č č (U+010C/U+010D), Đ đ (U+0110/U+0111), Š š
+# (U+0160/U+0161), Ŧ ŧ (U+0166/U+0167), Ž ž (U+017D/U+017E). Testing frame:
+# the map implements the permitted Ń/ń substitute (its hand tests confirm:
+# algŋa -> algńa, MAŊŊIL -> MAŃŃIL), and retains the six other special
+# letter pairs as identity; each printed pair is tested in both cases (Ŋ ->
+# Ń, ŋ -> ń and the twelve retained letter rows). The installed interscript
+# runtime (interscript 3.9.6 Ruby gem, native engine) classified every
+# candidate row; every generated row's value is the printed substitution or
+# retained value, verified byte-identical at runtime. Findings: none.
+# Bookkeeping: 1 substituted letter pair (2 case cells) + 6 retained letter
+# pairs (12 case cells) = 14 generated rows. Regenerating via
+# scripts/gen-row-tests.mjs from this artifact reproduces the embedded block
+# byte-for-byte.
+# Provenance artifact: scripts/row-sources/bgnpcgn-sme-Latn-Latn-1984.json (14 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "Ŋ" -> "Ń"
+  "ŋ" -> "ń"
+  "Á" -> "Á"
+  "á" -> "á"
+  "Č" -> "Č"
+  "č" -> "č"
+  "Đ" -> "Đ"
+  "đ" -> "đ"
+  "Š" -> "Š"
+  "š" -> "š"
+  "Ŧ" -> "Ŧ"
+  "ŧ" -> "ŧ"
+  "Ž" -> "Ž"
+  "ž" -> "ž"
 }
 
 stage main {

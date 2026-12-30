@@ -1,0 +1,26 @@
+{
+ "system": "bgnpcgn-isl-Latn-Latn-1964",
+ "rows": [
+  [
+   "Ð",
+   "Dh"
+  ],
+  [
+   "ð",
+   "dh"
+  ],
+  [
+   "Þ",
+   "Th"
+  ],
+  [
+   "þ",
+   "th"
+  ],
+  [
+   "guð",
+   "gudh"
+  ]
+ ],
+ "note": "Transliteration of Icelandic, BGN/PCGN 1947 System, p. 21 of the BGN Romanization Guide 1964; held source interscript-references/BGN_Romanization_Guide_1964/BGN_Romanization_Guide_1964_icelandic_1947.pdf (sha256 6ffd0c511664cd8d77a79fd8bee1b263920e88523b7d43f43a416a7b4869eaad). Extraction: the PDF is a one-page Google-digitized image scan (no usable text layer; OCR layer is \\x01 garbage); the printed table and footnote were read from rendered page images (150-400 dpi crops). The table gives two rows: Ð, ð (edh) -> dh and Þ, þ (thorn) -> th, with the footnote *Edh never occurs as the initial letter of a word. Testing frame: the table prints lowercase transliteration values for both cases; the bare uppercase letters are transcribed with the capitalised values Dh/Th and the lowercase letters with dh/th (the map capitalises uppercase source letters and all-caps contexts as its hand tests show: Þakka -> Thakka, GOÐAN DAGINN -> GODHAN DAGINN). The footnote is tested in the medial/final word frame guð -> gudh. The installed interscript runtime (interscript 3.9.6 Ruby gem, native engine) classified every candidate row; every generated row's value is the printed value (or the printed value composed with the frame), verified byte-identical at runtime. Findings: none; all 4 printed letter rows and the footnote frame pass. Bookkeeping: 2 printed table rows (4 case cells) + 1 footnote frame = 5 generated rows. Regenerating via scripts/gen-row-tests.mjs from this artifact reproduces the embedded block byte-for-byte."
+}
