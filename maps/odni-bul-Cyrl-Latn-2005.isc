@@ -19,6 +19,79 @@ tests {
    "град" ->  "grad"
    "аз държа" ->  "az durzha"
    "Ядеш хляба с чубрица" ->  "Yadesh khlyaba s chubritsa"
+# Exhaustive per-row tests for odni-bul-Cyrl-Latn-2005, generated from the source
+# document's table.
+# Source: Intelligence Community (IC) Standard for the Transliteration of
+# Bulgarian Personal Names (2005 edition); held source
+# interscript-private-references/odni/Bulgarian_IC_Standard.doc (sha256
+# b11fde14b59924285a2f66e2481f1b191f4681961bfafb08d00ab6285ad6b32f).
+# Extraction: Word .doc table read with antiword -w 0 and cross-checked with
+# textutil and the converted HTML table; every cell transcribed. Each
+# printed cell gives both cases (e.g. "А а | A a"); transcribed as two rows
+# per cell (upper -> upper value, lower -> lower value), 30 cells -> 60
+# rows. 0 findings.
+# Provenance artifact: scripts/row-sources/odni-bul-Cyrl-Latn-2005.json (60 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "А" -> "A"
+  "а" -> "a"
+  "Б" -> "B"
+  "б" -> "b"
+  "В" -> "V"
+  "в" -> "v"
+  "Г" -> "G"
+  "г" -> "g"
+  "Д" -> "D"
+  "д" -> "d"
+  "Е" -> "E"
+  "е" -> "e"
+  "Ж" -> "Zh"
+  "ж" -> "zh"
+  "З" -> "Z"
+  "з" -> "z"
+  "И" -> "I"
+  "и" -> "i"
+  "Й" -> "Y"
+  "й" -> "y"
+  "К" -> "K"
+  "к" -> "k"
+  "Л" -> "L"
+  "л" -> "l"
+  "М" -> "M"
+  "м" -> "m"
+  "Н" -> "N"
+  "н" -> "n"
+  "О" -> "O"
+  "о" -> "o"
+  "П" -> "P"
+  "п" -> "p"
+  "Р" -> "R"
+  "р" -> "r"
+  "С" -> "S"
+  "с" -> "s"
+  "Т" -> "T"
+  "т" -> "t"
+  "У" -> "U"
+  "у" -> "u"
+  "Ф" -> "F"
+  "ф" -> "f"
+  "Х" -> "Kh"
+  "х" -> "kh"
+  "Ц" -> "Ts"
+  "ц" -> "ts"
+  "Ч" -> "Ch"
+  "ч" -> "ch"
+  "Ш" -> "Sh"
+  "ш" -> "sh"
+  "Щ" -> "Sht"
+  "щ" -> "sht"
+  "Ъ" -> "U"
+  "ъ" -> "u"
+  "Ь" -> "Y"
+  "ь" -> "y"
+  "Ю" -> "Yu"
+  "ю" -> "yu"
+  "Я" -> "Ya"
+  "я" -> "ya"
 }
 
 stage main {

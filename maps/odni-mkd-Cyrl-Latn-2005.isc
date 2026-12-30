@@ -16,6 +16,87 @@ metadata {
 tests {
    "Билјана" ->  "Biljana"
    "Душко" ->  "Dushko"
+# Exhaustive per-row tests for odni-mkd-Cyrl-Latn-2005, generated from the source
+# document's table.
+# Source: Intelligence Community (IC) Standard for the Transliteration of
+# Macedonian Personal Names (2005 edition); held source
+# interscript-private-references/odni/Macedonian_IC_Standard.doc (sha256
+# 3abf0ad09daf7bdc521c5382604853a9d46ffc818d896e8ae3b9df62572de064).
+# Extraction: Word .doc table read with antiword -w 0 and cross-checked with
+# textutil and the converted HTML table; every cell transcribed. Each
+# printed cell gives both cases (e.g. "Б б | B b"); transcribed as two rows
+# per cell, 31 letter cells -> 62 rows. The dze row's letter cell prints
+# "Ss" — the same substitute-glyph rendering of Cyrillic Ѕ ѕ recorded for
+# Annex H in the odni-mkd-Cyrl-Latn-2015 artifact (the Macedonian alphabet
+# has no Latin S between З and И, and the value cell is "Dz dz");
+# transcribed as Ѕ -> Dz / ѕ -> dz. Skipped printed rows: ’ (apostrophe
+# sign) — printed value cell "[Not represented]" — instruction cell, no
+# romanization value; observation: the delegated odni-mkd-Cyrl-Latn-2015
+# rules delete ’ (empty output), consistent with the cell. 0 findings.
+# Provenance artifact: scripts/row-sources/odni-mkd-Cyrl-Latn-2005.json (62 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "А" -> "A"
+  "а" -> "a"
+  "Б" -> "B"
+  "б" -> "b"
+  "В" -> "V"
+  "в" -> "v"
+  "Г" -> "G"
+  "г" -> "g"
+  "Д" -> "D"
+  "д" -> "d"
+  "Ѓ" -> "Gj"
+  "ѓ" -> "gj"
+  "Е" -> "E"
+  "е" -> "e"
+  "Ж" -> "Zh"
+  "ж" -> "zh"
+  "З" -> "Z"
+  "з" -> "z"
+  "Ѕ" -> "Dz"
+  "ѕ" -> "dz"
+  "И" -> "I"
+  "и" -> "i"
+  "Ј" -> "J"
+  "ј" -> "j"
+  "К" -> "K"
+  "к" -> "k"
+  "Л" -> "L"
+  "л" -> "l"
+  "Љ" -> "Lj"
+  "љ" -> "lj"
+  "М" -> "M"
+  "м" -> "m"
+  "Н" -> "N"
+  "н" -> "n"
+  "Њ" -> "Nj"
+  "њ" -> "nj"
+  "О" -> "O"
+  "о" -> "o"
+  "П" -> "P"
+  "п" -> "p"
+  "Р" -> "R"
+  "р" -> "r"
+  "С" -> "S"
+  "с" -> "s"
+  "Т" -> "T"
+  "т" -> "t"
+  "Ќ" -> "Kj"
+  "ќ" -> "kj"
+  "У" -> "U"
+  "у" -> "u"
+  "Ф" -> "F"
+  "ф" -> "f"
+  "Х" -> "H"
+  "х" -> "h"
+  "Ц" -> "Ts"
+  "ц" -> "ts"
+  "Ч" -> "Ch"
+  "ч" -> "ch"
+  "Џ" -> "Dzh"
+  "џ" -> "dzh"
+  "Ш" -> "Sh"
+  "ш" -> "sh"
 }
 
 dependency "odni-mkd-Cyrl-Latn-2015" as cyrllatn
