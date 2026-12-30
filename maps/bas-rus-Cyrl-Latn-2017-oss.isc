@@ -37,6 +37,87 @@ tests {
    "Ручьи" ->  "Ruchyi"
    "Каньон" ->  "Kanyon"
    "Бельэтаж" ->  "Bely`etazh"
+# Exhaustive per-row tests for bas-rus-Cyrl-Latn-2017-oss, generated from the source
+# document's table.
+# Source: Streamlined Romanization of Russian Cyrillic, Lyubomir Ivanov,
+# Contrastive Linguistics XLII (2017), no. 2, pp. 66-73 (PDF pp. 1-10):
+# Optimized Streamlined System graphemic correspondences scheme (p. 68, PDF
+# p. 5), the printed example text (pp. 68-69, PDF pp. 5-6; prose, already
+# exercised by the map's existing hand test), and the sample-words
+# comparison table (p. 70, PDF p. 7, 'Optimized Streamlined' column); held
+# source interscript-references/bas/bas-rus-Cyrl-Latn.pdf (sha256
+# 013c4fa5523e2f9a1080f386d72aac0e9a5fcc246a2934ebd01640a4a0af6bc8).
+# Extraction: the PDF text layer is clean digital text; every letter and the
+# special symbols ` (U+0060), " (U+0022) and ' (U+0027) were cross-checked
+# against the 150-dpi rendered pages (bas-05 / bas-07) and the
+# correspondence scheme's line breaks followed. Rows in document order: 29
+# direct letter rows (а-ы, including ъ -> " and ы -> `i), the 5
+# ь-before-vowel context frames from the printed context list "ь (before е,
+# ё, и, o, э) -> y" (ье -> ye, ьё -> y``e, ьи -> yi, ьо -> yo, ьэ -> y`e), ь
+# (otherwise) -> ', then э -> `e, ю, я (38 rows), plus the 11 sample words
+# from the p. 70 table = 49 generated rows. The printed ь-before context
+# list has a LATIN o (U+006F) as its 4th vowel where the others are Cyrillic
+# (е U+0435, ё U+0451, и U+0438, э U+044D) - a print case/script slip; the
+# ьо frame uses the Cyrillic о the rule intends (the map's rule lists
+# Cyrillic Оо). The print's "(or none)" alternatives for ъ and ь (otherwise)
+# are not tested: the map encodes the non-empty primary symbols " and ',
+# which are the printed first options. The correspondence scheme prints
+# lowercase letters only (no uppercase rows); the map's uppercase rules are
+# not transcribed. No map-vs-source differences: every generated row matches
+# the print byte-for-byte at runtime (interscript 3.9.6 Ruby gem, native
+# engine). Regenerating via scripts/gen-row-tests.mjs from this artifact
+# reproduces the embedded block byte-for-byte.
+# Provenance artifact: scripts/row-sources/bas-rus-Cyrl-Latn-2017-oss.json (49 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "а" -> "a"
+  "б" -> "b"
+  "в" -> "v"
+  "г" -> "g"
+  "д" -> "d"
+  "е" -> "e"
+  "ё" -> "``e"
+  "ж" -> "zh"
+  "з" -> "z"
+  "и" -> "i"
+  "й" -> "y"
+  "к" -> "k"
+  "л" -> "l"
+  "м" -> "m"
+  "н" -> "n"
+  "о" -> "o"
+  "п" -> "p"
+  "р" -> "r"
+  "с" -> "s"
+  "т" -> "t"
+  "у" -> "u"
+  "ф" -> "f"
+  "х" -> "h"
+  "ц" -> "ts"
+  "ч" -> "ch"
+  "ш" -> "sh"
+  "щ" -> "shch"
+  "ъ" -> "\""
+  "ы" -> "`i"
+  "ье" -> "ye"
+  "ьё" -> "y``e"
+  "ьи" -> "yi"
+  "ьо" -> "yo"
+  "ьэ" -> "y`e"
+  "ь" -> "'"
+  "э" -> "`e"
+  "ю" -> "yu"
+  "я" -> "ya"
+  "эх" -> "`eh"
+  "тройка" -> "troyka"
+  "птица" -> "ptitsa"
+  "выдумал" -> "v`idumal"
+  "любит" -> "lyubit"
+  "хитрый" -> "hitr`iy"
+  "схвачен" -> "shvachen"
+  "ямщик" -> "yamshchik"
+  "чёрт" -> "ch``ert"
+  "вихрем" -> "vihrem"
+  "только" -> "tol'ko"
 }
 
 stage main {

@@ -26,6 +26,138 @@ tests {
    "रुसमा उत्कृष्ट" ->  "rusmā utakṛiṣaṭ"
    "वाणिज्य" ->  "vāṇijay"
    "अंक विद्या" ->  "aṅk vidayā"
+# Exhaustive per-row tests for dos-nep-Deva-Latn-1997, generated from the source
+# document's table.
+# Source: Transliteration and Translation System for Nepal, Survey
+# Department, Ministry of Land Management, Cooperatives and Poverty
+# Alleviation, Government of Nepal (map `dos` 1997), single-page table
+# (Consonant Alphabets rows 1-36; Vowel Alphabets rows 1-11; Other Signs for
+# Transliteration); held source
+# interscript-references/nepal/translation2.pdf (sha256
+# 738aff03ad39fd66decb103355e3ebb11ebe8307d0d470488ee0f774fa99a0d5).
+# Extraction: the Devanagari cells are legacy Preeti-font text whose ASCII
+# text layer is garbled (e.g. क = 's', ङ = '0f'); every cell was read from
+# rendered page images (150/400/600 dpi row and sign crops) and
+# cross-checked against the text-layer positions. The table prints two value
+# columns (ROMAN TRANSLITERATION and ROMAN TRANSLATION); the transliteration
+# column is transcribed (the map is a transliteration map; e.g. ज्ञ -> jñ vs
+# translation gy). Testing frame: consonant cells are instantiated bare as
+# printed (the print's transliteration carries no inherent a: क -> k); the
+# 11 independent vowel rows are transcribed bare; the 10 vowel-sign rows are
+# tested in the carrier frame क + printed sign (का कि की कु कू कृ के कै को
+# कौ; the अ row's SIGN cell is blank - the inherent vowel is covered by the
+# bare consonant cells); the visarga row is tested in the frame अः -> ah;
+# the anusvara rule in the printed context frames अं + each listed
+# consonant. Glyph notes: the visarga is typeset as a colon-like Arial ':' ;
+# the candrabindu sign is the Preeti 'F' glyph (crescent with dot); the
+# anusvara sign is the Preeti '+' glyph (a small dot/diamond, NOT the
+# virama). Print anomaly (recorded, not a map difference): the ṇ line of the
+# anusvara rule prints 'ṇ before t, th, d, and dh' with plain t/d (the same
+# glyphs as the following n line) - the underdots on the cerebral stops did
+# not print; the frames use the cerebral letters ट ठ ड ढ the rule intends
+# (and the Devanagari quotation in the map notes gives). Map note-vs-print:
+# the map's own notes quote the last anusvara line as 'ṁ before य, र, ल, व,
+# श, ष, स' (with ष, without ह) while the print reads 'ṁ before y, r, l, v,
+# sh, s, h' (no ṣ, with h); the frames follow the PRINT (y, r, l, v, sh, s,
+# h). Findings (map-vs-source; rows EXCLUDED from the generated tests, never
+# forced green; 0 rules changed; the DOS map adds only ः -> h and delegates
+# the rest to bgnpcgn-nep-Deva-Latn-2011): 1. CANDRABINDU ँ (Other Signs row
+# 2): the print gives 'is rendered by ~ over the vowel affected'; the map
+# (inherited bgnpcgn-nep-Deva-Latn-2011 rule ँ -> ~) emits an ASCII tilde
+# AFTER the vowel instead of a combining tilde over it: अँ -> a~, कँ -> k~,
+# जाँ -> jā~. The DOS map's existing hand test (जाँदै -> jā~dai) pins the
+# same ASCII convention. 2. ANUSVARA BEFORE y, r, l, v, sh, s, h (Other
+# Signs row 3, last line): the print gives ṁ (m with dot ABOVE, U+1E41)
+# before y, r, l, v, sh, s, h; the dependency has no rule for these contexts
+# and falls back to its generic ं -> ṃ (m with dot BELOW, composed ṃ
+# U+1E43): अंय -> aṃy, अंर -> aṃr, अंल -> aṃl, अंव -> aṃv, अंश -> aṃsh, अंस
+# -> aṃs, अंह -> aṃh. All 16 class-nasal frames (ṅ before k kh g gh; ñ
+# before ch chh j jh; ṇ before ṭ ṭh ḍ ḍh; n before t th d dh) PASS and are
+# generated. व prints 'v/w' in the transliteration column: the map emits v
+# (the first printed option); the w variant has no rule. Bookkeeping: 36
+# consonant rows (all generated) + 11 independent vowel rows (all generated)
+# + 10 vowel-sign frames (all generated) + visarga frame (1 generated) +
+# anusvara 16 class frames (16 generated; the 7 ṁ frames are finding 2) = 74
+# generated rows in the rows array (36 + 11 + 10 + 1 + 16); the candrabindu
+# row is finding 1 (0 generated). 82 embedded tests in total with the 8
+# existing hand tests. Regenerating via scripts/gen-row-tests.mjs from this
+# artifact reproduces the embedded block byte-for-byte.
+# Provenance artifact: scripts/row-sources/dos-nep-Deva-Latn-1997.json (74 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "क" -> "k"
+  "ख" -> "kh"
+  "ग" -> "g"
+  "घ" -> "gh"
+  "ङ" -> "ṅ"
+  "च" -> "ch"
+  "छ" -> "chh"
+  "ज" -> "j"
+  "झ" -> "jh"
+  "ञ" -> "ñ"
+  "ट" -> "ṭ"
+  "ठ" -> "ṭh"
+  "ड" -> "ḍ"
+  "ढ" -> "ḍh"
+  "ण" -> "ṇ"
+  "त" -> "t"
+  "थ" -> "th"
+  "द" -> "d"
+  "ध" -> "dh"
+  "न" -> "n"
+  "प" -> "p"
+  "फ" -> "ph"
+  "ब" -> "b"
+  "भ" -> "bh"
+  "म" -> "m"
+  "य" -> "y"
+  "र" -> "r"
+  "ल" -> "l"
+  "व" -> "v"
+  "श" -> "sh"
+  "ष" -> "ṣ"
+  "स" -> "s"
+  "ह" -> "h"
+  "क्ष" -> "kṣ"
+  "त्र" -> "tr"
+  "ज्ञ" -> "jñ"
+  "अ" -> "a"
+  "आ" -> "ā"
+  "इ" -> "i"
+  "ई" -> "ī"
+  "उ" -> "u"
+  "ऊ" -> "ū"
+  "ऋ" -> "ṛi"
+  "ए" -> "e"
+  "ऐ" -> "ai"
+  "ओ" -> "o"
+  "औ" -> "au"
+  "का" -> "kā"
+  "कि" -> "ki"
+  "की" -> "kī"
+  "कु" -> "ku"
+  "कू" -> "kū"
+  "कृ" -> "kṛi"
+  "के" -> "ke"
+  "कै" -> "kai"
+  "को" -> "ko"
+  "कौ" -> "kau"
+  "अः" -> "ah"
+  "अंक" -> "aṅk"
+  "अंख" -> "aṅkh"
+  "अंग" -> "aṅg"
+  "अंघ" -> "aṅgh"
+  "अंच" -> "añch"
+  "अंछ" -> "añchh"
+  "अंज" -> "añj"
+  "अंझ" -> "añjh"
+  "अंट" -> "aṇṭ"
+  "अंठ" -> "aṇṭh"
+  "अंड" -> "aṇḍ"
+  "अंढ" -> "aṇḍh"
+  "अंत" -> "ant"
+  "अंथ" -> "anth"
+  "अंद" -> "and"
+  "अंध" -> "andh"
 }
 
 dependency "bgnpcgn-nep-Deva-Latn-2011" as devalatn
