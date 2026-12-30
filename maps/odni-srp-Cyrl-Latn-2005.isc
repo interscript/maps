@@ -25,6 +25,79 @@ tests {
    "Пролеће" ->  "Prolece"
    "Понедељак" ->  "Ponedeljak"
    "Горња Ваганица" ->  "Gornja Vaganica"
+# Exhaustive per-row tests for odni-srp-Cyrl-Latn-2005, generated from the source
+# document's table.
+# Source: Intelligence Community (IC) Standard for the Transliteration of
+# Serbian Cyrillic Personal Names (2005 edition); held source
+# interscript-private-references/odni/Serbian_IC_Standard.doc (sha256
+# 7c7779e045add626ade0ffb5dc40bc2f9c093fdcae3939c478e824d3fc28324f).
+# Extraction: Word .doc table read with antiword -w 0 and cross-checked with
+# textutil and the converted HTML table; every cell transcribed. Each
+# printed cell gives both cases (e.g. "А а | A a"); transcribed as two rows
+# per cell (upper -> upper value, lower -> lower value), 30 cells -> 60
+# rows. 0 findings.
+# Provenance artifact: scripts/row-sources/odni-srp-Cyrl-Latn-2005.json (60 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "А" -> "A"
+  "а" -> "a"
+  "Б" -> "B"
+  "б" -> "b"
+  "В" -> "V"
+  "в" -> "v"
+  "Г" -> "G"
+  "г" -> "g"
+  "Д" -> "D"
+  "д" -> "d"
+  "Ђ" -> "Dj"
+  "ђ" -> "dj"
+  "Е" -> "E"
+  "е" -> "e"
+  "Ж" -> "Z"
+  "ж" -> "z"
+  "З" -> "Z"
+  "з" -> "z"
+  "И" -> "I"
+  "и" -> "i"
+  "Ј" -> "J"
+  "ј" -> "j"
+  "К" -> "K"
+  "к" -> "k"
+  "Л" -> "L"
+  "л" -> "l"
+  "Љ" -> "Lj"
+  "љ" -> "lj"
+  "М" -> "M"
+  "м" -> "m"
+  "Н" -> "N"
+  "н" -> "n"
+  "Њ" -> "Nj"
+  "њ" -> "nj"
+  "О" -> "O"
+  "о" -> "o"
+  "П" -> "P"
+  "п" -> "p"
+  "Р" -> "R"
+  "р" -> "r"
+  "С" -> "S"
+  "с" -> "s"
+  "Т" -> "T"
+  "т" -> "t"
+  "Ћ" -> "C"
+  "ћ" -> "c"
+  "У" -> "U"
+  "у" -> "u"
+  "Ф" -> "F"
+  "ф" -> "f"
+  "Х" -> "H"
+  "х" -> "h"
+  "Ц" -> "C"
+  "ц" -> "c"
+  "Ч" -> "C"
+  "ч" -> "c"
+  "Џ" -> "Dz"
+  "џ" -> "dz"
+  "Ш" -> "S"
+  "ш" -> "s"
 }
 
 dependency "odni-srp-Cyrl-Latn-2015" as cyrllatn
