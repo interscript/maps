@@ -22,6 +22,60 @@ tests {
    "Göttingen" ->  "Goettingen"
    "Gütersloh" ->  "Guetersloh"
    "Mährisch-Ostrau" ->  "Maehrisch-Ostrau"
+# Exhaustive per-row tests for bgnpcgn-deu-Latn-Latn-2000, generated from the source
+# document's table.
+# Source: Roman-Script Spelling Conventions, GERMAN BGN/PCGN 2000 Agreement,
+# p. 1; held source interscript-references/bgn-pcgn/ROMAN-SCRIPT SPELLING
+# CONVENTIONS.pdf (sha256
+# 0f33b659421737f860f6b5443e13d4b05bcb728fc47260c1aa562072c32291a3).
+# Extraction: the PDF text layer is real Unicode throughout (Acrobat
+# PDFMaker 11, checked October 2017); the section was cross-checked against
+# the rendered page image. The section is prose, not a table: it prints the
+# special letter β, known as eszett, with its own Unicode annotation 03B2
+# (Greek small beta, U+03B2) and states that it occurs only in word-medial
+# and word-final positions, is lowercase only, and when a word and/or a name
+# is written entirely in uppercase letters it is always rendered as SS;
+# where β cannot be reproduced the digraph ss may be substituted; and where
+# the vowel letters ä (U+00E4), ö (U+00F6), ü (U+00FC) cannot be reproduced
+# the alternate spellings ae, oe, ue may be substituted. Testing frame: the
+# map implements the permitted substitute forms (its hand tests confirm:
+# Dein weiβes Fleisch -> Dein weisses Fleisch, Göttingen -> Goettingen,
+# Gütersloh -> Guetersloh, Mährisch-Ostrau -> Maehrisch-Ostrau, GROβSTÄDTE
+# -> GROSSSTAEDTE); the printed letter pairs are tested in both cases (ä ->
+# ae, ö -> oe, ü -> ue and uppercase counterparts Ä -> Ae, Ö -> Oe, Ü -> Ue;
+# β -> ss), and the printed all-uppercase-word rule for β is tested in the
+# medial word frame GROβE -> GROSSE. Note that the document itself prints
+# Greek beta U+03B2 (not German eszett U+00DF) and the map keys U+03B2;
+# U+00DF is outside the printed scope. The installed interscript runtime
+# (interscript 3.9.6 Ruby gem, native engine) classified every candidate
+# row; every generated row's value is the printed substitution or rule
+# value, verified byte-identical at runtime. Findings (map-vs-source;
+# transcribed rows EXCLUDED from the generated tests, never forced green;
+# record for the maps-fix pipeline; 0 rules changed): 1. ALL-UPPERCASE
+# WORD-FINAL β (p. 1 Note 1): the text states that β occurs in word-medial
+# and word-final positions and that when a word and/or a name is written
+# entirely in uppercase letters it is always rendered as SS. The map's
+# uppercase rule (from β + capture(upper) to SS + ref(1) before any(upper))
+# only fires when an uppercase letter follows β: the all-caps word-final
+# frame GROβ -> GROss (print GROSS) and Aβ -> Ass (print ASS) diverge, while
+# the medial frame GROβE -> GROSSE and the existing hand test GROβSTÄDTE ->
+# GROSSSTAEDTE pass. Note also that no all-uppercase rule is stated for
+# ä/ö/ü (the map's adjacent-uppercase rules give ÄÖÜ -> AeOEUe); no row was
+# transcribed for that unstated case. Bookkeeping: 4 printed letter pairs
+# (β, ä, ö, ü) + 3 uppercase counterparts + 1 all-caps frame = 8 generated
+# rows; 2 failed frames (GROβ, Aβ) recorded in finding 1. Regenerating via
+# scripts/gen-row-tests.mjs from this artifact reproduces the embedded block
+# byte-for-byte.
+# Provenance artifact: scripts/row-sources/bgnpcgn-deu-Latn-Latn-2000.json (8 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "ä" -> "ae"
+  "ö" -> "oe"
+  "ü" -> "ue"
+  "β" -> "ss"
+  "Ä" -> "Ae"
+  "Ö" -> "Oe"
+  "Ü" -> "Ue"
+  "GROβE" -> "GROSSE"
 }
 
 dependency "posix"
