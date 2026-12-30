@@ -26,6 +26,109 @@ tests {
    "Ева" ->  "Eva"
    "Васiльева" ->  "Vasileva"
    "Адъютантов" ->  "Adjutantov"
+# Exhaustive per-row tests for mvd-rus-Cyrl-Latn-2010, generated from the source
+# document's table.
+# Source: Resolution of the Ministry of Internal Affairs of the Republic of
+# Belarus of 9 October 2008 No. 288 "On approval of the Instructions for
+# transliteration of surnames and proper names of citizens of the Republic
+# of Belarus when their personal data are included in the population
+# register" (registered in the National Register of Legal Acts 23.10.2008,
+# No. 8/19678), official publication pravo.by 2008-261, pp. 81-92 (fetched
+# 2026-12-30 from https://pravo.by/pdf/2008-261/2008-261(081-092).pdf,
+# sha256 ba87e7799a7717cffa3745d61b7b5912734a87f64ec52909464a7f184634dd18;
+# text layer, cross-checked against the levonevsky full text
+# http://pravo.levonevsky.org/bazaby09/sbor01/text01600.htm, sha256
+# f55d2ad5806a99ac43137ae0d471ee5a0d966f94c05d4648e3e529a3fe04a51d). The
+# Appendix table "Таблица транслитерации букв белорусского и русского
+# алфавитов буквами латиницы" has 35 numbered rows (1 А ... 35 ’): row 6 Е,
+# row 7 Ё, row 30 Ъ, row 32 Ю, row 33 Я carry parenthesis clauses for
+# Belarusian ("кроме белорусского, где ...") with printed examples, and п. 5
+# (note) gives the soft-sign forms дзь – dź, зь – ź, ль – ĺ, нь – ń, сь – ś,
+# ць – ć. The Roman column prints every value in capitals (A, B, ZH, KH, TS
+# ...); the table's own Examples column prints word-initial title case
+# (Jeva, Vasilionak, Adjutantov, Liubow, Charniak), which is how the maps
+# realize the values; the artifact transcribes the printed values in that
+# case. No Ь row is printed (covered by п. 5).For the 2010 map the source is
+# the Resolution of the Ministry of Internal Affairs of the Republic of
+# Belarus of 28 June 2010 No. 200 "On approval of the Instruction on the
+# organization of work of units of citizenship and migration of internal
+# affairs bodies on the issuance, registration, exchange, invalidation,
+# seizure, storage and destruction of a passport of a citizen of the
+# Republic of Belarus" (registered 8/22721; pravo.by document id W21022721;
+# full text fetched 2026-12-30 from
+# http://pravo.levonevsky.org/bazaby11/republic05/text727.htm, sha256
+# 5971dad6463c7b43407d579ecd20e047ead56c72e80bb281d88473459bffd52b; the
+# pravo.by URL returned HTTP 403). The 2010 resolution prints NO
+# transliteration table: it incorporates the 2008 No. 288 instruction by
+# reference and adds (p. 15 of the instruction): if the applicant supplies
+# no Latin transcription, automatic transliteration from Belarusian to
+# English is performed per the ICAO recommendations, with the Belarusian
+# letter "Г" written as Latin "H"; superscript signs and punctuation are not
+# allowed (the apostrophe excepted in Belarusian and Latin spelling). The
+# rows below therefore transcribe the 2008 Appendix table rows for the
+# Belarusian alphabet with the 2010 amendments applied: Г -> H, the 2008
+# note-5 acute suppressed (no superscript signs: дзь -> dz, зь -> z, ль ->
+# l, нь -> n, сь -> s, ць -> ts), and the map's inherited behaviour verified
+# at runtime.
+# This artifact is for the RUSSIAN-alphabet map mvd-rus-Cyrl-Latn-2010
+# (dependency wrapper over mvd-rus-Cyrl-Latn-2008 that strips combining
+# acutes): the printed default (Russian) values for rows 6 Е (E), 7 Ё (E),
+# 30 Ъ (J), 32 Ю (IU), 33 Я (IA) and the Russian-applicable examples; the
+# note-5 frames use the 2010 no-superscript forms (дз, з, л, н, с, ц + ь ->
+# ь dropped, i.e. дзь -> dz ... ць -> ts). Testing frame and runtime
+# verification as for 2008. Findings (map-vs-source; excluded; 0 rules
+# changed): 1. И (row 10, printed I): no rule for И/и; runtime unchanged. 2.
+# Ў (row 34, printed W): the inherited doubled-backslash rule never fires;
+# runtime unchanged. Bookkeeping: 27 single-valued letter rows + 5
+# multi-valued default rows + 6 note-5 (2010 no-acute) frames + 5 printed
+# example rows = 43 generated rows; findings 1-2 excluded; 0 duplicates.
+# Regenerating via scripts/gen-row-tests.mjs from this artifact reproduces
+# the embedded block byte-for-byte.
+# Provenance artifact: scripts/row-sources/mvd-rus-Cyrl-Latn-2010.json (43 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "А" -> "A"
+  "Б" -> "B"
+  "В" -> "V"
+  "Д" -> "D"
+  "Ж" -> "Zh"
+  "З" -> "Z"
+  "І" -> "I"
+  "Й" -> "J"
+  "К" -> "K"
+  "Л" -> "L"
+  "М" -> "M"
+  "Н" -> "N"
+  "О" -> "O"
+  "П" -> "P"
+  "Р" -> "R"
+  "С" -> "S"
+  "Т" -> "T"
+  "У" -> "U"
+  "Ф" -> "F"
+  "Х" -> "Kh"
+  "Ц" -> "Ts"
+  "Ч" -> "Ch"
+  "Ш" -> "Sh"
+  "Щ" -> "Shch"
+  "Ы" -> "Y"
+  "Э" -> "E"
+  "Г" -> "G"
+  "Е" -> "E"
+  "Ё" -> "E"
+  "Ю" -> "Iu"
+  "Я" -> "Ia"
+  "Ъ" -> "J"
+  "дзь" -> "dz"
+  "зь" -> "z"
+  "ль" -> "l"
+  "нь" -> "n"
+  "сь" -> "s"
+  "ць" -> "ts"
+  "Адъютантов" -> "Adjutantov"
+  "Любоў" -> "Liubow"
+  "В’юноў" -> "Vjunow"
+  "Чарняк" -> "Charniak"
+  "Дар’я" -> "Darja"
 }
 
 dependency "mvd-rus-Cyrl-Latn-2008" as cyrllatn
