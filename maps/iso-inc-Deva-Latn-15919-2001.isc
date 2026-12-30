@@ -40,6 +40,116 @@ tests {
    "उपमुख्यमंत्र्यांची 'मोठी' घोषणा; राज्यात केंद्राच्या कृषी व कामगार विधेयकाची अंमलबजावणी नाही" ->  "upamaukhayamaṁtarayaāṁcaī 'maoṭhaī' ghaoṣaṇaā; raājayaāta kaeṁdaraācayaā kaṛṣaī va kaāmagaāra vaidhaeyakaācaī aṁmalabajaāvaṇaī naāhaī"
    "ग्वालियर बन रहा देश का नया जामताड़ा, ऑनलाइन ठगी के कई गिरोह का पर्दाफाश" ->  "gavaālaiyara bana rahaā daeśa kaā nayaā jaāmataāड़ā, ônalaāina ṭhagaī kae kaī gairaoha kaā paradaāphaāśa"
    "२४ घण्टामा कोरोनाबाट ६ जनाको मृत्यु, मृतककाे संख्या ४ सय ५९ पुग्यो" ->  "24 ghaṇaṭaāmaā kaoraonaābaāṭa 6 janaākao maṛtayau, maṛtakakaāe saṁkhayaā 4 saya 59 paugayao"
+# Exhaustive per-row tests for iso-inc-Deva-Latn-15919-2001, generated from the source
+# document's table.
+# Source: ISO 15919:2001(E), Information and documentation --
+# Transliteration of Devanagari and related Indic scripts into Latin
+# characters, clause 7 Table 1 -- Transliteration of Devanagari script, p. 6
+# (refs 005-061, including 096/097, 048a, 088-094, 001-003b); held source
+# interscript-private-references/iso/ISO-15919-2001.pdf (sha256
+# f7e343601864167d311a956e5ba4a3acbeb27ea98d967d4685e96f4e42084a90).
+# Extraction: the PDF is a Word/Acrobat Distiller file whose Indic text
+# layer uses custom font encodings (garbled); every Indic cell and diacritic
+# was transcribed from rendered 300-2400 dpi page/cell images, and every
+# transliteration cell was decoded from the embedded typeface glyph names in
+# the PDF content stream (TT36Fo00: runderring, runderringmacron,
+# lunderring, lunderringmacron, sunderdot, tunderdot, dunderdot, nunderdot,
+# lunderdot, khunderbar, hunderbar, hunderbreve, rbreve, moverdot,
+# mcandrabindu, quoteright, ...) and cross-checked visually. Testing frame:
+# the printed vowel rows give both the independent vowel and the dependent
+# sign (dotted-circle placeholder U+25CC is not transcribed); both are
+# transcribed as rows. Consonant cells are the bare consonant with inherent
+# a, transcribed as printed. Ref 003a's Indic cell is typeset in the PDF as
+# a Latin X (Helvetica) and ref 003b as a Devanagari-font upadhmaniya glyph;
+# the Vedic signs are keyed as U+1CF5/U+1CF6 per the base map notes and
+# those keys are used. This map is a wrapper over
+# iso-san-Deva-Latn-15919-2001 (identical stage and outputs verified).
+# Findings (map-vs-source; transcribed rows EXCLUDED from the generated
+# tests, never forced green; 0 rules changed): 1. VOCALIC R/L PRINT RING
+# BELOW (refs 011/096/012/097, independent vowel + dependent sign: 8 cells):
+# the print gives r with ring below (r U+0325), r with ring below + macron
+# (r U+0325 U+0304), l with ring below (l U+0325), l with ring below +
+# macron (l U+0325 U+0304) [glyph names runderring, runderringmacron,
+# lunderring, lunderringmacron]; the base map emits r with dot below / l
+# with dot below (U+1E5B/U+1E5D/U+1E37/U+1E39). 2. VEDIC H SIGNS (refs
+# 003a/003b, 2 cells): the print gives h with line below (U+1E96 = h U+0331)
+# and h with breve below (U+1E2B = h U+032E) [hunderbar/hunderbreve;
+# verified at 2400 dpi, no dot below]; the base map emits U+1E25 U+0331 and
+# U+1E25 U+032E (adds a dot below). 3. AVAGRAHA (ref 061, 1 cell): the print
+# gives the right single quotation mark U+2019 (Rule 15 footnote); the base
+# map emits colon + U+2019 (the Rule 15 disambiguated modern-text form).
+# Bookkeeping: 79 printed cells transcribed; 68 generated rows (all pass
+# byte-identical at runtime); 11 findings excluded; 0 duplicates.
+# Provenance artifact: scripts/row-sources/iso-inc-Deva-Latn-15919-2001.json (68 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "अ" -> "a"
+  "छ" -> "cha"
+  "व" -> "va"
+  "आ" -> "ā"
+  "ा" -> "ā"
+  "ज" -> "ja"
+  "श" -> "śa"
+  "इ" -> "i"
+  "ि" -> "i"
+  "झ" -> "jha"
+  "ष" -> "ṣa"
+  "ई" -> "ī"
+  "ी" -> "ī"
+  "ञ" -> "ña"
+  "स" -> "sa"
+  "उ" -> "u"
+  "ु" -> "u"
+  "ट" -> "ṭa"
+  "ह" -> "ha"
+  "ऊ" -> "ū"
+  "ू" -> "ū"
+  "ठ" -> "ṭha"
+  "क़" -> "qa"
+  "ड" -> "ḍa"
+  "ख़" -> "k͟ha"
+  "ढ" -> "ḍha"
+  "ग़" -> "ġa"
+  "ण" -> "ṇa"
+  "ज़" -> "za"
+  "त" -> "ta"
+  "ड़" -> "ṛa"
+  "ए" -> "e"
+  "े" -> "e"
+  "थ" -> "tha"
+  "ढ़" -> "ṛha"
+  "ऐ" -> "ai"
+  "ै" -> "ai"
+  "द" -> "da"
+  "फ़" -> "fa"
+  "ओ" -> "o"
+  "ो" -> "o"
+  "ध" -> "dha"
+  "ऱ्" -> "r̆"
+  "औ" -> "au"
+  "ौ" -> "au"
+  "न" -> "na"
+  "ळ" -> "ḷa"
+  "ऍ" -> "ê"
+  "ॅ" -> "ê"
+  "प" -> "pa"
+  "ं" -> "ṁ"
+  "ऑ" -> "ô"
+  "ॉ" -> "ô"
+  "फ" -> "pha"
+  "ँ" -> "m̐"
+  "क" -> "ka"
+  "ब" -> "ba"
+  "ः" -> "ḥ"
+  "ख" -> "kha"
+  "भ" -> "bha"
+  "ग" -> "ga"
+  "म" -> "ma"
+  "घ" -> "gha"
+  "य" -> "ya"
+  "ङ" -> "ṅa"
+  "र" -> "ra"
+  "च" -> "ca"
+  "ल" -> "la"
 }
 
 dependency "iso-san-Deva-Latn-15919-2001" as devalatn
