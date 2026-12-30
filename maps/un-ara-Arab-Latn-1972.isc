@@ -101,6 +101,108 @@ tests {
 
   # Note: UN card expects "Al" to be lowercase, but it would break other tests
    "جَزيرة العَرَب" ->  "Jazyrat al ‘Arab"
+# Exhaustive per-row tests for un-ara-Arab-Latn-1972, generated from the source
+# document's table.
+# Source: UN Romanization of Arabic for Geographical Names (1972), Report on
+# the Current Status of United Nations Romanization Systems for Geographical
+# Names, compiled by the UNGEGN Working Group on Romanization Systems,
+# Version 5.0, June 2018, Arabic section (romanization table, Notes, and
+# "Other systems of romanization"); held sources
+# interscript-references/ungegn/eki-wgrs/rom1_ar.htm (sha256
+# 8ee85cb11c5f08652a4132a979e7bfb68718ef7224b1f61172101217d2328227) and
+# interscript-references/ungegn/wgrr5arabic.pdf (sha256
+# 2a8c87e39864e12e6b1e35962309e58e7b7a6325ce183e86eda58c5b42a52348, same
+# report). The page prints the current UN system (2017, resolution XI/3)
+# table; the previous UN 1972 System (resolution II/8) is documented in
+# "Other systems of romanization": (ظ) romanized z̧ instead of d͟h, and the
+# cedilla (¸) was used instead of sub-macron (_) in all characters with
+# sub-macrons. The map notes record that the claimed 1972 table (obsolete
+# EKI obs_rom_vers/rom1_ar_v4_0.pdf) is not held and the 1972 rows were
+# verified against this 5.0 comparison section; the 1972 expected values
+# below are the printed current-table rows with those printed differences
+# applied (rows ح -> ḩ U+1E29, ص -> ş U+015F, ض -> ḑ U+1E11, ط -> ţ U+0163,
+# ظ -> z̧ U+007A U+0327), derived from the held printed source (not
+# fabricated). Extraction: HTML/PDF text layers are genuine Unicode and
+# every value was codepoint-checked. Testing frame: column 1 independent
+# consonants are tested after ب in the frame ب + letter (e.g. بح -> Bḩ): the
+# map has a word-initial capital postrule (bare ب -> B, بب -> Bb), so the
+# frame ب contributes its printed value b in word-initial capital form B,
+# followed by the row value. Columns 2-4 (initial/medial/final presentation
+# forms) are contextual glyph variants of the column-1 letter; the map
+# encodes them with the same romanization and they are not duplicated as
+# separate rows. Vowel/diphthong/diacritic rows 1-12: the printed tatweel ـ
+# stands for any consonant, so the frame consonant ب is substituted (بَ ->
+# Ba, بَوْ -> Baw, بَيْ -> Bay, بِ -> Bi, بُ -> Bu, بْ -> B (absence of
+# vowel, Note A), بَا -> Bā, بآ -> Bā (row 8 آ is the independent alif
+# madda, framed after ب so the printed lowercase ā is compared), بِي -> Bī,
+# بُو -> Bū, بَى -> Bá, بّ -> Bb (doubling, Note B)); row 1 ء (printed "’,
+# -" with Note A not romanized word-initially) is tested non-initially as بء
+# -> B’. Findings (map-vs-source; transcribed rows EXCLUDED from the
+# generated tests, never forced green; 0 rules changed): 1. ROW 2 ALIF (Note
+# B "Not romanized, but see romanizations accompanying alif in the table for
+# vowels"; printed value "-"): the map emits Ā (U+0100) for bare ا (and Bā
+# in the ب+ا frame). 2. NOTE A HAMZA WORD-INITIALLY ("Not romanized
+# word-initially"): the map emits ’ word-initially: ءب -> ’B (expected B
+# with the hamza omitted); bare ء -> ’. 3. NOTE C TA MARBUTA ("It is
+# romanized h, except in the construct form of feminine nouns, where it is
+# romanized t"): word-finally the map emits ah (بة -> Bah, expected Bh for
+# the bare rule h; the extra a is an inserted vowel not printed); in
+# construct context it does switch to t (مدرسة البنات -> Mdrsat al Bnāt).
+# The frame بة -> Bah is excluded as a finding. Out of scope / not
+# row-transcribed: the prose example words in the Notes (الشارقة Ash
+# Shāriqah, الزيتون Az Zaytūn, البلد Al Balad, منية الضنية Minyat Aḏ
+# Ḏinniyyah, جبلٌ Jabal, سهيلة S·haylah) are printed without full vowel
+# marks while their Latin forms supply unwritten vowels, and the map
+# transliterates only written characters (e.g. الزيتون -> Az Zytwn), so
+# these prose examples are not transcribed as rows; the "Other systems"
+# tables (BGN/PCGN 1956, I.G.N. 1973, ISO 233:1984, SES 1931) are other
+# systems. Bookkeeping: 29 consonant rows (rows 1, 3-29 = 28 frames
+# generated; row 2 excluded as a finding) + 12 vowel/diacritic rows (all 12
+# frames generated) = 41 table rows -> 40 generated rows (all pass
+# byte-identical at runtime); 3 findings excluded (row 2 alif bare, Note A
+# hamza initial ءب, Note C ta marbuta بة); 0 duplicates.
+# Provenance artifact: scripts/row-sources/un-ara-Arab-Latn-1972.json (40 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "بء" -> "B’"
+  "بب" -> "Bb"
+  "بت" -> "Bt"
+  "بث" -> "Bth"
+  "بج" -> "Bj"
+  "بح" -> "Bḩ"
+  "بخ" -> "Bkh"
+  "بد" -> "Bd"
+  "بذ" -> "Bdh"
+  "بر" -> "Br"
+  "بز" -> "Bz"
+  "بس" -> "Bs"
+  "بش" -> "Bsh"
+  "بص" -> "Bş"
+  "بض" -> "Bḑ"
+  "بط" -> "Bţ"
+  "بظ" -> "Bz̧"
+  "بع" -> "B‘"
+  "بغ" -> "Bgh"
+  "بف" -> "Bf"
+  "بق" -> "Bq"
+  "بك" -> "Bk"
+  "بل" -> "Bl"
+  "بم" -> "Bm"
+  "بن" -> "Bn"
+  "به" -> "Bh"
+  "بو" -> "Bw"
+  "بي" -> "By"
+  "بَ" -> "Ba"
+  "بَوْ" -> "Baw"
+  "بَيْ" -> "Bay"
+  "بِ" -> "Bi"
+  "بُ" -> "Bu"
+  "بَا" -> "Bā"
+  "بآ" -> "Bā"
+  "بِي" -> "Bī"
+  "بُو" -> "Bū"
+  "بَى" -> "Bá"
+  "بْ" -> "B"
+  "بّ" -> "Bb"
 }
 
 dependency "un-ara-Arab-Latn-2017" as arablatn
