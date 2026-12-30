@@ -65,6 +65,70 @@ tests {
   #
   # - source: აბჟაყვა
   #   expected: abzhaq’va
+# Exhaustive per-row tests for bgnpcgn-kat-Geor-Latn-1981, generated from the source
+# document's table.
+# Source: Romanization System for Georgian, BGN/PCGN 1981 System, p. 27 of
+# Romanization Systems and Policies, United States Board on Geographic
+# Names, 1994; held source
+# interscript-references/USBGN_Romanization_1994/USBGN_romanization_Georgian_1981.pdf
+# (sha256 90772c153494bf2feecf6f5358ea453bddbd46bddd7eed85dd3eaf98044f555b).
+# Extraction: the PDF is an image-only one-page scan (no text layer;
+# embedded 1275x1650 JPEG); the 33 printed rows were read from rendered page
+# images (300 dpi page, 400 dpi column crops, 200 dpi cross-check). The
+# Georgian cells are Mkhedruli in standard alphabet order (ა ბ გ დ ე ვ ზ თ ი
+# კ ლ მ ნ ო პ ჟ რ ს ტ უ ფ ქ ღ ყ შ ჩ ც ძ წ ჭ ხ ჯ ჰ). The apostrophe glyphs
+# are read as U+2019, matching the map's keys and its hand tests. The map
+# carries three additional rules for archaic letters ჱ (U+10F1 -> ey), ჲ
+# (U+10F2 -> j) and ჳ (U+10F4 -> q’) that are not printed in the 1981 table;
+# they are not transcribed as rows. Testing frame: each printed row is
+# tested as the bare Mkhedruli letter. The installed interscript runtime
+# (interscript 3.9.6 Ruby gem, native engine) classified every candidate
+# row; every generated row's value is the printed value, verified
+# byte-identical at runtime. Findings (map-vs-source; transcribed rows
+# EXCLUDED from the generated tests, never forced green; record for the
+# maps-fix pipeline; 0 rules changed): 1. კ ROMANIZATION (p. 27 row 10): the
+# print gives k (U+006B, no apostrophe); the map keys კ -> k’ (U+006B
+# U+2019): runtime კ -> k’. The 2009 Agreement's Note 1 independently
+# records that the 1981 system used the apostrophe for aspirated letters 8,
+# 21, 22, 26 and 27 only (თ, ფ, ქ, ჩ, ც), not for კ. Row 10 excluded.
+# Bookkeeping: 33 printed rows, 32 generated rows (the five aspirated
+# apostrophe rows თ -> t’, ფ -> p’, ქ -> k’, ჩ -> ch’, ც -> ts’ all pass), 1
+# finding row excluded (კ). Regenerating via scripts/gen-row-tests.mjs from
+# this artifact reproduces the embedded block byte-for-byte.
+# Provenance artifact: scripts/row-sources/bgnpcgn-kat-Geor-Latn-1981.json (32 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "ა" -> "a"
+  "ბ" -> "b"
+  "გ" -> "g"
+  "დ" -> "d"
+  "ე" -> "e"
+  "ვ" -> "v"
+  "ზ" -> "z"
+  "თ" -> "t’"
+  "ი" -> "i"
+  "ლ" -> "l"
+  "მ" -> "m"
+  "ნ" -> "n"
+  "ო" -> "o"
+  "პ" -> "p"
+  "ჟ" -> "zh"
+  "რ" -> "r"
+  "ს" -> "s"
+  "ტ" -> "t"
+  "უ" -> "u"
+  "ფ" -> "p’"
+  "ქ" -> "k’"
+  "ღ" -> "gh"
+  "ყ" -> "q"
+  "შ" -> "sh"
+  "ჩ" -> "ch’"
+  "ც" -> "ts’"
+  "ძ" -> "dz"
+  "წ" -> "ts"
+  "ჭ" -> "ch"
+  "ხ" -> "kh"
+  "ჯ" -> "j"
+  "ჰ" -> "h"
 }
 
 stage main {

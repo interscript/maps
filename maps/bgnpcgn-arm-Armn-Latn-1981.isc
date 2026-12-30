@@ -32,6 +32,153 @@ tests {
   # UN card tests
    "Հայաստան" ->  "Hayastan"
    "Երևան" ->  "Yerevan"
+# Exhaustive per-row tests for bgnpcgn-arm-Armn-Latn-1981, generated from the source
+# document's table.
+# Source: Romanization of Armenian, BGN/PCGN 1981 System, pp. 1-2; held
+# source interscript-references/bgn-pcgn/ROMANIZATION OF ARMENIAN.pdf
+# (sha256 3bb2424a338b89aba6a5be8e0cc348699193ffc3430f85758aec6ce8014b11a7).
+# Extraction: the PDF text layer is real Unicode throughout (Acrobat
+# PDFMaker 11, checked October 2017); every printed row was cross-checked
+# against rendered page images (300 dpi pages, 600-1600 dpi cell crops). The
+# row 34 and row 37 digraph cells were verified at codepoint level: row 34
+# prints uppercase ՈՒ (0548+0552) and Ու (0548+0582) and lowercase ու
+# (0578+0582); row 37 prints uppercase ԵՎ (0535+054E), its Note 3 variant Եի
+# (0535+056B), lowercase եւ (0565+0582) and the Note 4 single character և
+# (0587). Testing frame: every letter row is tested in both columns of the
+# print - the bare lowercase letter with the printed lowercase value, and
+# the bare uppercase letter with the capitalised value per Note 7 (a single
+# letter is word-initial). The slash rows use the Notes' context frames:
+# Note 1 ե (ye initially and after the vowel characters ա, ե, է, ը, ի, ո,
+# ու, օ; e elsewhere), Note 2 ո (vo initially except in the word ով -> ov; o
+# elsewhere), and Notes 3-5 the digraph row ԵՎ / Եի / եւ / և (yev initially,
+# in isolation and after the same vowels; ev otherwise). The installed
+# interscript runtime (interscript 3.9.6 Ruby gem, native engine) classified
+# every candidate row; every generated row's value is the printed value (or
+# the printed value composed with the frame), verified byte-identical at
+# runtime. Findings (map-vs-source; transcribed rows EXCLUDED from the
+# generated tests, never forced green; record for the maps-fix pipeline;
+# page anchors to the 2-page print; 0 rules changed): 1. թ ROMANIZATION (p.
+# 1 row 9): the print gives t’ (U+0074 U+2019); the map rule sub "\u0569"
+# "u't\u2019'" emits u't’' (U+0075 U+0027 U+0074 U+2019 U+0027, a stray
+# u'...' quoting defect): runtime թ -> u't’'. Row 9 lowercase cell excluded;
+# row 9 uppercase Թ -> T’ passes. 2. Չ ROMANIZATION (p. 1 row 25): the print
+# gives Ch’ (U+0043 U+0068 U+2019); the map rule sub "\u0549" "u'Ch\u2019'"
+# emits u'Ch’': runtime Չ -> u'Ch’'. Row 25 uppercase cell excluded; row 25
+# lowercase չ -> ch’ passes. 3. ե CONTEXT RULE NOT IMPLEMENTED (p. 1 row 5,
+# Note 1): the print gives e/ye - ye initially and after the vowel
+# characters ա, ե, է, ը, ի, ո, ու, օ, e in all other instances. The map keys
+# ե -> e and Ե -> Ye unconditionally: bare ե -> e (print ye); the eight
+# after-vowel frames աե aye, եե yeye, էե eye, ըե yye, իե iye, ոե voye, ուե
+# uye, օե oye all diverge (runtime ae, ee, ee, ye, ie, oe, ue, oe);
+# uppercase non-initial frames ԲԵ -> BYe (print BE) and ԲԵԲ -> BYeB (print
+# BEB). Bare uppercase Ե -> Ye passes (row 5 generated). 4. ո CONTEXT RULE
+# NOT IMPLEMENTED (p. 1 row 24, Note 2): the print gives o/vo - vo initially
+# except in the word ով (ov), o in all other instances. The map keys ո -> o
+# and Ո -> O unconditionally: bare ո -> o (print vo), bare Ո -> O (print
+# Vo); both bare cells excluded. The note frames ով -> ov, ՈՎ -> OV,
+# non-initial բո -> bo and ԲՈ -> BO pass and are generated. 5. DIGRAPH ROW
+# 37 UNENCODED (p. 1 row 37, Notes 3-5): the print gives uppercase ԵՎ
+# (0535+054E) with Note 3 variant Եի (0535+056B), lowercase եւ (0565+0582)
+# with Note 4 single character և (0587), romanized ev / yev (Note 5: yev
+# initially, in isolation and after the eight vowels; ev otherwise). The map
+# implements only և -> ev: bare և in isolation -> ev (print yev); bare եւ ->
+# e + leaked U+0582 (eւ); bare ԵՎ -> YeV (print YEV); bare Եի -> Yei (print
+# YEV; no Եի rule, decomposed Ye+i); after-vowel frames աև aev, եև eev, էև
+# eev, ըև yev, իև iev, ոև oev, ուև uev, օև oev (print ayev, yeyev, eyev,
+# yyev, iyev, voyev, uyev, oyev); all-caps ԲԵՎ -> BYeV (print BEV);
+# title-case Բեւ -> Beւ and բեւ -> beւ (print Bev/bev; U+0582 leaks). The
+# note frames բև -> bev, Բև -> Bev and Եվ -> Yev pass and are generated.
+# Note 6 (apostrophes U+2019) is satisfied by the printed values (e.g. Թ ->
+# T’, չ -> ch’). Bookkeeping: 39 printed rows (37 two-cell rows = 74 cells,
+# row 34 three cells, row 37 four cells = 81 printed cells); 79 rows
+# generated (69 passing letter cells + 3 row 34 digraph cells + 7 passing
+# note frames: 4 from Note 2 and 3 from Note 5); 30 failed candidates
+# recorded in findings 1-5 (5 bare failing cells: row 5 lower ե, row 9 lower
+# թ, row 24 upper Ո and lower ո, row 25 upper Չ; 4 row 37 cells; 10 Note 1/7
+# frames: 8 after-vowel + ԲԵ + ԲԵԲ; 11 Note 5 frames: 8 after-vowel + ԲԵՎ +
+# Բեւ + բեւ). Regenerating via scripts/gen-row-tests.mjs from this artifact
+# reproduces the embedded block byte-for-byte.
+# Provenance artifact: scripts/row-sources/bgnpcgn-arm-Armn-Latn-1981.json (79 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "Ա" -> "A"
+  "ա" -> "a"
+  "Բ" -> "B"
+  "բ" -> "b"
+  "Գ" -> "G"
+  "գ" -> "g"
+  "Դ" -> "D"
+  "դ" -> "d"
+  "Ե" -> "Ye"
+  "Զ" -> "Z"
+  "զ" -> "z"
+  "Է" -> "E"
+  "է" -> "e"
+  "Ը" -> "Y"
+  "ը" -> "y"
+  "Թ" -> "T’"
+  "Ժ" -> "Zh"
+  "ժ" -> "zh"
+  "Ի" -> "I"
+  "ի" -> "i"
+  "Լ" -> "L"
+  "լ" -> "l"
+  "Խ" -> "Kh"
+  "խ" -> "kh"
+  "Ծ" -> "Ts"
+  "ծ" -> "ts"
+  "Կ" -> "K"
+  "կ" -> "k"
+  "Հ" -> "H"
+  "հ" -> "h"
+  "Ձ" -> "Dz"
+  "ձ" -> "dz"
+  "Ղ" -> "Gh"
+  "ղ" -> "gh"
+  "Ճ" -> "Ch"
+  "ճ" -> "ch"
+  "Մ" -> "M"
+  "մ" -> "m"
+  "Յ" -> "Y"
+  "յ" -> "y"
+  "Ն" -> "N"
+  "ն" -> "n"
+  "Շ" -> "Sh"
+  "շ" -> "sh"
+  "ով" -> "ov"
+  "ՈՎ" -> "OV"
+  "բո" -> "bo"
+  "ԲՈ" -> "BO"
+  "չ" -> "ch’"
+  "Պ" -> "P"
+  "պ" -> "p"
+  "Ջ" -> "J"
+  "ջ" -> "j"
+  "Ռ" -> "Rr"
+  "ռ" -> "rr"
+  "Ս" -> "S"
+  "ս" -> "s"
+  "Վ" -> "V"
+  "վ" -> "v"
+  "Տ" -> "T"
+  "տ" -> "t"
+  "Ր" -> "R"
+  "ր" -> "r"
+  "Ց" -> "Ts’"
+  "ց" -> "ts’"
+  "ՈՒ" -> "U"
+  "Ու" -> "U"
+  "ու" -> "u"
+  "Փ" -> "P’"
+  "փ" -> "p’"
+  "Ք" -> "K’"
+  "ք" -> "k’"
+  "Եվ" -> "Yev"
+  "Բև" -> "Bev"
+  "բև" -> "bev"
+  "Օ" -> "O"
+  "օ" -> "o"
+  "Ֆ" -> "F"
+  "ֆ" -> "f"
 }
 
 # This map has been partially converted by the bin/maps_v1_to_v2 script
