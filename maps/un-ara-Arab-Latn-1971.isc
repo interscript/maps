@@ -70,6 +70,104 @@ tests {
    "ظَهران" ->  "Z͟hahrān"
    "القُدس" ->  "Al Quds"
    "شَرم الشَيْخ" ->  "S͟harm as͟h S͟hayk͟h"
+# Exhaustive per-row tests for un-ara-Arab-Latn-1971, generated from the source
+# document's table.
+# Source: United Nations, Second United Nations Conference on the
+# Standardization of Geographical Names (London, 10-31 May 1972), document
+# E/CONF.61/4/Add.1, Annex "RESULTS OF THE STUDY BY ARAB EXPERTS AT THE
+# CONFERENCE HELD AT BEIRUT IN 1971", p. 31 (digital PDF page 38 of 256);
+# fetched 2026-12-30 from
+# https://unstats.un.org/unsd/geoinfo/UNGEGN/docs/2nd-uncsgn-docs/E_Conf61_4_Add1_e.pdf
+# (sha256 fdcf11fa8f782992ee1c471cb1643f2c5b22261b43f8c9cd24970c3ef9ab7e93).
+# The document is an image-only scan with no text layer; every table row was
+# read from rendered page images (400 dpi) and cell crops. The table prints
+# three columns: Examples | Roman letters | Arabic letters. The Roman column
+# prints each isolated letter's value in capitals (A B T Th...); the Arabic
+# column prints the isolated letter; the Examples column prints fully
+# vocalized Latin forms for UNVOCALIZED Arabic examples (e.g. Khaybar for
+# خيبر), so the examples are not usable as direct test rows (the map
+# transliterates only written characters) and are not transcribed, nor are
+# the prose examples of the definite-article rules (as-Syyidah السيده,
+# ash-Shāriqah الشارقه, Al Jabal الجبل, Al Wādī الوادي; runtime السيده -> As
+# Sydh). The diacritic convention of the 1971 print: sub-macron digraphs (Th
+# Dh Kh Sh Zh Gh with a line under the digraph, which the map encodes as t͟h
+# k͟h d͟h s͟h z͟h g͟h with U+035F) and a line below H for ح (H̱, H +
+# U+0331); the emphatics ص ض ط print with a DOT below (Ṣ Ḍ Ṭ). Testing
+# frame: letter rows use the bare isolated letter (the map's boundary
+# postrule emits the printed capital form); vowel rows use the printed
+# sign/composition itself (fatha َ -> A, kasra ِ -> I, damma ُ -> U,
+# fatha+alif َا -> Ā, kasra+ya ِي -> Ī, damma+waw ُو -> Ū); the ع rows use ع
+# + the named vowel. The installed interscript runtime (interscript 3.9.6
+# Ruby gem, native engine; NFC-composed output) classified every candidate
+# row; every generated row's value is the printed value, verified
+# byte-identical at runtime on both the NativeEngine and the Regexp
+# interpreter. Findings (map-vs-source; transcribed rows EXCLUDED from the
+# generated tests, never forced green; 0 rules changed; the map is a
+# dependency wrapper over un-ara-Arab-Latn-2017 that overrides only the six
+# sub-macron digraphs, so every finding below is inherited from the 2017
+# base): 1. ا (ALIF) ROMANIZATION (left-bottom table): the print gives A;
+# the map emits Ā (U+0100): runtime Ā. 2. ص ROMANIZATION (right-page table):
+# the print gives Ṣ (S with dot below, U+1E62); the map emits S̱ (S + U+0331
+# macron below): runtime S̱. 3. ض ROMANIZATION: the print gives Ḍ (U+1E0C,
+# dot below); the map emits Ḏ (D + U+0331): runtime Ḏ. 4. ط ROMANIZATION:
+# the print gives Ṭ (U+1E6C, dot below); the map emits Ṯ (U+1E6E T with line
+# below): runtime Ṯ. 5. ع WITH FATHA (row "ع بالفتحة", example Ákkā): the
+# print gives Á (U+00C1); the map emits ‘A (U+2018 + A): runtime ‘A. 6. ع
+# WITH KASRA (row "ع بالكسرة", example Írāq): the print gives Í (U+00CD);
+# the map emits ‘I: runtime ‘I. 7. ع WITH DAMMA (row "ع بالضمة", example
+# Úmān): the print gives Ú (U+00DA); the map emits ‘Ū (U+2018 + U+016A):
+# runtime ‘Ū. 8. ع WITH SUKUN (row "ع بالسكون", example Bá'labak): the Roman
+# cell prints a three-dot mark (∴; the Examples cell prints an apostrophe in
+# Bá'labak); the map emits ‘ (U+2018): runtime ‘. 9. همزة (HAMZA) ROW: the
+# print gives "—" (not romanized; example Bir Karbalā for كربلاء); the map
+# emits ’ (U+2019): باء -> Bā’ (expected Bā), bare ء -> ’. 10. التاء
+# المربوطة في آخر الكلمة (TA MARBUTA WORD-FINAL) ROW: the print gives H
+# (example Tarhūnah); the map emits "ah" unconditionally at word end: bare ة
+# -> Ah (expected H), بة -> Bah (expected Bh); the a in Tarhūnah is the
+# preceding vowel in the word, not from ة. 11. التاء المربوطة في الكلمة
+# المركبة (TA MARBUTA IN COMPOUND) ROW: the print gives T (example Birkat
+# as-Sabā); the map emits "at" non-finally: frame ةب -> Atb (expected Tb)
+# and ة ب -> At B (expected T B). 12. The hamza-position sentence below the
+# letter list ("وتوضع على الحروف المطلوبه في الوسط وفى آخر الكلمة مثل بئر")
+# is a prose note whose Roman cell prints the same three-dot mark; not a
+# letter row and not transcribed. Bookkeeping: 27 letter rows (the 28-letter
+# alphabet minus the plain ع row, which the table prints only as its four
+# vowel-marked rows; 23 generated; findings 1-4 exclude ا ص ض ط) + 4 ع rows
+# (all excluded: findings 5-8) + 1 hamza row (finding 9) + 6 vowel rows (all
+# 6 generated) + 2 ta marbuta rows (findings 10-11) = 23 + 6 = 29 generated
+# rows. Regenerating via scripts/gen-row-tests.mjs from this artifact
+# reproduces the embedded block byte-for-byte.
+# Provenance artifact: scripts/row-sources/un-ara-Arab-Latn-1971.json (29 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "ب" -> "B"
+  "ت" -> "T"
+  "ث" -> "T͟h"
+  "ج" -> "J"
+  "ح" -> "H̱"
+  "خ" -> "K͟h"
+  "د" -> "D"
+  "ذ" -> "D͟h"
+  "ر" -> "R"
+  "ز" -> "Z"
+  "س" -> "S"
+  "ش" -> "S͟h"
+  "ظ" -> "Z͟h"
+  "غ" -> "G͟h"
+  "ف" -> "F"
+  "ق" -> "Q"
+  "ك" -> "K"
+  "ل" -> "L"
+  "م" -> "M"
+  "ن" -> "N"
+  "ه" -> "H"
+  "و" -> "W"
+  "ي" -> "Y"
+  "َ" -> "A"
+  "ِ" -> "I"
+  "ُ" -> "U"
+  "َا" -> "Ā"
+  "ِي" -> "Ī"
+  "ُو" -> "Ū"
 }
 
 dependency "un-ara-Arab-Latn-2017" as arablatn
