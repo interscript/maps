@@ -45,70 +45,76 @@ tests {
 # 04c73b482f465bc27eba619e90d46ec755a1d10bff180df024c6bd4f666ef233). Annex F
 # adopts the diacritic marks standardized by the National Library at
 # Calcutta in 1988. The rows of this map are the PNJ column of Annex A with
-# the Annex F/RMN romanization: 6 independent vowels (a ā i ī u ū; the PNJ
-# cell of ऋ is blank), 25 varg consonants, 8 non-varg consonants (y r l ḷ v
-# ś s h; the PNJ cells of य़ ऱ ऴ ष and ऩ are blank), the 7 nukta consonants,
-# 9 vowel signs (ā i ī u ū ē ai ō au; no ṛ sign), the 6 Anuswar rows and the
-# viram ।. The PNJ Anuswar cell prints the arc-shaped tippi ੰ (U+0A70) over
-# the dotted circle; the PNJ cells for Chandrabindu, Visarg and the short
-# vowels are blank and are not transcribed. Annex F prose examples (implicit
-# vowel, p. 22) are printed in Devanagari only (अशोक = aśok, रमण = raman,
-# बन्ध = bandh, कम्प = kamp, पुत्र = putra, राष्ट्र = rāṣṭra, मित्र =
-# miśra); because the rule is stated for the Northern scripts as a class,
-# the same words are given in Gurmukhi via the Annex A correspondence
-# (derived frames, not printed as Gurmukhi words); the राष्ट्र example is
-# not transcribed for Gurmukhi because the PNJ cell of ṣ is blank in Annex
-# A. Extraction: scanned PDF; the Latin prose of clauses 4-6 and of Annex F
-# is machine-readable but the table cells are not, so every row was read
-# visually from 600 dpi renders of PDF pages 19-21 and 31 (pages 19 and 21
-# are skewed by about 0.6 degree and were deskewed strip by strip) and
-# cross-checked against the Devanagari exemplar column and the RMN column.
-# Testing frame: dependent vowel signs (Annex A p. 12 prints them over a
-# dotted circle) are tested in the carrier frame ka + sign; the Chandrabindu
-# and Visarg rows in the frame a + sign (expected a + m with U+0310, and a +
-# U+1E25); the Anuswar context rows as a + anusvara + first consonant of the
-# varg (aṅk, añc, aṇṭ, ant, amp) and 'otherwise' as word-final a + anusvara
-# (aṃ). All other characters are bare as printed. The Annex A virama and
-# nukta rows (p. 12) print no romanization value and are not transcribed;
-# the full-stop row prints the viram । -> '.' in the Northern scripts and
-# '.' -> '.' in the Southern scripts. Nukta consonants (clause 6.5 and Table
-# 4 of IS 13194: base consonant + Nukta) are transcribed as the Unicode
-# single-codepoint nukta letters where Unicode encodes them (U+0A59 U+0A5A
-# U+0A5B U+0A5E), and as the derived sequences for the Gurmukhi q (ਕ +
-# U+0A3C) and ḍh (ੜ੍ਹ = U+0A5C U+0A4D U+0A39), which have no precomposed
-# code point. Annex A p. 12 note: 'Nukta consonants shown in Devanagari are
-# used only in Hindi.' Findings (map-vs-source; transcribed rows EXCLUDED
+# the Annex F/RMN romanization: 10 independent vowels (a ā i ī u ū ē ai ō
+# au; the PNJ cells of ऋ, of the short vowels and of ऍ ऑ are blank), 25 varg
+# consonants, 8 non-varg consonants (y r l ḷ v ś s h; the PNJ cells of य़ ऱ
+# ऴ ष and ऩ are blank), the 7 nukta consonants, 9 vowel signs (ā i ī u ū ē
+# ai ō au; no ṛ sign), the 6 Anuswar rows and the viram ।. The PNJ Anuswar
+# cell prints the arc-shaped tippi ੰ (U+0A70) over the dotted circle; the
+# PNJ cells for Chandrabindu, Visarg and the short vowels are blank and are
+# not transcribed. Annex F prose examples (implicit vowel, p. 22) are
+# printed in Devanagari only (अशोक = aśok, रमण = raman, बन्ध = bandh, कम्प =
+# kamp, पुत्र = putra, राष्ट्र = rāṣṭra, मित्र = miśra); because the rule is
+# stated for the Northern scripts as a class, the same words are given in
+# Gurmukhi via the Annex A correspondence (derived frames, not printed as
+# Gurmukhi words); the राष्ट्र example is not transcribed for Gurmukhi
+# because the PNJ cell of ṣ is blank in Annex A. Extraction: scanned PDF;
+# the Latin prose of clauses 4-6 and of Annex F is machine-readable but the
+# table cells are not, so every row was read visually from 600 dpi renders
+# of PDF pages 19-21 and 31 (pages 19 and 21 are skewed by about 0.6 degree
+# and were deskewed strip by strip) and cross-checked against the Devanagari
+# exemplar column and the RMN column. Testing frame: dependent vowel signs
+# (Annex A p. 12 prints them over a dotted circle) are tested in the carrier
+# frame ka + sign; the Chandrabindu and Visarg rows in the frame a + sign
+# (expected a + m with U+0310, and a + U+1E25); the Anuswar context rows as
+# a + anusvara + first consonant of the varg (aṅk, añc, aṇṭ, ant, amp) and
+# 'otherwise' as word-final a + anusvara (aṃ). All other characters are bare
+# as printed. The Annex A virama and nukta rows (p. 12) print no
+# romanization value and are not transcribed; the full-stop row prints the
+# viram । -> '.' in the Northern scripts and '.' -> '.' in the Southern
+# scripts. Nukta-derived consonants are transcribed as base consonant +
+# NUKTA, the form in which IS 13194 clause 6.5 and Table 4 define them ('The
+# Nukta consonants ... get formed by adding a Nukta ... character
+# immediately after the appropriate consonant') and the canonical Unicode
+# form of these letters: their precomposed code points are canonically
+# decomposed under Unicode normalization (NFC). Annex A p. 12 note: 'Nukta
+# consonants shown in Devanagari are used only in Hindi.' Gurmukhi: q, ḵẖ,
+# gẖ, z and f are transcribed as base + U+0A3C (the precomposed
+# U+0A59/U+0A5A/U+0A5B/U+0A5E are not used as inputs); the Annex A cell for
+# d̂ is the single letter ੜ U+0A5C and for d̂h the printed conjunct ੜ੍ਹ
+# (U+0A5C U+0A4D U+0A39). Findings (map-vs-source; transcribed rows EXCLUDED
 # from the generated tests, never forced green; 0 rules changed): 1. LONG O:
 # the print gives ō (U+014D) for the long o; the map emits ŏ (U+014F o with
 # breve), which is neither the printed ō nor the plain o that Annex F allows
 # for Northern scripts ('the long ए and ओ can also be rendered without
-# diacritic mark as e and o'). The vowel sign ੋ correctly gives ō. 2. DENTAL
-# NASAL (Annex A ਨ = n): the map emits U+1E49 ṉ (n with line below), the
-# value that Annex F reserves for ऩ. 3. NUKTA q (Annex A ਕ with nukta): the
-# map has no Gurmukhi q rule; ਕ + U+0A3C renders k, the nukta sign being
-# deleted, while its q rule is keyed on the Devanagari character U+0958. 4.
-# NUKTA ḍ (Annex A ੜ): the map emits ṛa (U+1E5B U+0061) instead of d̂. 5.
-# NUKTA ḍh (Annex A ੜ੍ਹ): the map emits ṛah instead of d̂h. 6. IMPLICIT
-# VOWEL (prose examples): Annex F requires the inherent 'a' to be kept in
-# every position except word-final after a plain consonant or after a nasal
-# + same-varg conjunct (printed: रमण = raman, बन्ध = bandh, कम्प = kamp,
-# पुत्र = putra, राष्ट्र = rāṣṭra, मित्र = miśra); the map is a
-# character-for-character substitution that never inserts the inherent
-# vowel: ਰਮਣ -> rmṇ, ਬਨ੍ਧ -> bṉdh (n also becomes ṉ), ਕਮ੍ਪ -> kmp, ਪੁਤ੍ਰ ->
-# putr, ਮਿਤ੍ਰ -> mitr. 7. ALLOWED VARIANT (excluded, not a rule defect):
-# prose example अशोक = aśok is printed with plain o; the map emits aśōk with
-# the table's ō (both renderings are permitted by the sentence quoted
-# above). Out-of-table observations: rules keyed on Devanagari characters
-# (U+0958 -> q, ः + SPACE -> ḥ, U+0943 -> ṛ, U+0901 -> m); the vowel
-# carriers U+0A72 ੲ -> ṛ and U+0A73 ੳ -> ṝ; U+0A02 bindi -> n (only tippi is
-# printed in the Anuswar row); the nukta letters are keyed on the
-# precomposed code points only (NFC-decomposed ਖ + U+0A3C renders kh).
-# Bookkeeping: 72 candidate rows transcribed (10 vowels, 6 Anuswar rows, 25
-# varg consonants, 8 non-varg consonants, 7 nukta consonants, 9 vowel signs,
-# 1 full stop, 6 prose examples); 61 generated rows (all pass byte-identical
-# at runtime); 10 findings excluded (ਓ, ਨ, q, d̂, d̂h and the 5 prose
-# examples 2-6); 1 allowed-variant row excluded; 0 duplicates.
-# Provenance artifact: scripts/row-sources/bis-pnj-Guru-Latn-13194-1991.json (61 rows).
+# diacritic mark as 'e' and 'o' respectively'). The vowel sign ੋ correctly
+# gives ō. 2. DENTAL NASAL (Annex A ਨ = n): the map emits U+1E49 ṉ (n with
+# line below), the value that Annex F reserves for ऩ. 3. NUKTA CONSONANTS
+# (base + U+0A3C, 5 rows): q ਕ + U+0A3C -> k, ḵẖ ਖ + U+0A3C -> kh, gẖ ਗ +
+# U+0A3C -> g, z ਜ + U+0A3C -> j, f ਫ + U+0A3C -> ph, the nukta sign being
+# deleted; the map's rules are keyed on the precomposed code points
+# U+0A59/U+0A5A/U+0A5B/U+0A5E (and, for q, on the Devanagari character
+# U+0958). 4. NUKTA d̂ (Annex A ੜ U+0A5C): the map emits ṛa (U+1E5B U+0061)
+# instead of d̂. 5. NUKTA d̂h (Annex A ੜ੍ਹ): the map emits ṛah (U+1E5B
+# U+0061 U+0068) instead of d̂h. 6. IMPLICIT VOWEL (prose examples): Annex F
+# requires the inherent 'a' to be kept in every position except word-final
+# after a plain consonant or after a nasal + same-varg conjunct (printed:
+# रमण = raman, बन्ध = bandh, कम्प = kamp, पुत्र = putra, राष्ट्र = rāṣṭra,
+# मित्र = miśra); the map is a character-for-character substitution that
+# never inserts the inherent vowel: ਰਮਣ -> rmṇ, ਬਨ੍ਧ -> bṉdh (n also becomes
+# ṉ), ਕਮ੍ਪ -> kmp, ਪੁਤ੍ਰ -> putr, ਮਿਤ੍ਰ -> mitr. 7. ALLOWED VARIANT
+# (excluded, not a rule defect): prose example अशोक = aśok is printed with
+# plain o; the map emits aśōk with the table's ō (both renderings are
+# permitted by the sentence quoted above). Out-of-table observations: rules
+# keyed on Devanagari characters (U+0958 -> q, ः + SPACE -> ḥ, U+0943 -> ṛ,
+# U+0901 -> m); the vowel carriers U+0A72 ੲ -> ṛ and U+0A73 ੳ -> ṝ; U+0A02
+# bindi -> n (only tippi is printed in the Anuswar row). Bookkeeping: 72
+# candidate rows transcribed (10 vowels, 6 Anuswar rows, 25 varg consonants,
+# 8 non-varg consonants, 7 nukta consonants, 9 vowel signs, 1 full stop, 6
+# prose examples); 57 generated rows (all pass byte-identical at runtime);
+# 14 findings excluded (ਓ, ਨ, the 7 nukta rows and the 5 prose examples
+# 2-6); 1 allowed-variant row excluded; 0 duplicates.
+# Provenance artifact: scripts/row-sources/bis-pnj-Guru-Latn-13194-1991.json (57 rows).
 # generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
   "ਅ" -> "a"
   "ਆ" -> "ā"
@@ -157,10 +163,6 @@ tests {
   "ਸ਼" -> "ś"
   "ਸ" -> "s"
   "ਹ" -> "h"
-  "ਖ਼" -> "ḵẖ"
-  "ਗ਼" -> "gẖ"
-  "ਜ਼" -> "z"
-  "ਫ਼" -> "f"
   "ਕਾ" -> "kā"
   "ਕਿ" -> "ki"
   "ਕੀ" -> "kī"
