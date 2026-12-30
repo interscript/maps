@@ -18,6 +18,32 @@ metadata {
 tests {
    "Fyrirgefðu" ->  "Fyrirgefdhu"
    "Þakka" ->  "Þakka"
+# Exhaustive per-row tests for bgnpcgn-fao-Latn-Latn-1968, generated from the source
+# document's table.
+# Source: Roman-Script Spelling Conventions, FAROESE BGN/PCGN 1968
+# Agreement, p. 1; held source interscript-references/bgn-pcgn/ROMAN-SCRIPT
+# SPELLING CONVENTIONS.pdf (sha256
+# 0f33b659421737f860f6b5443e13d4b05bcb728fc47260c1aa562072c32291a3).
+# Extraction: the PDF text layer is real Unicode throughout (Acrobat
+# PDFMaker 11, checked October 2017); the section was cross-checked against
+# the rendered page image. The section is prose, not a table: it states that
+# the special letter Ð, ð (edh, U+00D0/U+00F0) should be reproduced in those
+# forms whenever encountered, and that where it cannot be reproduced the
+# digraph Dh dh may be substituted. Testing frame: the map implements the
+# permitted substitute digraph through its fao-1964 dependency (existing
+# hand test Fyrirgefðu -> Fyrirgefdhu; the dependency preserves thorn, so
+# the existing Þakka -> Þakka test passes); the printed letter pair is
+# tested in both cases as Ð -> Dh and ð -> dh (uppercase source
+# capitalised). The installed interscript runtime (interscript 3.9.6 Ruby
+# gem, native engine) classified every candidate row; every generated row's
+# value is the printed substitution value, verified byte-identical at
+# runtime. Findings: none. Bookkeeping: 1 printed letter pair (2 case cells)
+# = 2 generated rows. Regenerating via scripts/gen-row-tests.mjs from this
+# artifact reproduces the embedded block byte-for-byte.
+# Provenance artifact: scripts/row-sources/bgnpcgn-fao-Latn-Latn-1968.json (2 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "Ð" -> "Dh"
+  "ð" -> "dh"
 }
 
 dependency "bgnpcgn-fao-Latn-Latn-1964" as latnlatn

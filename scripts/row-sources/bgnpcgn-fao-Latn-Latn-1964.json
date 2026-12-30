@@ -1,0 +1,22 @@
+{
+ "system": "bgnpcgn-fao-Latn-Latn-1964",
+ "rows": [
+  [
+   "Ð",
+   "Dh"
+  ],
+  [
+   "ð",
+   "dh"
+  ],
+  [
+   "Þ",
+   "Þ"
+  ],
+  [
+   "þ",
+   "þ"
+  ]
+ ],
+ "note": "Treatment of Edh in Faeroese, p. 10 of the BGN Romanization Guide 1964; held source interscript-references/BGN_Romanization_Guide_1964/BGN_Romanization_Guide_1964_faeroese.pdf (sha256 31ece77b4d606144dff92ff324ceb1381c9dcb278e20a88e000e87282cb5baea). Extraction: the PDF is a one-page Google-digitized image scan (no usable text layer; OCR layer is \\x01 garbage); the printed prose page was read from rendered page images (150-400 dpi crops). The page has no table; it states that Faeroese employs the letter edh (Ð ð), that the Icelandic letter thorn (Þ þ) does not occur in the writing of Faeroese, and that the Board transliterates ð as dh, as in Icelandic. Testing frame: the edh pair is tested as Dh/dh (uppercase source letter capitalised per the map's Icelandic-wrapper case handling, as in the existing hand test Fyrirgefðu -> Fyrirgefdhu); the thorn pair is tested as the preservation rows Þ -> Þ and þ -> þ stating that thorn does not occur in Faeroese (the map masks thorn around its Icelandic dependency, matching the existing hand test Þakka -> Þakka). The installed interscript runtime (interscript 3.9.6 Ruby gem, native engine) classified every candidate row; every generated row's value is the printed value (or the printed statement's form), verified byte-identical at runtime. Findings: none. Bookkeeping: 2 printed letter pairs (edh transliteration, thorn non-occurrence) = 4 generated rows. Regenerating via scripts/gen-row-tests.mjs from this artifact reproduces the embedded block byte-for-byte."
+}
