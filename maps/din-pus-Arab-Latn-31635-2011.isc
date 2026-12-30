@@ -1,0 +1,355 @@
+system "DIN:pus-Arab:Latn:31635-2011" {
+
+metadata {
+  authority_id din
+  id 31635-2011-11
+  language iso-639-2:pus
+  source_script Arab
+  destination_script Latn
+  name "DIN 31635:2011-07 section 11: Transliteration von Paschtu"
+  url https://www.din.de
+  creation_date 2011
+  confirmation_date 2011-07
+  description {    DIN 31635:2011-07, section 11: transliteration of Pashto. Section 11.1
+    places Pashto on the Arabic and Persian base rules of the standard (sections 6
+    and 8) in all relevant cases, with the exceptions and Pashto-specific
+    determinations in Tabelle 8 (11.2, Vorgaben und Beispiele) and the 42-row
+    Tabelle 9 (11.3, Umschrifttabelle Paschtu). Retroflexes take the acute
+    U+0301: t́, d́, ŕ, ǵ, x́, ń; the same sign distinguishes ځ (ć) from څ (c).
+    Long vowels are marked with a macron (ā, ī, ū, ē, ō) and short vowels are
+    not (a, i, u, e). Section 7 (Ottoman-Turkish) has no transliteration table
+    (7.2 defers to reference works), so that part of DIN 31635 has no map.
+  }
+
+  notes {
+    note "Tabelle 9 (Umschrifttabelle Paschtu, 42 rows): the table is encoded row for row. Multi-value rows: و w, ū, ō, au (row 38; default w, vocalized ُو -> ū, َو -> au); ی/ي y, ī, ē, ai, ei (row 40; word-final ي/ی -> ī, the printed word-final readings being ī, ē, ai, ei per Tabelle 8 Nr. 5; non-final default y). Footnote a: the acute forms t́, d́, x́ are not precomposed in Unicode: they are encoded as base letter + U+0301 COMBINING ACUTE ACCENT; ŕ (0155), ǵ (01F5) and ń (0144) are precomposed as printed."
+    note "Tabelle 8 alternative spellings encoded: ج + U+06EC -> ć (Nr. 3.1, j + rounded high stop); ن + ړ -> ń (Nr. 3.2); ګ (06AB) accepted as گ -> g (Nr. 3.3); ټ/ٹ, ډ/ڈ, ړ/ڑ paired (Nr. 3.4.1-3.4.3); ې/ے -> ē (Nr. 3.4.4); ئ/ۍ/ۓ word-final -> ei (Nr. 3.4.5)."
+    note "Tabelle 8 word endings: word-final ه -> a (Nr. 4.1; the e reading, as in زړه zŕe, is phonemic and recorded); word-final ی -> ī default (Nr. 4.2/5; the ē, ai, ei readings are phonemic); word-final ـي -> ī always (Nr. 5). Existential verb forms (Nr. 6): word-final ؤ -> wu; وه -> wa (the we reading is phonemic); وو -> wū."
+    note "Base rules from sections 6 and 8 (applied per 11.1): sukun dropped; shadda doubling of the consonant; long-vowel merges (fatha + alif -> ā, kasra + yeh -> ī, damma + waw -> ū); diphthongs au, ai (Tabelle 8 Nr. 2.1); alif-i maqṣūra ى -> ā (Nr. 10.2, as in مصطفى muṣṭafā); word-initial alif/hamza seats dropped; madda ā word-initially, ʾā otherwise; vowel marks a, i, u, an. The Arabic ta marbuta has no Pashto row and is not encoded."
+    note "Findings (recorded, not forced green; no rule invented beyond the printed notes): (1) Tabelle 8 Nr. 6.3 prints مونږ وو -> mūnź wū: the letter ږ (U+0696), Tabelle 9 row 19 -> ǵ (01F5), is transliterated ź (U+017A) in the example — an internal inconsistency of the standard. (2) Tabelle 9 row 40's hex column prints 0649, 064A while the glyph column prints ی (06CC) / ي (064A); section 10.2 and the example مصطفی (printed with 06CC, transliterated muṣṭafā) mix 06CC and 0649 for alif maqṣūra; this map keeps ى (0649) -> ā and 06CC -> y / word-final ī. (3) The many 'Phonemorientiert (je nach Wort und Bedeutung)' Tabelle 8 examples (unwritten short vowels, ū/ō/ē/ai readings of و/ي/ی) are not decidable from the skeleton and are recorded, e.g. halek, kīń, kōr, dōst, ŕūnd, d́ēr, mēz, pail, yau, šewāy, zōy, kūń, gadā, t́ōl, ćaćab, d́ōd́ei, hapa, kōrūna, zŕe, kōčnī, īsār, mēla, ćāćī, kōt́ē, keŕkei, siyāsī, dai wu, dūy we, dūy wū; and the Arabic loans وخت waḫt, سوله sōla, سوال suwāl, مصطفی muṣṭafā, مثلاً matalan, شهر نو šahr-i nau. (4) Tabelle 8 Nr. 7-11 word-level prefix, particle, preposition and iḍāfa conventions (نه na-, و wu-, را rā-, در dar-, ور war-, د de, ته ta, په pe, کښی kx́ē, کی kē, the hyphen and spacing rules; tanwīn -an) are morphological/word-identity rules that the letter-level map does not express."
+  }
+}
+
+tests {
+   # Tabelle 8 examples that the deterministic letter rules reproduce
+   "پلار" ->  "plār"
+   "شوې" ->  "šwē"
+   "شوے" ->  "šwē"
+   "ډېرې" ->  "d́ērē"
+   "سؤال" ->  "sʾāl"
+   "دا وه" ->  "dā wa"
+# Exhaustive per-row tests for din-pus-Arab-Latn-31635-2011, generated from the source
+# document's table.
+# Source: DIN 31635:2011-07, section 11 'Transliteration von Paschtu', 11.1
+# Hinweise zur Transliterationsarbeit, 11.2 Tabelle 8 (Vorgaben und
+# Beispiele, pp. 20-26) and 11.3 Tabelle 9 (Umschrifttabelle Paschtu, 42
+# rows, pp. 26-28); held source
+# interscript-private-references/din/din-31635.pdf (clean text layer; every
+# Tabelle 9 row and hex column checked against the rendered pages). Section
+# 7 (Osmanisch-Türkisch) has no transliteration table: 7.2 states 'Es wird
+# auf eine Umschrifttabelle zugunsten von Referenzwerken verzichtet' (refers
+# to references [6]-[10]); the Ottoman-Turkish part of issue #65 is
+# therefore not encodable from the standard. Tabelle 9 rows transcribed by
+# printed hex/glyph: ء/ا -> ʾ, ā; ب b; پ p; ت t; ټ/ٹ -> t́ (0074+0301,
+# footnote a: not precomposed); ث ṯ; ج ǧ; چ č; ځ ć; څ c; ح ḥ; خ ḫ; د d; ډ/ڈ
+# -> d́ (0064+0301); ذ ḏ; ر r; ړ/ڑ -> ŕ (0155); ز z; ږ ǵ (01F5); ژ ž; س s; ش
+# š; ښ x́ (0078+0301); ص ṣ; ض ḍ; ط ṭ; ظ ẓ; ع ʿ; غ ġ; ف f; ق q; ک k (06A9);
+# گ/ګ g; ل l; م m; ن n; ڼ ń (0144); و w, ū, ō, au; ھ/ه h; ی/ي y, ī, ē, ai,
+# ei (printed hex 0649, 064A; printed glyphs ی U+06CC / ي U+064A); ے/ې ē
+# (06D2, 06D0); ئ/ۍ/ۓ ei (0626, 06CD, 06D3). Testing frame and defaults:
+# sections 11.1 places Pashto on the Arabic and Persian base rules
+# (word-initial alif omitted, ى -> ā alif maqṣūra, hamza seats -> ʾ, madda
+# ā/ʾā, vowel marks a i u an, long-vowel merges, diphthongs au ai). Row 1 ا
+# -> ā is context-dependent (word-initial alif is the vowel carrier and
+# omitted; tested by the frame با -> bā). Row 39 ه -> h applies
+# word-medially; word-final ه -> a per Tabelle 8 4.1 (tested by the frame
+# بها -> bhā). Row 38 و defaults to w (first printed value; vocalized ُو ->
+# ū, َو -> au); row 40 ي/ی: word-final form is ī (Tabelle 8 Nr. 5: 'ـي am
+# Wortende ... dann immer für ī'; word-final ی default ī, first of the
+# printed word-final readings ī, ē, ai, ei); non-final ي/ی default y. Rows:
+# 52 generated rows cover all 42 printed Tabelle 9 rows (both keys of the
+# paired cells; frames for row 1 ا and row 39 ه); all 52 pass. Tabelle 8
+# examples that pass mechanically and are hand tests: پلار plār; شوې/شوے
+# šwē; ډېرې d́ērē; سؤال sʾāl; دا وه dā wa. Findings (phonemic Tabelle 8
+# examples EXCLUDED, never forced green; 0 rules invented beyond the printed
+# notes): 1. The Tabelle 8 example مونږ وو prints mūnź wū: the letter ږ
+# (U+0696, Tabelle 9 row 19 -> ǵ) is transliterated ź (U+017A) in the
+# example, contradicting row 19; recorded. 2. Pronunciation-dependent
+# examples not decidable from the skeleton: halek, ḥuǧǧat, ṭibb, klek
+# (unwritten short vowels); kīń, kōr, dōst, ŕūnd, d́ēr, mēz, pail, yau,
+# šewāy, būy, zōy (و/ي/ی vowel readings ū/ō/ē/ai, phonemorientiert); kūń
+# (کونړ), gadā, t́ōl, ćaćab, d́ōd́ei, hapa, kōrūna, zŕe (e), kōčnai gām,
+# kōčnī, gāmūna, īsār, mēla, ćāćī, kōt́ē, keŕkei, siyāsī, d́ērē (passes),
+# dai wu, dūy we, mūnź wū, dūy wū (also the ū readings); تيلفون tēlīfūn etc.
+# 3. Word-level prefix/particle conventions (Tabelle 8 7-11: نه na-, و wu-,
+# را rā-, در dar-, ور war-, د de, ته ta, په pe, کښی kx́ē, کی kē, hyphenated
+# prefixes and attached prefixes; iḍāfa -i; tanwīn -an) are
+# morphological/word-identity rules whose hyphen-and-spacing behavior (e.g.,
+# نه ؤ -> na-wu) cannot be expressed by the letter-level map; recorded. 4.
+# The printed Tabelle 9 row 40 hex lists 0649 (ى) among the yeh keys, while
+# the printed glyph is ی (06CC); section 10.2 (alif maqṣūra ى -> ā) and the
+# example مصطفی muṣṭafā (printed with 06CC and transliterated ā) show the
+# standard itself mixes 06CC and 0649 for alif maqṣūra: the map keeps ى
+# (0649) -> ā (base rule) and 06CC -> y (non-final) / ī (word-final). 5. The
+# printed example سوāl-type Arabic loans: وخت waḫt, سوله sōla, سوال suwāl,
+# مصطفی muṣṭafā, مثلاً matalan, شهر نو šahr-i nau fail mechanically
+# (unwritten vowels and phonemic و/ی).
+# Provenance artifact: scripts/row-sources/din-pus-Arab-Latn-31635-2011.json (52 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "ء" -> "ʾ"
+  "با" -> "bā"
+  "ب" -> "b"
+  "پ" -> "p"
+  "ت" -> "t"
+  "ټ" -> "t́"
+  "ٹ" -> "t́"
+  "ث" -> "ṯ"
+  "ج" -> "ǧ"
+  "چ" -> "č"
+  "ځ" -> "ć"
+  "څ" -> "c"
+  "ح" -> "ḥ"
+  "خ" -> "ḫ"
+  "د" -> "d"
+  "ډ" -> "d́"
+  "ڈ" -> "d́"
+  "ذ" -> "ḏ"
+  "ر" -> "r"
+  "ړ" -> "ŕ"
+  "ڑ" -> "ŕ"
+  "ز" -> "z"
+  "ږ" -> "ǵ"
+  "ژ" -> "ž"
+  "س" -> "s"
+  "ش" -> "š"
+  "ښ" -> "x́"
+  "ص" -> "ṣ"
+  "ض" -> "ḍ"
+  "ط" -> "ṭ"
+  "ظ" -> "ẓ"
+  "ع" -> "ʿ"
+  "غ" -> "ġ"
+  "ف" -> "f"
+  "ق" -> "q"
+  "ک" -> "k"
+  "گ" -> "g"
+  "ګ" -> "g"
+  "ل" -> "l"
+  "م" -> "m"
+  "ن" -> "n"
+  "ڼ" -> "ń"
+  "و" -> "w"
+  "ھ" -> "h"
+  "بها" -> "bhā"
+  "ي" -> "ī"
+  "ی" -> "ī"
+  "ے" -> "ē"
+  "ې" -> "ē"
+  "ئ" -> "ei"
+  "ۍ" -> "ei"
+  "ۓ" -> "ei"
+}
+
+stage main {
+
+  # sukun is never transliterated (section 6, carried over per 11.1)
+  sub {
+    from "ْ"
+    to ""
+  }
+  # mark-order normalization: shadda before vowel sign
+  sub {
+    from "َّ"
+    to "َّ"
+  }
+  sub {
+    from "ِّ"
+    to "ِّ"
+  }
+  sub {
+    from "ُّ"
+    to "ُّ"
+  }
+
+  # long vowels: short-vowel sign plus lengthening letter merge
+  sub {
+    from "َا"
+    to "ā"
+  }
+  sub {
+    from "ِی"
+    to "ī"
+  }
+  sub {
+    from "ِي"
+    to "ī"
+  }
+  sub {
+    from "ِى"
+    to "ī"
+  }
+  sub {
+    from "ُو"
+    to "ū"
+  }
+  # diphthongs (Tabelle 8 Nr. 2.1: ai, au)
+  sub {
+    from "َو"
+    to "au"
+  }
+  sub {
+    from "َی"
+    to "ai"
+  }
+  sub {
+    from "َي"
+    to "ai"
+  }
+
+  # Pashto alternative spellings (Tabelle 8 Nr. 3.1, 3.2)
+  sub "ج۬" "ć"
+  sub "نړ" "ń"
+
+  # Existential verb forms (Tabelle 8 Nr. 6) — word-final
+  sub { from "وه" to "wa" after boundary }
+  sub { from "وو" to "wū" after boundary }
+  sub { from "ؤ" to "wu" after boundary }
+
+  # Word-final diphthong letters (Tabelle 8 Nr. 3.4.5, 5)
+  sub { from "ئ" to "ei" after boundary }
+  sub "ۍ" "ei"
+  sub "ۓ" "ei"
+
+  # Row 41: ے / ې always ē
+  sub "ے" "ē"
+  sub "ې" "ē"
+
+  # Word-final heh (Tabelle 8 Nr. 4.1): silent h of the ending -> a
+  sub { from "ه" to "a" after boundary }
+
+  # Word-final yeh (Tabelle 8 Nr. 5): ـي always ī; ی word-final default ī
+  sub { from "ي" to "ī" after boundary }
+  sub { from "ی" to "ī" after boundary }
+
+  # madda: a-macron word-initially, ʾ plus a-macron internally
+  sub { from boundary + "آ" to "ā" }
+  sub { from "آ" to "ʾā" }
+
+  # word-initial alif and hamza seats are not rendered (base section 6)
+  sub { from boundary + "ا" to "" }
+  sub { from boundary + "أ" to "" }
+  sub { from boundary + "إ" to "" }
+
+  # CHARACTERS
+  parallel {
+    sub "بّ" "bb"
+    sub "پّ" "pp"
+    sub "تّ" "tt"
+    sub "ټّ" "t́t́"
+    sub "ٹّ" "t́t́"
+    sub "ثّ" "ṯṯ"
+    sub "جّ" "ǧǧ"
+    sub "چّ" "čč"
+    sub "ځّ" "ćć"
+    sub "څّ" "cc"
+    sub "حّ" "ḥḥ"
+    sub "خّ" "ḫḫ"
+    sub "دّ" "dd"
+    sub "ډّ" "d́d́"
+    sub "ڈّ" "d́d́"
+    sub "ذّ" "ḏḏ"
+    sub "رّ" "rr"
+    sub "ړّ" "ŕŕ"
+    sub "ڑّ" "ŕŕ"
+    sub "زّ" "zz"
+    sub "ږّ" "ǵǵ"
+    sub "ژّ" "žž"
+    sub "سّ" "ss"
+    sub "شّ" "šš"
+    sub "ښّ" "x́x́"
+    sub "صّ" "ṣṣ"
+    sub "ضّ" "ḍḍ"
+    sub "طّ" "ṭṭ"
+    sub "ظّ" "ẓẓ"
+    sub "عّ" "ʿʿ"
+    sub "غّ" "ġġ"
+    sub "فّ" "ff"
+    sub "قّ" "qq"
+    sub "کّ" "kk"
+    sub "گّ" "gg"
+    sub "ګّ" "gg"
+    sub "لّ" "ll"
+    sub "مّ" "mm"
+    sub "نّ" "nn"
+    sub "ڼّ" "ńń"
+    sub "هّ" "hh"
+    sub "ھّ" "hh"
+    sub "وّ" "ww"
+    sub "یّ" "yy"
+    sub "يّ" "yy"
+    sub "ء" "ʾ"
+    sub "أ" "ʾ"
+    sub "إ" "ʾ"
+    sub "ؤ" "ʾ"
+    sub "ئ" "ʾ"
+    sub "ا" "ā"
+    sub "ب" "b"
+    sub "پ" "p"
+    sub "ت" "t"
+    sub "ټ" "t́"
+    sub "ٹ" "t́"
+    sub "ث" "ṯ"
+    sub "ج" "ǧ"
+    sub "چ" "č"
+    sub "ځ" "ć"
+    sub "څ" "c"
+    sub "ح" "ḥ"
+    sub "خ" "ḫ"
+    sub "د" "d"
+    sub "ډ" "d́"
+    sub "ڈ" "d́"
+    sub "ذ" "ḏ"
+    sub "ر" "r"
+    sub "ړ" "ŕ"
+    sub "ڑ" "ŕ"
+    sub "ز" "z"
+    sub "ږ" "ǵ"
+    sub "ژ" "ž"
+    sub "س" "s"
+    sub "ش" "š"
+    sub "ښ" "x́"
+    sub "ص" "ṣ"
+    sub "ض" "ḍ"
+    sub "ط" "ṭ"
+    sub "ظ" "ẓ"
+    sub "ع" "ʿ"
+    sub "غ" "ġ"
+    sub "ف" "f"
+    sub "ق" "q"
+    sub "ک" "k"
+    sub "ك" "k"
+    sub "گ" "g"
+    sub "ګ" "g"
+    sub "ل" "l"
+    sub "م" "m"
+    sub "ن" "n"
+    sub "ڼ" "ń"
+    sub "ه" "h"
+    sub "ھ" "h"
+    sub "و" "w"
+    sub "ي" "y"
+    sub "ی" "y"
+    sub "ى" "ā"
+    sub "َ" "a"
+    sub "ِ" "i"
+    sub "ُ" "u"
+    sub "ً" "an"
+    sub "ٌ" ""
+    sub "ٍ" ""
+    sub "ّ" ""
+    sub "ٰ" "ā"
+  }
+
+}
+
+}

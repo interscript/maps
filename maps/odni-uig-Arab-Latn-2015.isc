@@ -1,0 +1,186 @@
+system "ODNI:uig-Arab:Latn:2015" {
+
+metadata {
+  authority_id odni
+  id 2015
+  language iso-639-2:uig
+  source_script Arab
+  destination_script Latn
+  name ICS-630-01 Romanization of Uyghur Personal Names (2015)
+  source ICS-630-01 Annex U
+  creation_date 2015
+  confirmation_date 2015
+  description {    This system is the Intelligence Community standard for the transliteration of Uyghur person names
+    that will be applied to all final written reports and products for IC consumers. It is not
+    intended to eliminate variations of a name that can contribute forensic information. Rather, it is
+    to provide an IC standard Romanized (English) transliteration from Uyghur that can then be linked
+    to forensic information in ways that will help identify the referent of the name.
+
+    In cases where an individual’s name has already been transliterated in a variant spelling, the IC
+    Standard spelling should appear first, followed by the variant spelling(s) in parentheses at the
+    first usage. In addition, if the original Cyrillic-script or Arabic-script spelling is known, that
+    spelling should also appear in parentheses following the name, if possible, following best
+    practices of the issuing organization and taking into consideration information system capabilities.
+    For example: Zordun Sabir (also seen as Zordun Sabeer, Зордун Сабир ,زوردون سابیر). This convention
+    is designed to ensure that vital forensic information is not lost.
+
+    For names of persons who are known to not be part of the Uyghur-speaking community, use the relevant
+    IC transliteration standard for names from that language (e.g., Yitzhak). A translator’s note may be
+    used to clarify the known origin of the person. Spell names of individuals from languages that are
+    written in Roman letters as they are spelled in those languages (e.g., George Clooney, Jorge Garcia,
+    Georges Pompidou).
+
+    In the case of active senior government officials in the on-line CIA World Factbook and the on-line
+    directory of Chiefs of State and Cabinet Members of Foreign Governments, the spellings given in
+    these on-line reference works should be used in place of the IC Standard. For any individual who has
+    at one time been listed in the Factbook or Chiefs of State directory but who no longer appears in
+    those resources (i.e. is no longer a government official), the IC Standard spelling should appear
+    first, with the spelling, if known, as it previously appeared in those resources listed within
+    parentheses at the first usage.
+
+    The primary goal is to produce a consistent Romanized transcription of names that is specifically
+    readable to the English-speaking non-specialist. The system uses the 26 letters of the standard
+    (English) Roman alphabet. Some ambiguities in the Romanized form will occur without the use of
+    diacritics. However, within the context of a report, where additional information about the
+    individual is provided, the referent will be clearly identified. This system will be used in
+    conjunction with on-line tools, name dictionaries, and lists containing conventional spellings of
+    names of well-known individuals.
+  }
+
+  notes {
+    note "General Note 1 (verbatim): transliterate double digraphs as a single digraph, i.e. \u0448\u0448 -> sh, not shsh"
+    note "General Note 2 (verbatim): in the Roman, no distinction is made between digraphs such as 'sh' and single contiguous letters, (e.g. 's' followed by 'h')."
+    note "General Note 3 (verbatim): the Cyrillic \u044a and \u044c are not transliterated, but instead are left out of the transliteration."
+    note "Printed table (Annex U, p. 2): 35 rows, Cyrillic letter / Uyghur Arabic-script spelling / IC Standard. The Arabic column prints the independent or initial spelling: the vowel letters a e ë i o ö carry a hamza seat (ئا ئە ئې ئى ئو ئۆ); u and ü are printed without a seat (ۇ ۈ). The table cells for ә and е print the Latin letter e and х prints the Latin letter x (the text layer stores the lookalike Cyrillic glyphs U+0435/U+0445; values transcribed from the printed image)."
+    note "Positional variants (not separate printed rows): bare ا ە ې ى ۆ و render a e e i o o, seated ئۇ ئۈ render u, and ی U+06CC renders i — the annex's own example name سابیر (Sabir) prints the medial i with U+06CC. These complete the printed hamza-seated spellings for word-medial and word-final text. Finding (not forced green): the annex example name Zordun Sabir is printed زوردون سابیر with bare و U+0648 for both vowels (o and u), while the table assigns o to ئو and u to ۇ; the map defaults bare و to o, yielding zordon sabir, so the example is not a test. The map does not force word-initial capitalization."
+  }
+}
+
+tests {
+# Exhaustive per-row tests for odni-uig-Arab-Latn-2015, generated from the source
+# document's table.
+# Source: ICS 630-01 Annex U (ANNEX U - Uyghur_Personal_Names_FLTS (U).pdf),
+# p. 2 (letter table); held source
+# interscript-private-references/ics-630-01/ANNEX U -
+# Uyghur_Personal_Names_FLTS (U).pdf. Extraction: annex text layer; every
+# Arabic-cell codepoint cross-checked against the rendered 150-dpi page and
+# 3x cell crops. The printed table has three columns — Cyrillic letter,
+# Uyghur Arabic-script spelling, IC Standard (Latin) — 35 rows. The Arabic
+# column prints the independent/initial spellings: the vowel letters a e ë i
+# o ö carry a hamza seat (ئا ئە ئې ئى ئو ئۆ), u and ü are printed without a
+# seat (ۇ ۈ), and the consonants stand as shown (ۋ w, گ g, ڭ ng, ھ h, etc.).
+# The IC Standard value cells for ә and е print the Latin letter e and х
+# prints the Latin letter x; the text layer stores the lookalike Cyrillic
+# glyphs U+0435/U+0445 — values transcribed from the printed image (same
+# convention as the sibling odni-uig-Cyrl-Latn-2015 artifact). General Notes
+# (verbatim): transliterate double digraphs as a single digraph (шш -> sh,
+# not shsh); in the Roman, no distinction is made between digraphs such as
+# 'sh' and single contiguous letters; the Cyrillic ъ and ь are not
+# transliterated (not table rows of this map). Rows are the 35 printed rows
+# in document order; all 35 pass. The map additionally carries positional
+# variants of the printed vowel spellings so running Arabic-script text
+# transliterates: bare ا ە ې ى ۆ و -> a e e i o o, seated ئۇ ئۈ -> u, and ی
+# U+06CC -> i (the annex's own example name prints the medial i with U+06CC:
+# سابیر sabir; the table cell for ئى prints U+0649). Finding (not forced
+# green): the annex's example name Zordun Sabir is printed زوردون سابیر with
+# bare و U+0648 for BOTH vowels (o and u), while the table assigns o to ئو
+# and u to ۇ; a deterministic letter map defaults bare و to o and yields
+# zordon sabir, so the example is recorded here and excluded from the tests.
+# The map does not force word-initial capitalization.
+# Provenance artifact: scripts/row-sources/odni-uig-Arab-Latn-2015.json (35 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "ئا" -> "a"
+  "ئە" -> "e"
+  "ب" -> "b"
+  "ۋ" -> "w"
+  "گ" -> "g"
+  "غ" -> "gh"
+  "د" -> "d"
+  "ئې" -> "e"
+  "يۆ" -> "yo"
+  "ج" -> "j"
+  "ژ" -> "zh"
+  "ز" -> "z"
+  "ئى" -> "i"
+  "ي" -> "y"
+  "ك" -> "k"
+  "ق" -> "q"
+  "ل" -> "l"
+  "م" -> "m"
+  "ن" -> "n"
+  "ڭ" -> "ng"
+  "ئو" -> "o"
+  "ئۆ" -> "o"
+  "پ" -> "p"
+  "ر" -> "r"
+  "س" -> "s"
+  "ت" -> "t"
+  "ۇ" -> "u"
+  "ۈ" -> "u"
+  "ف" -> "f"
+  "خ" -> "x"
+  "ھ" -> "h"
+  "چ" -> "ch"
+  "ش" -> "sh"
+  "يۇ" -> "yu"
+  "يە" -> "ya"
+}
+
+stage main {
+  # CHARACTERS — multi-character spellings first (longest match wins in a
+  # parallel group; declaration order breaks ties)
+  parallel {
+    # seated hamza + vowel (printed rows and their seated u/ü counterparts)
+    sub "ئا" "a"
+    sub "ئە" "e"
+    sub "ئې" "e"
+    sub "ئى" "i"
+    sub "ئو" "o"
+    sub "ئۆ" "o"
+    sub "ئۇ" "u"
+    sub "ئۈ" "u"
+    # y + vowel (printed rows; the same codepoint sequence occurs medially)
+    sub "يۆ" "yo"
+    sub "يۇ" "yu"
+    sub "يە" "ya"
+
+    # consonants (printed rows)
+    sub "ب" "b"
+    sub "پ" "p"
+    sub "ت" "t"
+    sub "ج" "j"
+    sub "چ" "ch"
+    sub "خ" "x"
+    sub "د" "d"
+    sub "ر" "r"
+    sub "ز" "z"
+    sub "ژ" "zh"
+    sub "س" "s"
+    sub "ش" "sh"
+    sub "غ" "gh"
+    sub "ف" "f"
+    sub "ق" "q"
+    sub "ك" "k"
+    sub "گ" "g"
+    sub "ڭ" "ng"
+    sub "ل" "l"
+    sub "م" "m"
+    sub "ن" "n"
+    sub "ھ" "h"
+    sub "ۋ" "w"
+    sub "ي" "y"
+
+    # vowels (printed ۇ ۈ; positional variants of the printed seated forms)
+    sub "ا" "a"
+    sub "ە" "e"
+    sub "ې" "e"
+    sub "ى" "i"
+    sub "ی" "i"
+    sub "و" "o"
+    sub "ۆ" "o"
+    sub "ۇ" "u"
+    sub "ۈ" "u"
+  }
+}
+
+}

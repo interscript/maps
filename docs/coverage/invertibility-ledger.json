@@ -1962,6 +1962,22 @@
   "one_to_many_examples": {},
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "alalc-mon-Mong-Latn-1997": {
+  "system": "ALA-LC:mon-Mong:Latn:1997",
+  "file": "alalc-mon-Mong-Latn-1997.isc",
+  "pairs": 28,
+  "context_rules": 0,
+  "many_to_one": 1,
+  "many_to_one_examples": {
+   "k": [
+    "ᠺ",
+    "ᠻ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "alalc-mop-Arab-Latn-2012": {
   "system": "ALA-LC:mop-Arab:Latn:2012",
   "file": "alalc-mop-Arab-Latn-2012.isc",
@@ -5545,6 +5561,48 @@
   "one_to_many_examples": {},
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "bgnpcgn-tha-Thai-Latn-1963": {
+  "system": "BGN/PCGN:tha-Thai:Latn:1963",
+  "file": "bgnpcgn-tha-Thai-Latn-1963.isc",
+  "pairs": 123,
+  "context_rules": 63,
+  "many_to_one": 20,
+  "many_to_one_examples": {
+   "": [
+    "ก์",
+    "ข์",
+    "ฃ์",
+    "ค์"
+   ],
+   "a": [
+    "ะ",
+    "ั",
+    "า",
+    "ๅ"
+   ],
+   "ai": [
+    "ัย",
+    "าย"
+   ],
+   "ch": [
+    "จ",
+    "ฉ",
+    "ช",
+    "ฌ"
+   ],
+   "d": [
+    "ฎ",
+    "ด"
+   ],
+   "f": [
+    "ฝ",
+    "ฟ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "bgnpcgn-tha-Thai-Latn-2002": {
   "system": "BGN/PCGN:tha-Thai:Latn:2002",
   "file": "bgnpcgn-tha-Thai-Latn-2002.isc",
@@ -7983,6 +8041,44 @@
    "u": [
     "उ",
     "ु"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "din-pus-Arab-Latn-31635-2011": {
+  "system": "DIN:pus-Arab:Latn:31635-2011",
+  "file": "din-pus-Arab-Latn-31635-2011.isc",
+  "pairs": 125,
+  "context_rules": 11,
+  "many_to_one": 22,
+  "many_to_one_examples": {
+   "": [
+    "ٌ",
+    "ٍ",
+    "ّ",
+    "ْ"
+   ],
+   "ai": [
+    "َي",
+    "َی"
+   ],
+   "d́": [
+    "ڈ",
+    "ډ"
+   ],
+   "d́d́": [
+    "ڈّ",
+    "ډّ"
+   ],
+   "ei": [
+    "ۍ",
+    "ۓ"
+   ],
+   "g": [
+    "ګ",
+    "گ"
    ]
   },
   "one_to_many": 0,
@@ -11138,6 +11234,30 @@
   "one_to_many_examples": {},
   "verdict": "LOSSLESS_ONE_TO_ONE"
  },
+ "kazi-kaz-Cyrl-Latn-2004": {
+  "system": "KAZI:kaz-Cyrl:Latn:2004",
+  "file": "kazi-kaz-Cyrl-Latn-2004.isc",
+  "pairs": 84,
+  "context_rules": 0,
+  "many_to_one": 3,
+  "many_to_one_examples": {
+   "I": [
+    "І",
+    "Ы"
+   ],
+   "’": [
+    "Ь",
+    "ь"
+   ],
+   "”": [
+    "Ъ",
+    "ъ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "kp-kor-Hang-Latn-2002": {
   "system": "KP:kor-Hang:Latn:2002",
   "file": "kp-kor-Hang-Latn-2002.isc",
@@ -11753,6 +11873,48 @@
   },
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "odni-che-Arab-Latn-2015": {
+  "system": "ODNI:che-Arab:Latn:2015",
+  "file": "odni-che-Arab-Latn-2015.isc",
+  "pairs": 46,
+  "context_rules": 3,
+  "many_to_one": 9,
+  "many_to_one_examples": {
+   "": [
+    "ّ",
+    "ْ"
+   ],
+   "'": [
+    "ء",
+    "أ",
+    "ؤ",
+    "إ"
+   ],
+   "a": [
+    "ا",
+    "ة",
+    "ى",
+    "َ"
+   ],
+   "h": [
+    "ح",
+    "ھ"
+   ],
+   "i": [
+    "ي",
+    "يي",
+    "ِ",
+    "ِي"
+   ],
+   "k": [
+    "ك",
+    "ک"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "odni-che-Cyrl-Latn-2015": {
   "system": "ODNI:che-Cyrl:Latn:2015",
   "file": "odni-che-Cyrl-Latn-2015.isc",
@@ -12117,6 +12279,44 @@
     "ئى",
     "ئي",
     "ئی"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "odni-kur-Cyrl-Latn-2015": {
+  "system": "ODNI:kur-Cyrl:Latn:2015",
+  "file": "odni-kur-Cyrl-Latn-2015.isc",
+  "pairs": 87,
+  "context_rules": 0,
+  "many_to_one": 21,
+  "many_to_one_examples": {
+   "A": [
+    "A",
+    "А",
+    "Ә"
+   ],
+   "E": [
+    "E",
+    "Е"
+   ],
+   "Gh": [
+    "Г'",
+    "Г’"
+   ],
+   "H": [
+    "Һ",
+    "Һ'",
+    "Һ’"
+   ],
+   "Kh": [
+    "X",
+    "Х"
+   ],
+   "L": [
+    "Л",
+    "Л^"
    ]
   },
   "one_to_many": 0,
@@ -12501,6 +12701,45 @@
    "Y": [
     "Й",
     "Ы"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "odni-uig-Arab-Latn-2015": {
+  "system": "ODNI:uig-Arab:Latn:2015",
+  "file": "odni-uig-Arab-Latn-2015.isc",
+  "pairs": 44,
+  "context_rules": 0,
+  "many_to_one": 5,
+  "many_to_one_examples": {
+   "a": [
+    "ئا",
+    "ا"
+   ],
+   "e": [
+    "ئې",
+    "ئە",
+    "ې",
+    "ە"
+   ],
+   "i": [
+    "ئى",
+    "ى",
+    "ی"
+   ],
+   "o": [
+    "ئو",
+    "ئۆ",
+    "و",
+    "ۆ"
+   ],
+   "u": [
+    "ئۇ",
+    "ئۈ",
+    "ۇ",
+    "ۈ"
    ]
   },
   "one_to_many": 0,

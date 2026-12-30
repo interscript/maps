@@ -1,0 +1,197 @@
+system "ODNI:che-Arab:Latn:2015" {
+
+metadata {
+  authority_id odni
+  id 2015
+  language iso-639-2:che
+  source_script Arab
+  destination_script Latn
+  name ICS-630-01 Romanization of Chechen Arabic Personal Names (2015)
+  source ICS-630-01 Annex C
+  creation_date 2015
+  confirmation_date 2015
+
+  description {    This system is the Intelligence Community (IC) standard for the transliteration of Chechen names
+    that will be applied to all final written reports and products for IC consumers. It is not intended to
+    eliminate variations of a name that can contribute forensic information. Rather, it is to provide an
+    IC standard Romanized (English) transliteration from Chechen that can then be linked to forensic
+    information in ways that will help identify the referent of the name.
+    In cases where an individual’s name has already been transliterated in a variant spelling, the IC
+    Standard spelling should appear first, followed by the variant spelling(s) in parentheses at the first
+    usage. In addition, if the original Cyrillic or Arabic-script spelling is known, that spelling should
+    also appear in parentheses following the name, if possible, following best practices of the issuing
+    organization and taking into consideration information system capabilities. For example: Ilyas
+    Akhmadkant (also seen as Ilyas Axmadkhant, Ильяс Ахмадкӏант). This convention is designed
+    to ensure that vital forensic information is not lost.
+    For names of persons who are known to not be part of the Chechen-speaking community, use the
+    relevant IC transliteration standard for names from that language (e.g., Mikhail, Yitzhak). A
+    translator’s note may be used to clarify the known origin of the person. Spell names of
+    individuals from languages that are written in Roman letters as they are spelled in those
+    languages (e.g., George Clooney, Jorge Garcia, Georges Pompidou).
+    In the case of active senior government officials in the on-line CIA World Factbook and the online
+    directory of Chiefs of State and Cabinet Members of Foreign Governments, the spellings
+    given in these on-line reference works should be used in place of the IC Standard. For any
+    individual who has at one time been listed in the Factbook or Chiefs of State directory but who no
+    longer appears in those resources (i.e. is no longer a government official), the IC Standard
+    spelling should appear first, with the spelling, if known, as it previously appeared in those
+    resources listed within parentheses at the first usage.
+    The primary goal is to produce a consistent Romanized transcription of names that is specifically
+    readable to the English-speaking non-specialist. The system uses the 26 letters of the standard
+    (English) Roman alphabet plus the apostrophe. Some ambiguities in the Romanized form will
+    occur without the use of diacritics. However, within the context of a report, where additional
+    information about the individual is provided, the referent will be clearly identified. This system
+    will be used in conjunction with on-line tools, name dictionaries, and lists containing
+    conventional spellings of names of well-known individuals.
+  }
+
+  notes {
+    note "Table 2 From Arabic Script (p. C-3) prints 32 rows; 31 are generated tests. Footnote 1 (verbatim): \"Determined by position in word and/or by Arabic diacritic.\" The ا row prints a, i, u: the map renders the bare alif a, and fatha / kasra / damma as a / i / u (with the merges fatha+alif, kasra+yeh, damma+waw -> a / i / u, since long and short vowels are not distinguished)."
+    note "Footnote 2 (verbatim): \"This is a single apostrophe as found on regular US keyboards (ASCII character 39), though software may render the apostrophe with differing appearances (e.g. curved left or right). Note that the same apostrophe is used for 'ع' and 'ء'.\" The map emits ASCII apostrophe U+0027 for ع and for hamza."
+    note "Footnote 3 (verbatim): \"When used as a consonant, 'و' --> 'v', following the standard dialect as spoken in Chechnya. When used as vowel, 'و' --> 'u' or 'o', depending on the vowel quality.\" The map renders و as v before a vowel letter (ا ي ی ة) and as u otherwise; the vowel-quality reading o is lexical and recorded here, not forced."
+    note "Footnote 4 (verbatim): \"When used as consonant, 'ي' --> 'y'. When used as vowel, 'ي' --> 'i' or 'e', depending on the vowel quality. Add a preceding 'y' if the vowel is preceded by the sound of a 'y' consonant.\" The map renders ي as y before a vowel letter and as i otherwise, and the printed row يي -> i (Table 2) is encoded first; the e reading, the yi/ye footnote cases and any vowel-quality choice are lexical and recorded here."
+    note "Footnote 5: \"This is alif maqsura.\" The printed cell stores U+06CC (Farsi yeh shape); the map renders U+06CC and the Arabic alif maqsura U+0649 as a. The printed kaf cell is ک U+06A9; the map also accepts the Arabic kaf U+0643 as k."
+    note "Footnote 6 (verbatim): \"Chechen proper names which end in ta' marbuta, such as Hadiya and Madina, are usually written with an 'a'.\" The map renders ة -> a in all positions."
+    note "Footnote 7 (verbatim): \"A word-initial hamza 'ء' is not represented, but instead is left out of the transliteration. Hamza on any other seat goes to a single apostrophe.\" The map omits a word-initial bare hamza and renders non-initial bare hamza and the seats أ إ ؤ ئ as a single ASCII apostrophe. The bare ء row is therefore not a generated test (its printed value ' is the non-initial reading)."
+    note "Other notes (verbatim): the romanization follows the dialect spoken in Chechnya rather than other local pronunciations; long and short vowels are not distinguished in this system; in the Roman, no distinction is made between digraphs such as sh and single contiguous letters. Shadda is not mentioned by Annex C Table 2 and is dropped (no gemination rule is given for the Arabic-script table)."
+  }
+}
+
+tests {
+# Exhaustive per-row tests for odni-che-Arab-Latn-2015, generated from the source
+# document's table.
+# Source: ICS 630-01 Annex C (ANNEX C - Chechen_Personal_Names_FLTS
+# (U).pdf), p. C-3, Table 2 'From Arabic Script'; held source
+# interscript-private-references/ics-630-01/ANNEX C -
+# Chechen_Personal_Names_FLTS (U).pdf. Extraction: annex text layer, every
+# key codepoint and value cross-checked against the rendered page image.
+# Table 2 prints 32 rows in two column pairs: ا a, i, u (Note 1: 'Determined
+# by position in word and/or by Arabic diacritic'); ب b; پ p; ت t; تس ts; تش
+# ch; ج j; ح h; خ kh; د d; ر r; ز z; س s; ش sh; ط t; ع '; غ gh; ف f; ق q; ڨ
+# q; ک k; گ g; ل l; م m; ن n; ھ h; و v, u, o (Note 3: consonant v; vowel u
+# or o); ي y, i, e, yi, ye (Note 4: consonant y; vowel i or e; add a
+# preceding y if the vowel is preceded by the sound of a y consonant); يي i;
+# ی a (Note 5: alif maqsura; printed cell U+06CC); ة a (Note 6); ء ' (Note
+# 7: word-initial hamza not represented; hamza on any other seat goes to a
+# single apostrophe). Note 2: ASCII apostrophe (39) is used for ع and ء.
+# Other notes (verbatim): romanization follows the dialect spoken in
+# Chechnya; long and short vowels are not distinguished; no distinction
+# between digraphs such as sh and single contiguous letters. Multi-value
+# rows (defaults recorded as the bare-key rows): ا -> a (a/i/u by position
+# and Arabic diacritic; the map renders fatha/kasra/damma as a/i/u and the
+# merges fatha+alif, kasra+yeh, damma+waw as a/i/u); و -> u (v before a
+# vowel letter ا ي ی ة; u/o vowel quality is lexical); ي -> i (y before a
+# vowel letter; i/e vowel quality and the yi/ye footnote are lexical); يي ->
+# i (printed row). The bare ء row is not a generated test: Note 7 omits a
+# word-initial hamza (empty output is not expressible as a generator row);
+# non-initial hamza renders apostrophe (tested in the map). Other-hamza
+# seats أ إ ؤ ئ render a single apostrophe per Note 7. 31 of the 32 printed
+# table rows are generated tests; all 31 pass. Findings: none against the
+# table; Note 5's printed key is U+06CC (Farsi yeh shape) and the map also
+# accepts the Arabic alif maqsura U+0649; the printed kaf cell is ک U+06A9
+# and the map also accepts the Arabic kaf U+0643; shadda is not specified by
+# Annex C (dropped).
+# Provenance artifact: scripts/row-sources/odni-che-Arab-Latn-2015.json (31 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "ا" -> "a"
+  "ب" -> "b"
+  "پ" -> "p"
+  "ت" -> "t"
+  "تس" -> "ts"
+  "تش" -> "ch"
+  "ج" -> "j"
+  "ح" -> "h"
+  "خ" -> "kh"
+  "د" -> "d"
+  "ر" -> "r"
+  "ز" -> "z"
+  "س" -> "s"
+  "ش" -> "sh"
+  "ط" -> "t"
+  "ع" -> "'"
+  "غ" -> "gh"
+  "ف" -> "f"
+  "ق" -> "q"
+  "ڨ" -> "q"
+  "ک" -> "k"
+  "گ" -> "g"
+  "ل" -> "l"
+  "م" -> "m"
+  "ن" -> "n"
+  "ھ" -> "h"
+  "و" -> "u"
+  "ي" -> "i"
+  "يي" -> "i"
+  "ی" -> "a"
+  "ة" -> "a"
+}
+
+stage main {
+  # CHARACTERS — longest match first: digraphs, vowel-sign merges, and the
+  # hamza seats (Footnote 7: any seat other than the word-initial bare hamza
+  # renders a single ASCII apostrophe)
+  parallel {
+    sub "تش" "ch"
+    sub "تس" "ts"
+    sub "يي" "i"
+    sub "\u064e\u0627" "a"
+    sub "\u0650\u064a" "i"
+    sub "\u064f\u0648" "u"
+
+    sub "أ" "'"
+    sub "إ" "'"
+    sub "ؤ" "'"
+    sub "ئ" "'"
+    sub "ء" "'"
+
+    # consonants (Table 2)
+    sub "ب" "b"
+    sub "پ" "p"
+    sub "ت" "t"
+    sub "ج" "j"
+    sub "ح" "h"
+    sub "خ" "kh"
+    sub "د" "d"
+    sub "ر" "r"
+    sub "ز" "z"
+    sub "س" "s"
+    sub "ش" "sh"
+    sub "ط" "t"
+    sub "ع" "'"
+    sub "غ" "gh"
+    sub "ف" "f"
+    sub "ق" "q"
+    sub "ڨ" "q"
+    sub "ک" "k"
+    sub "ك" "k"
+    sub "گ" "g"
+    sub "ل" "l"
+    sub "م" "m"
+    sub "ن" "n"
+    sub "ھ" "h"
+    sub "ة" "a"
+    sub "ی" "a"
+    sub "ى" "a"
+
+    # vowels and glides (Table 2 multi-value rows; Footnotes 1, 3, 4)
+    sub "ا" "a"
+    sub { from "و" to "v" after any("ايیة") }
+    sub "و" "u"
+    sub { from "ي" to "y" after any("اویة") }
+    sub "ي" "i"
+
+    # vowel diacritics (Footnote 1) and sukun / shadda
+    sub "\u064e" "a"
+    sub "\u0650" "i"
+    sub "\u064f" "u"
+    sub "\u0652" ""
+    sub "\u0651" ""
+  }
+
+  # Footnote 7: word-initial bare hamza is not represented
+  sub {
+    from boundary + "ء"
+    to ""
+  }
+}
+
+}

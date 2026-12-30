@@ -3,7 +3,7 @@
 The BGN/PCGN romanization systems are joint standards of the United
 States Board on Geographic Names (BGN) and the Permanent Committee on
 Geographical Names for British Official Use (PCGN). The Interscript
-corpus implements 76 BGN/PCGN maps across 62 language codes. Four of
+corpus implements 77 BGN/PCGN maps across 62 language codes. Four of
 those codes, namely `deu`, `fao`, `isl`, and `sme`, are Roman-script
 spelling conventions rather than conversions from another script.
 
@@ -61,7 +61,7 @@ spelling conventions rather than conversions from another script.
 |Ossetian |os, oss |`bgnpcgn-os-Cyrl-Latn-2009`, `bgnpcgn-oss-Cyrl-Latn-2009`
 |Tajik |tgk |`bgnpcgn-tgk-Cyrl-Latn-1994`
 |Tatar |tat |`bgnpcgn-tat-Cyrl-Latn-2007`
-|Thai |tha |`bgnpcgn-tha-Thai-Latn-2002`
+|Thai |tha |`bgnpcgn-tha-Thai-Latn-1963`, `bgnpcgn-tha-Thai-Latn-2002`
 |Tigrinya |tir |`bgnpcgn-tir-Ethi-Latn-2007`
 |Turkmen |tuk |`bgnpcgn-tuk-Cyrl-Latn-1979`, `bgnpcgn-tuk-Cyrl-Latn-1993`
 |Udmurt |udm |`bgnpcgn-udm-Cyrl-Latn-2011`
@@ -84,6 +84,11 @@ which substitutes for a BGN/PCGN rule map.
 
 The collection also contains the 2012 revision of the Kurdish system,
 while the corpus implements the 2007 edition.
+
+The BGN Romanization Guide 1964 holds the earlier editions of several
+systems; the 1963 Thai system (pp. 47-51 of the guide, the predecessor of
+the 2002 Royal Institute agreement) is encoded as
+`bgnpcgn-tha-Thai-Latn-1963`.
 
 == Neural model coverage
 

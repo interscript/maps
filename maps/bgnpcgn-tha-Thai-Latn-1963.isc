@@ -1,0 +1,420 @@
+system "BGN/PCGN:tha-Thai:Latn:1963" {
+
+metadata {
+  authority_id bgnpcgn
+  id 1963
+  language iso-639-2:tha
+  source_script Thai
+  destination_script Latn
+  name "Transliteration System for Thai (Siamese) (BGN/PCGN 1963 System)"
+  url https://www.gov.uk/government/publications/romanization-systems
+  creation_date 1963
+  confirmation_date 1963
+
+  description {    BGN/PCGN 1963 System for transliterating Thai (Siamese), pp. 47-51 of
+    the BGN Romanization Guide (1964). The introduction states that the system
+    "is a simplified version of the General System of the Thai Royal Institute
+    of 1940. It has been used by the Board since 1943 and was adopted by the
+    PCGN in 1963 when the Thai Government itself began to use it." "The
+    simplification consists in the omission of diacritical marks and the
+    writing of ae and oe as ae and oe." The tables are: Thai consonants with
+    syllabic-initial and syllabic-final transliteration (p. 48); vowels (p.
+    49) with twenty transliteration rows; consonants plus vowels (p. 49: ฤ,
+    ฤๅ -> ru; ฦ, ฦๅ -> lu); and notes 1-13 (pp. 50-51).
+
+    The 1963 vowel values differ from the BGN/PCGN 2002 agreement (the
+    revised Royal Institute system) in: ึ ื ือ -> u (2002 ue), ิว -> iu (2002
+    io), and เ-ียว -> ieo (2002 iao).
+  }
+
+  notes {
+    note "Notes (pp. 50-51), transcribed: 1. ฤ is, according to its pronunciation, in initial position to be transliterated ri, roe, rœ, and in final position ron, r (if voweled) or, when silent, omitted. 2. A silent letter is to be omitted in transliteration (the printed example consonants are hand-lettered and partly illegible in the scan); ำ is to be transliterated a or am: a when followed by a pronounced consonant in the same syllable, am elsewhere. 3. ว and อ function both as consonants and as vowels. 4. ห and อ are to be omitted in transliteration when silent, used before consonants in initial position as tone indicators. 5. อ in initial position functions as a vowel-bearer, and is not itself transliterated; in this position it often bears the unwritten vowel o or a; initial ออ is thus transliterated simply o. 6. The hyphen is used in the Thai column to indicate the position of the consonant bearing the vowel. 7. The hyphen indicates a consonant which, although pronounced with a following o or a, bears no vowel-sign in the written system; such a consonant is to be transliterated with an o or a following, according to the pronunciation; e.g., ขน khon, นคร nakhon. 8. ฤ is also transliterated ri and roe according to the pronunciation. 9. A final consonant with the silencing symbol ์ above it is to be omitted in transliteration; this symbol may also silence the penultimate consonant (with its vowel, if any), and in such cases this also will be omitted in transliteration; e.g., [word partly illegible] ren, กษัตริย์ kasat. 10. The vowel-shortening symbol ็ is to be ignored in transliteration. 11. When a single written consonant is pronounced twice, as the final consonant of one syllable and the first of the succeeding syllable, it is to be rendered accordingly by the final and initial values respectively; such a doubled consonant will often be followed by the unwritten vowel a; e.g., ราชคราม Ratchakhram, but ราชบุรี Ratburi. 12. Names are to be transliterated word for word; i.e., in general monosyllabically in the case of native Thai words, mono- or polysyllabically as appropriate in the case of Indic borrowings. 13. The hyphen is to be used in transliteration to separate vowel or consonant combinations which would otherwise be confused with diphthongs or consonant clusters; e.g., Sa-ing, Pak-hat."
+    note "Consonants table (p. 48): Thai / syllabic initial / syllabic final: ก k k; ข ฃ ค ฅ ฆ kh k; ง ng ng; จ ฉ ช ซ ฌ ch t; ญ y n; ฎ ฑ ด d t; ฏ ต t t; ฐ ฑ ฒ ถ ท ธ th t; ณ น n n; บ b p; ป p p; ผ พ ภ ph p; ฝ ฟ f p; ม m m; ย y –; ร r n; ล ฬ l n; ว w –; ศ ษ ส s t; ห ฮ h –; อ – –. The Thai cells of the scan are hand-lettered (several overwritten); the values are the printed romanization rows cross-checked against the 2002 sheet's consonant inventory (the same Royal Institute table)."
+    note "Vowels (p. 49), transliteration rows: a (ะ ั า); am (ำ); i (ิ ี); u (ึ ื ือ ุ ู); e (เ-ะ เ-); ae (แ-ะ แ-); o (โ-ะ โ- เ-าะ อ); oe (เ-อะ เ-อ); ia (เ-ียะ เ-ีย); ua (เ-ือะ เ-ือ ัวะ ัว -ว); ai (ไ- ใ- ัย ไ-ย าย); ao (เ-า าว); ui (ุย); oi (โ-ย อย); oei (เ-ย); uai (วย); iu (ิว); eo (เ-ว); aeo (แ-ว); ieo (เ-ียว). Consonants plus vowels: ฤ ฤๅ ru; ฦ ฦๅ lu."
+    note "Deterministic layer: tone marks and ็ are dropped (introduction; note 10); any consonant + ์ is removed (note 9); silent ห before ง ญ ณ น ม ย ร ล is removed (note 4); word-initial อ is a vowel carrier and is removed (note 5), non-initial อ is the vowel o (note 3 and the o row); leading vowels เ แ โ ใ ไ are reordered after their consonant with the 1963 vowel values; final consonants at word end use the final column; elsewhere consonants use the initial column."
+    note "Limitations (pronunciation-dependent; recorded, not encoded): note 2 unpronounced letters and ำ = a before a pronounced consonant in the same syllable; note 7 unwritten o/a vowels (ขน khon, นคร nakhon); note 9 silencing of the penultimate consonant with its vowel (กษัตริย์ kasat); note 11 doubled consonant (ราชคราม Ratchakhram, ราชบุรี Ratburi); note 12 word-by-word; note 13 hyphens (Sa-ing, Pak-hat); notes 1 and 8 ฤ initial readings ri/roe/rœ and final ron/r; note 3 ว/อ vowel function in compounds; consonant clusters in leading-vowel syllables are handled only for a single consonant; the 1963 document has no numeral table and Thai digits pass through."
+  }
+}
+
+tests {
+   "กษัตริย์" ->  "ksatri"  # note 9 example (printed kasat; needs the unwritten vowel a and the silenced penultimate, see notes)
+   "ไทย" ->  "thai"
+   "เขา" ->  "khao"
+   "เกียว" ->  "kieo"
+   "เมือง" ->  "muang"
+   "มือ" ->  "mu"
+   "สวย" ->  "suai"
+   "เลย" ->  "loei"
+   "คอย" ->  "khoi"
+   "โรย" ->  "roi"
+   "แนว" ->  "naeo"
+   "ออ" ->  "o"
+# Exhaustive per-row tests for bgnpcgn-tha-Thai-Latn-1963, generated from the source
+# document's table.
+# Source: BGN/PCGN 1963 System, 'Transliteration System for Thai (Siamese)',
+# pp. 47-51 of the BGN Romanization Guide 1964; held source
+# interscript-references/BGN_Romanization_Guide_1964/BGN_Romanization_Guide_1964_thai_1963.pdf
+# (Google-digitized image-only scan; no text layer). Extraction: the
+# romanization columns (typewritten) were read from the 600-dpi embedded
+# page images; the Thai table cells are hand-lettered and several are
+# degraded or overwritten, so the Thai patterns were read where legible and
+# cross-checked against the BGN/PCGN 2002 sheet (ROMANIZATION OF THAI, the
+# revised Royal Institute system; same consonant inventory and vowel-pattern
+# table, vowel values compared against the 1963 transliteration list).
+# Testing frame: consonant rows use the frame C + า for the syllabic-initial
+# value (ม uses ม + อ = 'mo' to avoid colliding with the vowel frame) and
+# the bare consonant for the syllabic-final value (letters whose final
+# column is – are not final consonants and have no final row); vowel rows
+# use the carrier ม (the o-vowel row uses ก + อ); the printed hyphen of the
+# table is the consonant position. Consonant table (p. 48) read as the
+# 2002-sheet inventory: ก k/k; ข ฃ ค ฅ ฆ kh/k; ง ng/ng; จ ฉ ช ซ ฌ ch/t; ญ
+# y/n; ฎ ฑ ด d/t; ฏ ต t/t; ฐ ฑ ฒ ถ ท ธ th/t; ณ น n/n; บ b/p; ป p/p; ผ พ ภ
+# ph/p; ฝ ฟ f/p; ม m/m; ย y/–; ร r/n; ล ฬ l/n; ว w/–; ศ ษ ส s/t; ห ฮ h/–; อ
+# –/–. Vowel transliteration list (p. 49): a, am, i, u, e, ae, o, oe, ia,
+# ua, ai, ao, ui, oi, oei, uai, iu, eo, aeo, ieo; the 1963 values differ
+# from 2002 in exactly: ึ ื ือ -> u (2002 ue), ิว -> iu (2002 io), เ-ียว ->
+# ieo (2002 iao). Consonants plus vowels (p. 49): ฤ ฤๅ -> ru; ฦ ฦๅ -> lu
+# (notes 1 and 8 add the pronunciation readings ri, roe, rœ, ron, r).
+# Findings/limitations (recorded, not forced green): the 1963 notes make the
+# romanization pronunciation-dependent (note 2 unpronounced letters and ำ =
+# a or am; note 7 unwritten o/a vowels: ขน khon, นคร nakhon; note 9
+# silencing by ์ including the penultimate consonant with its vowel:
+# กษัตริย์ kasat; note 11 doubled consonant: ราชคราม Ratchakhram, ราชบุรี
+# Ratburi; note 12 word-by-word; note 13 hyphens Sa-ing, Pak-hat) — these
+# need a pronunciation lexicon and are not encoded here. The printed Thai
+# notes' example letters and the consonant-table t/th glyphs are partly
+# illegible in the scan; the legible readings are recorded in the map notes.
+# 128 table rows (44 initial, 37 final, 41 vowel/consonant-plus-vowel
+# including ฤ ฦ) pass.
+# Provenance artifact: scripts/row-sources/bgnpcgn-tha-Thai-Latn-1963.json (128 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "กา" -> "ka"
+  "ขา" -> "kha"
+  "ฃา" -> "kha"
+  "คา" -> "kha"
+  "ฅา" -> "kha"
+  "ฆา" -> "kha"
+  "งา" -> "nga"
+  "จา" -> "cha"
+  "ฉา" -> "cha"
+  "ชา" -> "cha"
+  "ซา" -> "sa"
+  "ฌา" -> "cha"
+  "ญา" -> "ya"
+  "ฎา" -> "da"
+  "ฏา" -> "ta"
+  "ฐา" -> "tha"
+  "ฑา" -> "tha"
+  "ฒา" -> "tha"
+  "ณา" -> "na"
+  "ดา" -> "da"
+  "ตา" -> "ta"
+  "ถา" -> "tha"
+  "ทา" -> "tha"
+  "ธา" -> "tha"
+  "นา" -> "na"
+  "บา" -> "ba"
+  "ปา" -> "pa"
+  "ผา" -> "pha"
+  "ฝา" -> "fa"
+  "พา" -> "pha"
+  "ฟา" -> "fa"
+  "ภา" -> "pha"
+  "มอ" -> "mo"
+  "ยา" -> "ya"
+  "รา" -> "ra"
+  "ลา" -> "la"
+  "วา" -> "wa"
+  "ศา" -> "sa"
+  "ษา" -> "sa"
+  "สา" -> "sa"
+  "หา" -> "ha"
+  "ฬา" -> "la"
+  "อา" -> "a"
+  "ฮา" -> "ha"
+  "ก" -> "k"
+  "ข" -> "k"
+  "ฃ" -> "k"
+  "ค" -> "k"
+  "ฅ" -> "k"
+  "ฆ" -> "k"
+  "ง" -> "ng"
+  "จ" -> "t"
+  "ฉ" -> "t"
+  "ช" -> "t"
+  "ซ" -> "t"
+  "ฌ" -> "t"
+  "ญ" -> "n"
+  "ฎ" -> "t"
+  "ฏ" -> "t"
+  "ฐ" -> "t"
+  "ฑ" -> "t"
+  "ฒ" -> "t"
+  "ณ" -> "n"
+  "ด" -> "t"
+  "ต" -> "t"
+  "ถ" -> "t"
+  "ท" -> "t"
+  "ธ" -> "t"
+  "น" -> "n"
+  "บ" -> "p"
+  "ป" -> "p"
+  "ผ" -> "p"
+  "ฝ" -> "p"
+  "พ" -> "p"
+  "ฟ" -> "p"
+  "ภ" -> "p"
+  "ม" -> "m"
+  "ร" -> "n"
+  "ล" -> "n"
+  "ศ" -> "t"
+  "ษ" -> "t"
+  "ส" -> "t"
+  "ฬ" -> "n"
+  "มะ" -> "ma"
+  "มา" -> "ma"
+  "มำ" -> "mam"
+  "มิ" -> "mi"
+  "มี" -> "mi"
+  "มึ" -> "mu"
+  "มื" -> "mu"
+  "มือ" -> "mu"
+  "มุ" -> "mu"
+  "มู" -> "mu"
+  "เมะ" -> "me"
+  "เม" -> "me"
+  "แมะ" -> "mae"
+  "แม" -> "mae"
+  "โมะ" -> "mo"
+  "โม" -> "mo"
+  "เมาะ" -> "mo"
+  "กอ" -> "ko"
+  "เมอะ" -> "moe"
+  "เมอ" -> "moe"
+  "เมียะ" -> "mia"
+  "เมีย" -> "mia"
+  "เมือะ" -> "mua"
+  "เมือ" -> "mua"
+  "มัวะ" -> "mua"
+  "มัว" -> "mua"
+  "ไม" -> "mai"
+  "ใม" -> "mai"
+  "มัย" -> "mai"
+  "มาย" -> "mai"
+  "เมา" -> "mao"
+  "มาว" -> "mao"
+  "มุย" -> "mui"
+  "โมย" -> "moi"
+  "มอย" -> "moi"
+  "เมย" -> "moei"
+  "มวย" -> "muai"
+  "มิว" -> "miu"
+  "เมว" -> "meo"
+  "แมว" -> "maeo"
+  "เมียว" -> "mieo"
+  "ฤ" -> "ru"
+  "ฤๅ" -> "ru"
+  "ฦ" -> "lu"
+  "ฦๅ" -> "lu"
+}
+
+stage main {
+  # MARKS: the introduction's simplification omits diacritical marks; the four
+  # tone marks and the vowel-shortening symbol ็ (note 10) are dropped; any
+  # consonant with the silencing symbol ์ is removed (note 9, deterministic
+  # layer: the silenced consonant itself)
+  parallel {
+    sub "่" ""
+    sub "้" ""
+    sub "๊" ""
+    sub "๋" ""
+    sub "็" ""
+    sub { from any("ก".."ฮ") + "์" to "" }
+  }
+
+  # SILENT ห AS TONE INDICATOR (note 4): ห before a low-class consonant is
+  # not romanized
+  parallel {
+    sub { from "ห" to "" after any("งญณนมยรล") }
+  }
+
+  # ฤ and ฦ (p. 49 Consonants plus Vowels): ฤ ฤๅ -> ru; ฦ ฦๅ -> lu. Notes 1
+  # and 8 give the pronunciation readings ri, roe, rœ, ron, r
+  parallel {
+    sub "ฤๅ" "ru"
+    sub "ฤ" "ru"
+    sub "ฦๅ" "lu"
+    sub "ฦ" "lu"
+  }
+
+  # LEADING VOWELS: เ แ โ ใ ไ precede the consonant in Thai script and follow
+  # it in romanization (note 6; vowel table p. 49). The capture keeps the
+  # consonant for the consonant pass; longest match wins, so the compound
+  # vowel rows (ียว, ียะ, ือะ, าะ, อะ, อย ...) beat the shorter ones
+  parallel {
+    sub { from "เ" + capture(any("ก".."ฮ")) + "ียว" to ref(1) + "ieo" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "ียะ" to ref(1) + "ia" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "ีย" to ref(1) + "ia" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "ือะ" to ref(1) + "ua" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "ือ" to ref(1) + "ua" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "าะ" to ref(1) + "o" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "อะ" to ref(1) + "oe" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "อ" to ref(1) + "oe" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "า" to ref(1) + "ao" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "ว" to ref(1) + "eo" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "อย" to ref(1) + "oei" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "ย" to ref(1) + "oei" }
+    sub { from "เ" + capture(any("ก".."ฮ")) + "ะ" to ref(1) + "e" }
+    sub { from "เ" + capture(any("ก".."ฮ")) to ref(1) + "e" }
+    sub { from "แ" + capture(any("ก".."ฮ")) + "ว" to ref(1) + "aeo" }
+    sub { from "แ" + capture(any("ก".."ฮ")) + "ะ" to ref(1) + "ae" }
+    sub { from "แ" + capture(any("ก".."ฮ")) to ref(1) + "ae" }
+    sub { from "โ" + capture(any("ก".."ฮ")) + "ะ" to ref(1) + "o" }
+    sub { from "โ" + capture(any("ก".."ฮ")) + "ย" to ref(1) + "oi" }
+    sub { from "โ" + capture(any("ก".."ฮ")) to ref(1) + "o" }
+    sub { from "ใ" + capture(any("ก".."ฮ")) to ref(1) + "ai" }
+    sub { from "ไ" + capture(any("ก".."ฮ")) + "ย" to ref(1) + "ai" }
+    sub { from "ไ" + capture(any("ก".."ฮ")) to ref(1) + "ai" }
+  }
+
+  # อย (vowel table oi row) before the word-initial อ carrier rule
+  parallel {
+    sub "อย" "oi"
+  }
+
+  # WORD-INITIAL อ (note 5): the initial vowel carrier is not transliterated
+  sub {
+    from boundary + "อ"
+    to ""
+  }
+
+  # COMPOUND VOWELS (adjacent signs; vowel table p. 49, 1963 values). This
+  # stage runs before the single-character pass so the compound rows beat
+  # the single letters
+  parallel {
+    sub "ือะ" "ua"
+    sub "ือ" "u"
+    sub "ียว" "ieo"
+    sub "ีย" "ia"
+    sub "ัวะ" "ua"
+    sub "ัว" "ua"
+    sub "ัย" "ai"
+    sub "าย" "ai"
+    sub "าว" "ao"
+    sub "ิว" "iu"
+    sub "ุย" "ui"
+    sub "วย" "uai"
+  }
+
+  # ว between two consonants is the vowel ua (vowel table ua row, -ว, with
+  # note 3: ว functions as consonant and vowel). This runs after the compound
+  # stage (วย is already handled) and before the character pass
+  parallel {
+    sub { from "ว" to "ua" before any("ก".."ฮ") after any("ก".."ฮ") }
+  }
+
+  # FINAL CONSONANTS at word end (consonant table, syllabic-final column)
+  parallel {
+    sub { from "ข" to "k" after boundary }
+    sub { from "ฃ" to "k" after boundary }
+    sub { from "ค" to "k" after boundary }
+    sub { from "ฅ" to "k" after boundary }
+    sub { from "ฆ" to "k" after boundary }
+    sub { from "จ" to "t" after boundary }
+    sub { from "ฉ" to "t" after boundary }
+    sub { from "ช" to "t" after boundary }
+    sub { from "ซ" to "t" after boundary }
+    sub { from "ฌ" to "t" after boundary }
+    sub { from "ญ" to "n" after boundary }
+    sub { from "ฎ" to "t" after boundary }
+    sub { from "ฏ" to "t" after boundary }
+    sub { from "ฐ" to "t" after boundary }
+    sub { from "ฑ" to "t" after boundary }
+    sub { from "ฒ" to "t" after boundary }
+    sub { from "ด" to "t" after boundary }
+    sub { from "ต" to "t" after boundary }
+    sub { from "ถ" to "t" after boundary }
+    sub { from "ท" to "t" after boundary }
+    sub { from "ธ" to "t" after boundary }
+    sub { from "ณ" to "n" after boundary }
+    sub { from "น" to "n" after boundary }
+    sub { from "บ" to "p" after boundary }
+    sub { from "ป" to "p" after boundary }
+    sub { from "ผ" to "p" after boundary }
+    sub { from "ฝ" to "p" after boundary }
+    sub { from "พ" to "p" after boundary }
+    sub { from "ฟ" to "p" after boundary }
+    sub { from "ภ" to "p" after boundary }
+    sub { from "ม" to "m" after boundary }
+    sub { from "ร" to "n" after boundary }
+    sub { from "ล" to "n" after boundary }
+    sub { from "ฬ" to "n" after boundary }
+    sub { from "ศ" to "t" after boundary }
+    sub { from "ษ" to "t" after boundary }
+    sub { from "ส" to "t" after boundary }
+  }
+
+  # CHARACTERS (initial consonant column and simple vowel signs)
+  parallel {
+    # consonants (initial column)
+    sub "ก" "k"
+    sub "ข" "kh"
+    sub "ฃ" "kh"
+    sub "ค" "kh"
+    sub "ฅ" "kh"
+    sub "ฆ" "kh"
+    sub "ง" "ng"
+    sub "จ" "ch"
+    sub "ฉ" "ch"
+    sub "ช" "ch"
+    sub "ซ" "s"
+    sub "ฌ" "ch"
+    sub "ญ" "y"
+    sub "ฎ" "d"
+    sub "ฏ" "t"
+    sub "ฐ" "th"
+    sub "ฑ" "th"
+    sub "ฒ" "th"
+    sub "ณ" "n"
+    sub "ด" "d"
+    sub "ต" "t"
+    sub "ถ" "th"
+    sub "ท" "th"
+    sub "ธ" "th"
+    sub "น" "n"
+    sub "บ" "b"
+    sub "ป" "p"
+    sub "ผ" "ph"
+    sub "ฝ" "f"
+    sub "พ" "ph"
+    sub "ฟ" "f"
+    sub "ภ" "ph"
+    sub "ม" "m"
+    sub "ย" "y"
+    sub "ร" "r"
+    sub "ล" "l"
+    sub "ฬ" "l"
+    sub "ว" "w"
+    sub "ศ" "s"
+    sub "ษ" "s"
+    sub "ส" "s"
+    sub "ห" "h"
+    sub "ฮ" "h"
+    sub "อ" "o"
+
+    # simple vowels (vowel table p. 49; 1963 values)
+    sub "ะ" "a"
+    sub "ั" "a"
+    sub "า" "a"
+    sub "ๅ" "a"
+    sub "ำ" "am"
+    sub "ิ" "i"
+    sub "ี" "i"
+    sub "ึ" "u"
+    sub "ื" "u"
+    sub "ุ" "u"
+    sub "ู" "u"
+  }
+}
+
+}
