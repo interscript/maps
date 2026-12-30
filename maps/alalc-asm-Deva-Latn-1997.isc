@@ -35,6 +35,117 @@ tests {
    "কমুম্বাইৰ মেয়ৰৰ দেহত কোভিড পজিটিভ" ->  "kamumbāira meẏarara dehata kobhiḍa pajiṭibha"
    "টুইটাৰযোগে খোদ সদৰী কৰে এই কথা" ->  "ṭuiṭāraẏoge khoda sadarī kare ei kathā"
    "লখিমপুৰ জিলাৰ নাৰায়ণপুৰৰ বৰপথাৰত আজি প্ৰশান্তি ধাম নামেৰে এখন বৃদ্ধাশ্ৰমৰ শুভাৰম্ভ কৰা হয়" ->  "lakhimapura jilāra nārāẏaṇapurara barapathārata āji praśānti dhāma nāmere ekhana bṛddhāśramara śubhārambha karā haẏa"
+# Exhaustive per-row tests for alalc-asm-Deva-Latn-1997, generated from the source
+# document's table.
+# Source: ALA-LC Assamese Romanization Table, 2012 version, pp. 1-2; held
+# source interscript-private-references/alalc/alalc-assamese.pdf (sha256
+# 1188ba53f29605314a9fa4cffca90e24e9a72ac8028c09e7cc89a00383d1177e). The map
+# is the 1997 table; the only locally-held printed source is the 2012
+# version (the table page lists "Earlier versions: 2011, 1997"). The letter
+# table and notes match what the map encodes, so the rows pin the map
+# against the held printed page; the version difference is recorded here.
+# Extraction: the PDF text layer is real Unicode for most cells; every
+# printed row was cross-checked against the rendered page images (150 dpi
+# page + 600-1200 dpi cell crops). The three romanization cells for ঋ, ৠ and
+# ঌ have no text span - they are embedded glyph images (PDF xrefs 473-475,
+# 7-8 x 15-18 px); read from the extracted image pixels and rendered crops
+# as ṛ (U+1E5B), ṝ (U+1E5D) and ḷ (U+1E37, l with dot below and NO macron).
+# The printed ৰ and ৱ cells have text-layer codepoints δ (U+03B4) and ε
+# (U+03B5) from the PDF's legacy font encoding; visually identified as ৰ
+# (U+09F0) and ৱ (U+09F1). The Candrabindu cell prints a position-dependent
+# two-value cell (n̐, m̐: see Note 3) and is not transcribable as a single
+# plain row; its Note 3 contexts are tested as frames (before
+# guttural/palatal/cerebral/dental occlusives: n̐; before labial, sibilant,
+# semivowel, aspirate, vowel and word-final: m̐). Testing frame: consonant
+# cells are the bare consonant with its inherent a, transcribed as printed;
+# vowel rows are the independent forms. The installed interscript runtime
+# (interscript 3.9.6 Ruby gem, native engine; NFC-composed output)
+# classified every candidate row; every generated row's value is the printed
+# value, verified byte-identical at runtime on both the NativeEngine and the
+# Regexp interpreter. Findings (map-vs-source; transcribed rows EXCLUDED
+# from the generated tests, never forced green; page anchors to the 2012
+# print; 0 rules changed): 1. ঌ ROMANIZATION (p. 1 vowel row 9): the print
+# gives ḷ (U+1E37, l with dot below; embedded image); the base map keys ঌ ->
+# ḹ (U+1E39, l with dot below and macron): runtime ḹ. 2. ৎ ROMANIZATION (p.
+# 1 consonant row, Dentals): the print gives t (khanda ta); the base map
+# keys ৎ -> ṭ (U+1E6D): runtime ṭ. 3. য ROMANIZATION (p. 1 consonant row,
+# Semivowels): the print gives য (U+09AF) -> ya and য় (U+09DF) -> ẏa; the
+# base map swaps them, keying য -> ẏa (and the canonically-decomposed য়
+# U+09AF U+09BC -> ya): runtime য -> ẏa. The printed য় row passes. 4.
+# CANDRABINDU BEFORE OCCLUSIVES (p. 1 candrabindu row + Note 3): Note 3
+# gives n̐ before guttural, palatal, cerebral and dental occlusives; the
+# base map's rule for the occlusive set emits ṅ (n + dot above), runtime ṅ:
+# the four Note 3 frames অঁক/অঁচ/অঁট/অঁত give aṅka/aṅca/aṅṭa/aṅta instead of
+# an̐ka/an̐ca/an̐ṭa/an̐ta. The six m̐ frames pass. Bookkeeping: 13 vowel
+# rows (12 generated; finding 1: ঌ) + 37 consonant rows (35 generated;
+# findings 2-3: ৎ য) + Anusvāra row (ং -> ṃ generated) + Bisarga row (ঃ -> ḥ
+# generated) + Candrabindu row (position-dependent two-value cell, not
+# transcribed) and its 10 Note 3 context frames (6 generated m̐ frames; 4
+# excluded n̐ frames = finding 4) + Avagraha row (ऽ -> ’ generated) and its
+# Note 4 doubled form (ऽऽ -> ’’ generated) = 57 generated rows in the rows
+# array (12 + 35 + 1 + 1 + 6 + 1 + 1 = 57). The 2012 print has no numeral
+# rows (the map's digit rules are not printed here). Regenerating via
+# scripts/gen-row-tests.mjs from this artifact reproduces the embedded block
+# byte-for-byte.
+# Provenance artifact: scripts/row-sources/alalc-asm-Deva-Latn-1997.json (57 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-30); regenerate from the artifact, do not hand-edit.
+  "অ" -> "a"
+  "আ" -> "ā"
+  "ই" -> "i"
+  "ঈ" -> "ī"
+  "উ" -> "u"
+  "ঊ" -> "ū"
+  "ঋ" -> "ṛ"
+  "ৠ" -> "ṝ"
+  "এ" -> "e"
+  "ঐ" -> "ai"
+  "ও" -> "o"
+  "ঔ" -> "au"
+  "ক" -> "ka"
+  "খ" -> "kha"
+  "গ" -> "ga"
+  "ঘ" -> "gha"
+  "ঙ" -> "ṅa"
+  "চ" -> "ca"
+  "ছ" -> "cha"
+  "জ" -> "ja"
+  "ঝ" -> "jha"
+  "ঞ" -> "ña"
+  "ট" -> "ṭa"
+  "ঠ" -> "ṭha"
+  "ড" -> "ḍa"
+  "ড়" -> "ṛa"
+  "ঢ" -> "ḍha"
+  "ঢ়" -> "ṛha"
+  "ণ" -> "ṇa"
+  "ত" -> "ta"
+  "থ" -> "tha"
+  "দ" -> "da"
+  "ধ" -> "dha"
+  "ন" -> "na"
+  "প" -> "pa"
+  "ফ" -> "pha"
+  "ব" -> "ba"
+  "ভ" -> "bha"
+  "ম" -> "ma"
+  "য়" -> "ẏa"
+  "ৰ" -> "ra"
+  "ল" -> "la"
+  "ৱ" -> "wa"
+  "শ" -> "śa"
+  "ষ" -> "sha"
+  "স" -> "sa"
+  "হ" -> "ha"
+  "ং" -> "ṃ"
+  "ঃ" -> "ḥ"
+  "অঁপ" -> "am̐pa"
+  "অঁশ" -> "am̐śa"
+  "অঁল" -> "am̐la"
+  "অঁহ" -> "am̐ha"
+  "অঁঅ" -> "am̐a"
+  "অঁ" -> "am̐"
+  "ऽ" -> "’"
+  "ऽऽ" -> "’’"
 }
 
 aliases {
