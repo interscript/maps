@@ -1,4 +1,4 @@
-INTERSCRIPT_MAPS_VERSION = "3.3.3"
+INTERSCRIPT_MAPS_VERSION = "3.3.4"
 
 Gem::Specification.new do |spec|
   spec.name          = "interscript-maps"
