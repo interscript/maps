@@ -1,0 +1,358 @@
+system "ALA-LC:ori-Orya:Latn:2024" {
+
+metadata {
+  authority_id alalc
+  id 2024
+  language iso-639-2:ori
+  source_script Orya
+  destination_script Latn
+  name "Romanization Table -- Odia (Oriya) (2024)"
+  url https://www.loc.gov/catdir/cpso/romanization/odia-oriya.pdf
+  creation_date 2024
+  description {    ALA-LC Romanization table for Odia (Oriya), 2024 version (earlier
+    versions: 2011, 1997). The 2024 edition adds the vocalic vowels ଋ ୠ ଌ ୡ
+    (r̥ r̥̄ l̥ l̥̄; ring below), the letters ଡ଼ (ṛa) and ଢ଼ (ṛha), and ୱ (wa);
+    renumbers the notes (Anusvāra Note 3, Candrabindu Note 4, Abagraha
+    Note 5), drops the 1997 Note 3 on ବ (labial/semivowel va; doubled bba),
+    and adds the Background section and the Note 4 sentence on candrabindu
+    before ଋ ୠ ଌ ୡ.
+
+    Background: In September 2011, the spellings "Odia" and "Odisha" were
+    officially amended in the Indian constitution in 2011, respectively
+    replacing "Oriya" and "Orissa." Odia is both the name of the language
+    and of its speakers, whereas Odisha is an Indian state where most
+    speakers reside.
+  }
+
+  notes {
+    note "1. Only the vowel forms that appear at the beginning of a syllable are listed; the forms used for vowels following a consonant can be found in grammars; no distinction between the two is made in transliteration."
+    note "2. The vowel a is implicit after all consonants and consonant clusters and is supplied in transliteration, with the following exceptions: a. when another vowel is indicated by its appropriate sign; and b. when the absence of any vowel is indicated by the subscript sign ( ◌୍ ) called hasanta."
+    note "3. Exception: Anusvāra is transliterated by: a. ṅ before gutturals, b. ñ before palatals, c. ṇ before cerebrals, d. n before dentals, and e. m before labials."
+    note "4. Candrabindu before guttural, palatal, cerebral, and dental occlusives is transliterated n̐. Before labials, sibilants, semivowels, the aspirate, vowels, and in final position it is transliterated m̐. There are no known words with ◌ଁ (candrabindu) before the vowels ଋ (r̥), ୠ (r̥̄), ଌ (l̥), and ୡ (l̥̄)."
+    note "5. When doubled, abagraha is transliterated by two apostrophes ( ’’ )."
+  }
+}
+
+tests {
+# Exhaustive per-row tests for alalc-ori-Orya-Latn-2024, generated from the source
+# document's table.
+# Source: ALA-LC Odia (Oriya) Romanization Table, 2024 version, pp. 1-2;
+# held source interscript-private-references/alalc/alalc-odia-oriya.pdf
+# (sha256 0658b1af501bc7a2b681f7bd5c860840dda055059b1a0d385188342f0492d327).
+# Earlier versions: 2011, 1997 (p. 1). The 2024 edition is a substantive
+# revision of the 1997 print (archived scan
+# loc.gov/catdir/cpso/romanization/oriya.pdf): it adds the vocalic vowels
+# r̥/r̥̄/l̥/l̥̄ (ଋ ୠ ଌ ୡ), the letters ଡ଼ ṛa and ଢ଼ ṛha (the 1997 print had no
+# ଡ଼/ଢ଼ rows) and ୱ wa, prints the ସଂଯୁକ୍ତ values with precomposed letters,
+# adds the 'Background' section (Odia/Odisha spelling amendment, September
+# 2011) and the Note 4 sentence on candrabindu before ଋ ୠ ଌ ୡ, renumbers the
+# notes (Anusvāra Note 3, Candrabindu Note 4, Abagraha Note 5), and drops
+# the 1997 Note 3 ('ବ is used both as a labial and as a
+# semivowel...va...bba'). Extraction: the PDF text layer is real Unicode
+# throughout (r̥ = r U+0072 + ring below U+0325; r̥̄ adds U+0304; l̥/l̥̄
+# same with l); every printed row was cross-checked against the rendered
+# page images. Testing frame: each letter row is the bare independent form;
+# consonant cells are the bare consonant with its inherent a, transcribed as
+# printed. Note 3's anusvāra classes are tested in the five printed-rule
+# frames ଅଂକ/ଅଂଚ/ଅଂଟ/ଅଂତ/ଅଂପ; Note 4's candrabindu classes are tested in
+# ଁକ/ଁଚ/ଁଟ/ଁତ (n̐), ଁପ/ଁଶ/ଁଯ/ଁହ/ଁଅ (m̐) and the final frame କଁ (m̐); Note
+# 5's doubled abagraha is tested as ଽଽ -> ’’. The 2024 print has no numeral
+# rows; the 1997 map's digit rules are retained in the stage and are not
+# printed in the table. All 70 rows verified byte-identical at runtime on
+# both the NativeEngine and the Regexp interpreter. The map is a fresh
+# standalone implementation of the 2024 table (no dependency on
+# alalc-ori-Orya-Latn-1997).
+# Provenance artifact: scripts/row-sources/alalc-ori-Orya-Latn-2024.json (70 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-31); regenerate from the artifact, do not hand-edit.
+  "ଅ" -> "a"
+  "ଆ" -> "ā"
+  "ଇ" -> "i"
+  "ଈ" -> "ī"
+  "ଉ" -> "u"
+  "ଊ" -> "ū"
+  "ଋ" -> "r̥"
+  "ୠ" -> "r̥̄"
+  "ଌ" -> "l̥"
+  "ୡ" -> "l̥̄"
+  "ଏ" -> "e"
+  "ଐ" -> "ai"
+  "ଓ" -> "o"
+  "ଔ" -> "au"
+  "କ" -> "ka"
+  "ଖ" -> "kha"
+  "ଗ" -> "ga"
+  "ଘ" -> "gha"
+  "ଙ" -> "ṅa"
+  "ଚ" -> "ca"
+  "ଛ" -> "cha"
+  "ଜ" -> "ja"
+  "ଝ" -> "jha"
+  "ଞ" -> "ña"
+  "ଟ" -> "ṭa"
+  "ଠ" -> "ṭha"
+  "ଡ" -> "ḍa"
+  "ଢ" -> "ḍha"
+  "ଡ଼" -> "ṛa"
+  "ଢ଼" -> "ṛha"
+  "ଣ" -> "ṇa"
+  "ତ" -> "ta"
+  "ଥ" -> "tha"
+  "ଦ" -> "da"
+  "ଧ" -> "dha"
+  "ନ" -> "na"
+  "ପ" -> "pa"
+  "ଫ" -> "pha"
+  "ବ" -> "ba"
+  "ଭ" -> "bha"
+  "ମ" -> "ma"
+  "ଯ" -> "ya"
+  "ୟ" -> "ẏa"
+  "ର" -> "ra"
+  "ଲ" -> "la"
+  "ଳ" -> "ḷa"
+  "ୱ" -> "wa"
+  "ଶ" -> "śa"
+  "ଷ" -> "sha"
+  "ସ" -> "sa"
+  "ହ" -> "ha"
+  "ଂ" -> "ṃ"
+  "ଃ" -> "ḥ"
+  "ଅଂକ" -> "aṅka"
+  "ଅଂଚ" -> "añca"
+  "ଅଂଟ" -> "aṇṭa"
+  "ଅଂତ" -> "anta"
+  "ଅଂପ" -> "ampa"
+  "ଁକ" -> "n̐ka"
+  "ଁଚ" -> "n̐ca"
+  "ଁଟ" -> "n̐ṭa"
+  "ଁତ" -> "n̐ta"
+  "ଁପ" -> "m̐pa"
+  "ଁଶ" -> "m̐śa"
+  "ଁଯ" -> "m̐ya"
+  "ଁହ" -> "m̐ha"
+  "ଁଅ" -> "m̐a"
+  "କଁ" -> "kam̐"
+  "ଽ" -> "’"
+  "ଽଽ" -> "’’"
+  # Example strings carried by the 1997/2011 maps, updated to the 2024 cells:
+  "ର୍କ" -> "rka"
+  "ଓଡ଼ିଆ" -> "oṛiā"
+  "ଓଡ଼ିଶା" -> "oṛiśā"
+  "ଭୁବନେଶ୍ୱର" -> "bhubaneśwara"
+}
+
+aliases {
+  cons_or_cluster = any("\u0b4d\u0b3e\u0b3f\u0b40\u0b41\u0b42\u0b43\u0b44\u0b47\u0b48\u0b4b\u0b4c\u0b62\u0b63")
+}
+
+stage main {
+
+  # RULES
+  # decomposed nukta forms of the new cerebral letters (NFC: ଡ଼ -> ଡ଼, ଢ଼ -> ଢ଼)
+  sub "ଡ\u0B3C" "ଡ଼"
+  sub "ଢ\u0B3C" "ଢ଼"
+
+  # Note 2 - a consonant followed by a vowel sign or the hasanta is bare
+  parallel {
+    sub { from "କ" to "k" after cons_or_cluster }
+    sub { from "ଖ" to "kh" after cons_or_cluster }
+    sub { from "ଗ" to "g" after cons_or_cluster }
+    sub { from "ଘ" to "gh" after cons_or_cluster }
+    sub { from "ଙ" to "ṅ" after cons_or_cluster }
+    sub { from "ଚ" to "c" after cons_or_cluster }
+    sub { from "ଛ" to "ch" after cons_or_cluster }
+    sub { from "ଜ" to "j" after cons_or_cluster }
+    sub { from "ଝ" to "jh" after cons_or_cluster }
+    sub { from "ଞ" to "ñ" after cons_or_cluster }
+    sub { from "ଟ" to "ṭ" after cons_or_cluster }
+    sub { from "ଠ" to "ṭh" after cons_or_cluster }
+    sub { from "ଡ" to "ḍ" after cons_or_cluster }
+    sub { from "ଢ" to "ḍh" after cons_or_cluster }
+    sub { from "ଡ଼" to "ṛ" after cons_or_cluster }
+    sub { from "ଢ଼" to "ṛh" after cons_or_cluster }
+    sub { from "ଣ" to "ṇ" after cons_or_cluster }
+    sub { from "ତ" to "t" after cons_or_cluster }
+    sub { from "ଥ" to "th" after cons_or_cluster }
+    sub { from "ଦ" to "d" after cons_or_cluster }
+    sub { from "ଧ" to "dh" after cons_or_cluster }
+    sub { from "ନ" to "n" after cons_or_cluster }
+    sub { from "ପ" to "p" after cons_or_cluster }
+    sub { from "ଫ" to "ph" after cons_or_cluster }
+    sub { from "ବ" to "b" after cons_or_cluster }
+    sub { from "ଭ" to "bh" after cons_or_cluster }
+    sub { from "ମ" to "m" after cons_or_cluster }
+    sub { from "ଯ" to "y" after cons_or_cluster }
+    sub { from "ୟ" to "ẏ" after cons_or_cluster }
+    sub { from "ର" to "r" after cons_or_cluster }
+    sub { from "ଲ" to "l" after cons_or_cluster }
+    sub { from "ଳ" to "ḷ" after cons_or_cluster }
+    sub { from "ୱ" to "w" after cons_or_cluster }
+    sub { from "ଶ" to "ś" after cons_or_cluster }
+    sub { from "ଷ" to "sh" after cons_or_cluster }
+    sub { from "ସ" to "s" after cons_or_cluster }
+    sub { from "ହ" to "h" after cons_or_cluster }
+  }
+
+  # Note 3 - anusvāra by the following consonant class
+  sub {
+    from "\u0B02"
+    to "ṅ"
+    after any("କଖଗଘଙ")
+  }
+  sub {
+    from "\u0B02"
+    to "ñ"
+    after any("ଚଛଜଝଞ")
+  }
+  sub {
+    from "\u0B02"
+    to "ṇ"
+    after any("ଟଠଡଢଡ଼ଢ଼ଣ")
+  }
+  sub {
+    from "\u0B02"
+    to "n"
+    after any("ତଥଦଧନ")
+  }
+  sub {
+    from "\u0B02"
+    to "m"
+    after any("ପଫବଭମ")
+  }
+
+  # Note 4 - candrabindu: m̐ before labials, sibilants, semivowels, the
+  # aspirate, vowels, and in final position; n̐ otherwise (before
+  # guttural, palatal, cerebral and dental occlusives)
+  sub {
+    from "\u0B01"
+    to "m̐"
+    after any("ପଫବଭମଯୟରଲଳୱଶଷସହଅଆଇଈଉଊଋୠଌୡଏଐଓଔ")
+  }
+  sub {
+    from "\u0B01"
+    to "m̐"
+    after boundary
+  }
+
+  # CHARACTERS
+  parallel {
+    sub "ଅ" "a"
+    sub "ଆ" "ā"
+    sub "ଇ" "i"
+    sub "ଈ" "ī"
+    sub "ଉ" "u"
+    sub "ଊ" "ū"
+    sub "ଋ" "r\u0325"
+    sub "ୠ" "r\u0325\u0304"
+    sub "ଌ" "l\u0325"
+    sub "ୡ" "l\u0325\u0304"
+    sub "ଏ" "e"
+    sub "ଐ" "ai"
+    sub "ଓ" "o"
+    sub "ଔ" "au"
+
+    # Consonants (see Note 2)
+    # Gutturals
+    sub "କ" "ka"
+    sub "ଖ" "kha"
+    sub "ଗ" "ga"
+    sub "ଘ" "gha"
+    sub "ଙ" "ṅa"
+
+    # Palatals
+    sub "ଚ" "ca"
+    sub "ଛ" "cha"
+    sub "ଜ" "ja"
+    sub "ଝ" "jha"
+    sub "ଞ" "ña"
+
+    # Cerebrals
+    sub "ଟ" "ṭa"
+    sub "ଠ" "ṭha"
+    sub "ଡ" "ḍa"
+    sub "ଢ" "ḍha"
+    sub "ଡ଼" "ṛa"
+    sub "ଢ଼" "ṛha"
+    sub "ଣ" "ṇa"
+
+    # Dentals
+    sub "ତ" "ta"
+    sub "ଥ" "tha"
+    sub "ଦ" "da"
+    sub "ଧ" "dha"
+    sub "ନ" "na"
+
+    # Labials
+    sub "ପ" "pa"
+    sub "ଫ" "pha"
+    sub "ବ" "ba"
+    sub "ଭ" "bha"
+    sub "ମ" "ma"
+
+    # Semivowels
+    sub "ଯ" "ya"
+    sub "ୟ" "ẏa"
+    sub "ର" "ra"
+    sub "ଲ" "la"
+    sub "ଳ" "ḷa"
+    sub "ୱ" "wa"
+
+    # Sibilants
+    sub "ଶ" "śa"
+    sub "ଷ" "sha"
+    sub "ସ" "sa"
+
+    # Aspirate
+    sub "ହ" "ha"
+
+    # Candrabindu (anunāsika)
+    sub "ଁ" "n̐"
+
+    # Bisarga
+    sub "ଃ" "ḥ"
+
+    # Anusvāra
+    sub "ଂ" "ṃ"
+
+    # Abagraha
+    sub "ଽ" "’"
+
+    # Medials - vowel signs
+    sub "ା" "ā"
+    sub "ି" "i"
+    sub "ୀ" "ī"
+    sub "ୁ" "u"
+    sub "ୂ" "ū"
+    sub "ୃ" "r\u0325"
+    sub "ୄ" "r\u0325\u0304"
+    sub "ୢ" "l\u0325"
+    sub "ୣ" "l\u0325\u0304"
+    sub "େ" "e"
+    sub "ୈ" "ai"
+    sub "ୋ" "o"
+    sub "ୌ" "au"
+
+    sub "्" ""
+    sub "୍" ""
+    sub "़" ""
+    sub "଼" ""
+    sub "।" "."
+    sub "‍" ""
+    sub "‌" ""
+
+    # Numbers (retained from the 1997 base; not printed in the 2024 table)
+    sub "୦" "0"
+    sub "୧" "1"
+    sub "୨" "2"
+    sub "୩" "3"
+    sub "୪" "4"
+    sub "୫" "5"
+    sub "୬" "6"
+    sub "୭" "7"
+    sub "୮" "8"
+    sub "୯" "9"
+  }
+
+  compose
+}
+}

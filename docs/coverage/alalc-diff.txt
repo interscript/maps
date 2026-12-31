@@ -7,7 +7,7 @@ each gap encoding must re-verify against the table document itself
 (refs/alalc/1997 + loc.gov) before encoding.
 
 Encoded tables: 74  |  GAP tables: 4  |
-corpus alalc maps: 104 (several tables carry multiple
+corpus alalc maps: 114 (several tables carry multiple
 script/year variants; some tables span multiple codes).
 Of the 4 gap tables, 1 has no map (Tod-Oirat-Old Kalmyk),
 Inuktitut and Syriac are covered by non-ALA-LC maps, and
@@ -20,15 +20,15 @@ document, alalc/1997/mongolia.pdf.
 
 * ADLaM Script Fula Language -> alalc-ful-Adlm-Latn-2023
 * Amharic -> alalc-amh-Ethi-Latn-1997, alalc-amh-Ethi-Latn-2011
-* Arabic -> alalc-ara-Arab-Latn-1997
+* Arabic -> alalc-ara-Arab-Latn-1997, alalc-ara-Arab-Latn-2012
 * Armenian -> alalc-hye-Armn-Latn-2022
 * Assamese -> alalc-asm-Deva-Latn-1997, alalc-asm-Deva-Latn-2012
-* Azerbaijani -> alalc-aze-Arab-Latn-1997, alalc-aze-Cyrl-Latn-1997
+* Azerbaijani -> alalc-aze-Arab-Latn-1997, alalc-aze-Arab-Latn-2017, alalc-aze-Cyrl-Latn-1997, alalc-aze-Cyrl-Latn-2017
 * Balinese -> alalc-ban-Bali-Latn-2025
 * Batak -> alalc-btk-Batk-Latn-2012
-* Belarusian -> alalc-bel-Cyrl-Latn-1997
+* Belarusian -> alalc-bel-Cyrl-Latn-1997, alalc-bel-Cyrl-Latn-2013
 * Bengali -> alalc-ben-Beng-Latn-1997, alalc-ben-Beng-Latn-2017
-* Bulgarian -> alalc-bul-Cyrl-Latn-1997
+* Bulgarian -> alalc-bul-Cyrl-Latn-1997, alalc-bul-Cyrl-Latn-2013
 * Burmese -> alalc-mya-Mymr-Latn-2011
 * Cham -> alalc-cjm-Cham-Latn-2015
 * Cherokee -> alalc-chr-Cher-Latn-2012
@@ -50,15 +50,15 @@ document, alalc/1997/mongolia.pdf.
 * Kashmiri -> alalc-kas-Arab-Latn-2012
 * Kazakh (in Arabic script) -> alalc-kaz-Arab-Latn-2012
 * Khmer -> alalc-khm-Khmr-Latn-2013
-* Korean -> alalc-kor-Hang-Latn-1997
+* Korean -> alalc-kor-Hang-Latn-1997 (the 2009/2025 current edition is not encoded: see the current-edition note below)
 * Kurdish -> alalc-kur-Arab-Latn-2012
 * Ladino -> alalc-lad-Hebr-Latn-2025
 * Lao -> alalc-lao-Laoo-Latn-2012
 * Lepcha -> alalc-lep-Lepc-Latn-2012
 * Limbu -> alalc-lif-Limb-Latn-2011
-* Macedonian -> alalc-mkd-Cyrl-Latn-2013
+* Macedonian -> alalc-mkd-Cyrl-Latn-2013, alalc-mkd-Cyrl-Latn-2021
 * Malay (in Jawi-Arabic script) -> alalc-zsm-Arab-Latn-2011
-* Malayalam -> alalc-mal-Mlym-Latn-1997, alalc-mal-Mlym-Latn-2012
+* Malayalam -> alalc-mal-Mlym-Latn-1997, alalc-mal-Mlym-Latn-2012, alalc-mal-Mlym-Latn-2014
 * Manchu -> alalc-mnc-Mong-Latn-2012
 * Mandekan languages (in N'ko script) -> alalc-man-Nkoo-Latn-2026
 * Manipuri, Modern (Meitei script) -> alalc-mni-Mtei-Latn-2022
@@ -69,11 +69,11 @@ document, alalc/1997/mongolia.pdf.
   table; it is not counted as the table's encoding (over-count corrected 2026-12-30).
 * Moplah -> alalc-mop-Arab-Latn-2012
 * Moroccan Tamazight -> alalc-zgh-Tfng-Latn-2012
-* Odia (Oriya) -> alalc-ori-Orya-Latn-1997, alalc-ori-Orya-Latn-2011
+* Odia (Oriya) -> alalc-ori-Orya-Latn-1997, alalc-ori-Orya-Latn-2011, alalc-ori-Orya-Latn-2024
 * Ottoman Turkish -> alalc-ota-Arab-Latn-1997
 * Pali -> alalc-pli-Deva-Latn-2012
 * Panjabi -> alalc-pan-Guru-Latn-1997, alalc-pan-Guru-Latn-2011
-* Persian -> alalc-fas-Arab-Latn-1997
+* Persian -> alalc-fas-Arab-Latn-1997, alalc-fas-Arab-Latn-2012
 * Pushto -> alalc-pus-Arab-Latn-2013
 * Romanian (in Cyrillic script) -> alalc-ron-Cyrl-Latn-2014
 * Russian -> alalc-rus-Cyrl-Latn-1997, alalc-rus-Cyrl-Latn-2012
@@ -83,7 +83,7 @@ document, alalc/1997/mongolia.pdf.
 * Serbian -> alalc-mkd-Cyrl-Latn-1997, alalc-srp-Cyrl-Latn-1997, alalc-srp-Cyrl-Latn-2013
 * Shan -> alalc-shn-Shan-Latn-2012
 * Sindhi -> alalc-snd-Arab-Latn-2024
-* Sinhalese -> alalc-sin-Sinh-Latn-1997, alalc-sin-Sinh-Latn-2011
+* Sinhalese -> alalc-sin-Sinh-Latn-1997, alalc-sin-Sinh-Latn-2011, alalc-sin-Sinh-Latn-2012
 * Tamashek -> alalc-tmh-Tfng-Latn-2013
 * Tamil -> alalc-tam-Taml-Latn-1997, alalc-tam-Taml-Latn-2011
 * Telugu -> alalc-tel-Telu-Latn-1997, alalc-tel-Telu-Latn-2011
@@ -185,15 +185,52 @@ loc.gov file, verified 2026-12-31):
 |Sinhalese |2012 |`d08e18ad61bd15e06c72f4e70abc9da65f28c3cd672dda7e4ffe44e03134274f` |`alalc-sin-Sinh-Latn-1997`, `alalc-sin-Sinh-Latn-2011`
 |===
 
-These are held-source current-edition encoding work items (new
-edition maps to encode from the held PDFs). Some edition differences
-are already recorded in the older maps' WO20 findings (e.g.
-`alalc-mkd-Cyrl-Latn-2013` against the 2021 print,
-`alalc-mal-Mlym-Latn-2012` against the 2014 print,
-`alalc-aze-Cyrl-Latn-1997` against the 2017 print, and
-`alalc-bul-Cyrl-Latn-1997` against the 2013 print, whose letter table
-matches the map). With the Hindi 2026 edition (source not held), 63
-of the 74 encoded tables have a map of the catalogue's current edition.
+These were held-source current-edition encoding work items. Nine of
+the ten are now encoded from the held PDFs (2027-01-01):
+
+* Arabic 2012 -> `alalc-ara-Arab-Latn-2012` (the 1997 base plus Rule 26,
+  مائة -> mi’ah, which the 1997 map omitted; the archived 1997 edition
+  scan carries the same letter/vowel tables and Rules 1-26).
+* Azerbaijani 2017 -> `alalc-aze-Arab-Latn-2017` (Perso-Arabic, pp. 1-5;
+  the 1997 base plus the letter ف and the 2017 sign forms ◌ِى, ◌َىْ) and
+  `alalc-aze-Cyrl-Latn-2017` (Cyrillic, pp. 6-7; 83/83 rows match the
+  1997 map).
+* Belarusian 2013 -> `alalc-bel-Cyrl-Latn-2013` (substantive revision:
+  the 1997 edition scan lacks Ґ, И, Ї, Ъ and Ѣ; 5 letters x 2 cases).
+* Bulgarian 2013 -> `alalc-bul-Cyrl-Latn-2013` (the 2013 print equals the
+  archived 2012 print; adds the Note 1 word-final lower-case ъ fix).
+* Macedonian 2021 -> `alalc-mkd-Cyrl-Latn-2021` (substantive revision:
+  Ѕ/ѕ/Џ/џ print the ligature half-marks U+FE20/U+FE21).
+* Malayalam 2014 -> `alalc-mal-Mlym-Latn-2014` (implements the 2014
+  table directly: ് ȧ, ഡ ḍa, റ റ ṯṯa, റ്റ ṯa, ഽ ’, ഋ ൠ ഌ r̥ r̥̄ l̥, Note 5
+  anusvāra classes; the 1997/2012 maps carry the WO20 findings).
+* Odia 2024 -> `alalc-ori-Orya-Latn-2024` (substantive revision: adds
+  ଋ ୠ ଌ ୡ, ଡ଼ ṛa, ଢ଼ ṛha, ୱ wa, the Background section, the Note 4 sentence
+  and the renumbered notes; drops the 1997 ବ note).
+* Persian 2012 -> `alalc-fas-Arab-Latn-2012` (the 1997 base plus the 2012
+  sign forms ◌ِى and ◌َىْ; the 1997 edition scan carries the same table
+  and Rules 1-14).
+* Sinhalese 2012 -> `alalc-sin-Sinh-Latn-2012` (implements the 2012
+  table: ඍ ඎ ඏ ඐ r̥ r̥̄ l̥ l̥̄, Note 3 anusvāra keyed on U+0D82, ඹ mba,
+  Note 4; the Avagraha and Saññaka rows are embedded glyph images with
+  no Unicode codepoint, recorded in the map notes).
+
+Korean 2009 (minor revision July 2025) is not encoded: the held
+document is the 69-page "Korean Romanization and Word Division" manual.
+Its text is the 1997 edition's content (diff: layout, example
+capitalization and four July 2025 example corrections; the header says
+"No earlier versions" and "No significant content changes"), and its
+word-division rules and Appendices 1-6 are lexical/dictionary-based
+(prefixes, suffixes, auxiliary verbs, imperfect nouns) rather than a
+character table. The existing `alalc-kor-Hang-Latn-1997` wraps the 1939
+McCune-Reischauer grammar (`var-kor-Hang-Latn-mr-1939`) and fails 18 of
+the 115 Appendix 7 examples (e.g. 서울역 -> Sŏuryŏk vs printed Sŏullyŏk,
+문법 -> Munbŏp vs munpŏp, 찾아 -> Ch’atcha vs ch’aja); a faithful 2009
+map requires encoding that manual and is recorded as a blocker.
+
+With the Hindi 2026 edition (source not held), 72 of the 74 encoded
+tables have a map of the catalogue's current edition (the two remaining:
+Hindi 2026 and Korean 2009).
 
 Three catalogue-display discrepancies were found, each resolved by the
 held file: the Ladino entry is labelled (2011) but its linked current

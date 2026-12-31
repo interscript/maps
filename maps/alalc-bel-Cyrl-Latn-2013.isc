@@ -1,0 +1,221 @@
+system "ALA-LC:bel-Cyrl:Latn:2013" {
+
+metadata {
+  authority_id alalc
+  id 2013
+  language iso-639-2:bel
+  source_script Cyrl
+  destination_script Latn
+  name "Romanization Table -- Belarusian (2013)"
+  url https://www.loc.gov/catdir/cpso/romanization/belarusian.pdf
+  creation_date 2013
+  description {    ALA-LC Romanization table for Belarusian (2013 version; earlier
+    versions: 2012, 2011, 1997). The 2013 edition adds five letters to the
+    1997 table: Ґ (G), И (Ī; obsolete for modern Belarusian, see Note 2),
+    Ї (Ï), Ъ (ʺ hard sign) and Ѣ (Ě; obsolete, see Note 2). The digraph
+    values Ё (I͡O), Ж (Z͡H), Ю (I͡U) and Я (I͡A) carry the tie bar
+    (U+0361). Transcribed in full from the held loc.gov document.
+  }
+
+  notes {
+    note "1. Letter found in Old Belarusian and in modern publications in Tarashkevitsa orthography."
+    note "2. Letter is considered obsolete for the modern Belarusian Cyrillic alphabet; found primarily in Old Belarusian and occasionally in late 19th- and early 20th-century texts."
+    note "3. Do not confuse with the digraph кг (also romanized as “kh”). Manual review may be needed when transcribing data in vernacular characters in order to distinguish х from кг."
+    note "4. Letter is considered obsolete for the modern Belarusian Cyrillic alphabet; found primarily in Old Belarusian and occasionally in late 19th- and early 20th-century texts. Do not confuse with the digraph шч (also romanized as “shch”). Manual review may be needed when transcribing data in vernacular characters in order to distinguish щ from шч."
+  }
+}
+
+tests {
+# Exhaustive per-row tests for alalc-bel-Cyrl-Latn-2013, generated from the source
+# document's table.
+# Source: ALA-LC Belarusian Romanization Table, 2013 version, pp. 1-2; held
+# source interscript-private-references/alalc/alalc-belarusian.pdf (sha256
+# fd8487a3c79cae175a9d44c4195d3c099343af31410dc8123af1cc0eb8ff2de4). Earlier
+# versions: 2012, 2011, 1997 (p. 1). Extraction: the PDF text layer carries
+# the letter keys but the tie-bar digraph values (Ё, Ж, Ю, Я and their
+# lower-case forms) and the breve/diacritic values were cross-checked
+# against the rendered 300-1100 dpi page images; the archive.org 1997
+# edition scan (loc.gov/catdir/cpso/romanization/beloruss.pdf, 2002 scan)
+# carries only 33 letters and lacks Ґ, И, Ї, Ъ and Ѣ, so the 2013 edition is
+# a substantive revision: it adds \<Ґ G\>, \<И Ī\>, \<Ї Ï\>, \<Ъ ʺ\> and \<Ѣ
+# Ě\> (5 letters x 2 cases = 10 new rows), and the 1997 map's capital-U+040E
+# row (spelled with a doubled backslash) never fired, so Ў/ў did not map.
+# Testing frame: each printed row is a single-letter cell (A/a, B/b, ...),
+# transcribed as printed; the sign descriptors '(hard sign)' and '(soft
+# sign)' are stripped and the sign characters transcribed. The embedded
+# block transcribes all 38 letters x 2 cases = 76 rows. All 76 rows verified
+# byte-identical at runtime on both the NativeEngine and the Regexp
+# interpreter. The map is a fresh standalone implementation of the 2013
+# table (no dependency on alalc-bel-Cyrl-Latn-1997).
+# Provenance artifact: scripts/row-sources/alalc-bel-Cyrl-Latn-2013.json (76 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-31); regenerate from the artifact, do not hand-edit.
+  "А" -> "A"
+  "Б" -> "B"
+  "В" -> "V"
+  "Г" -> "H"
+  "Ґ" -> "G"
+  "Д" -> "D"
+  "Е" -> "E"
+  "Ё" -> "I͡O"
+  "Ж" -> "Z͡H"
+  "З" -> "Z"
+  "И" -> "Ī"
+  "Ї" -> "Ï"
+  "І" -> "I"
+  "Й" -> "Ĭ"
+  "К" -> "K"
+  "Л" -> "L"
+  "М" -> "M"
+  "Н" -> "N"
+  "О" -> "O"
+  "П" -> "P"
+  "Р" -> "R"
+  "С" -> "S"
+  "Т" -> "T"
+  "У" -> "U"
+  "Ў" -> "Ŭ"
+  "Ф" -> "F"
+  "Х" -> "Kh"
+  "Ц" -> "Ts"
+  "Ч" -> "Ch"
+  "Ш" -> "Sh"
+  "Щ" -> "Shch"
+  "Ъ" -> "ʺ"
+  "Ы" -> "Y"
+  "Ь" -> "ʹ"
+  "Ѣ" -> "Ě"
+  "Э" -> "Ė"
+  "Ю" -> "I͡U"
+  "Я" -> "I͡A"
+  "а" -> "a"
+  "б" -> "b"
+  "в" -> "v"
+  "г" -> "h"
+  "ґ" -> "g"
+  "д" -> "d"
+  "е" -> "e"
+  "ё" -> "i͡o"
+  "ж" -> "z͡h"
+  "з" -> "z"
+  "и" -> "ī"
+  "ї" -> "ï"
+  "і" -> "i"
+  "й" -> "ĭ"
+  "к" -> "k"
+  "л" -> "l"
+  "м" -> "m"
+  "н" -> "n"
+  "о" -> "o"
+  "п" -> "p"
+  "р" -> "r"
+  "с" -> "s"
+  "т" -> "t"
+  "у" -> "u"
+  "ў" -> "ŭ"
+  "ф" -> "f"
+  "х" -> "kh"
+  "ц" -> "ts"
+  "ч" -> "ch"
+  "ш" -> "sh"
+  "щ" -> "shch"
+  "ъ" -> "ʺ"
+  "ы" -> "y"
+  "ь" -> "ʹ"
+  "ѣ" -> "ě"
+  "э" -> "ė"
+  "ю" -> "i͡u"
+  "я" -> "i͡a"
+
+}
+
+aliases {
+  bel_upper = any("АБВГҐДЕЁЖЗИЇІЙКЛМНОПРСТУЎФХЦЧШЩЪЫЬѢЭЮЯ")
+  bel_lower = any("абвгґдеёжзиїійклмнопрстуўфхцчшщъыьѣэюя")
+}
+
+stage main {
+
+  # CHARACTERS
+  parallel {
+    sub "А" "A"
+    sub "Б" "B"
+    sub "В" "V"
+    sub "Г" "H"
+    sub "Ґ" "G"
+    sub "Д" "D"
+    sub "Е" "E"
+    sub "Ё" "I\u0361O"
+    sub "Ж" "Z\u0361H"
+    sub "З" "Z"
+    sub "И" "Ī"
+    sub "Ї" "Ï"
+    sub "І" "I"
+    sub "Й" "Ĭ"
+    sub "К" "K"
+    sub "Л" "L"
+    sub "М" "M"
+    sub "Н" "N"
+    sub "О" "O"
+    sub "П" "P"
+    sub "Р" "R"
+    sub "С" "S"
+    sub "Т" "T"
+    sub "У" "U"
+    sub "Ў" "Ŭ"
+    sub "Ф" "F"
+    sub "Х" "Kh"
+    sub "Ц" "Ts"
+    sub "Ч" "Ch"
+    sub "Ш" "Sh"
+    sub "Щ" "Shch"
+    sub "Ъ" "ʺ"
+    sub "Ы" "Y"
+    sub "Ь" "ʹ"
+    sub "Ѣ" "Ě"
+    sub "Э" "Ė"
+    sub "Ю" "I\u0361U"
+    sub "Я" "I\u0361A"
+
+    sub "а" "a"
+    sub "б" "b"
+    sub "в" "v"
+    sub "г" "h"
+    sub "ґ" "g"
+    sub "д" "d"
+    sub "е" "e"
+    sub "ё" "i\u0361o"
+    sub "ж" "z\u0361h"
+    sub "з" "z"
+    sub "и" "ī"
+    sub "ї" "ï"
+    sub "і" "i"
+    sub "й" "ĭ"
+    sub "к" "k"
+    sub "л" "l"
+    sub "м" "m"
+    sub "н" "n"
+    sub "о" "o"
+    sub "п" "p"
+    sub "р" "r"
+    sub "с" "s"
+    sub "т" "t"
+    sub "у" "u"
+    sub "ў" "ŭ"
+    sub "ф" "f"
+    sub "х" "kh"
+    sub "ц" "ts"
+    sub "ч" "ch"
+    sub "ш" "sh"
+    sub "щ" "shch"
+    sub "ъ" "ʺ"
+    sub "ы" "y"
+    sub "ь" "ʹ"
+    sub "ѣ" "ě"
+    sub "э" "ė"
+    sub "ю" "i\u0361u"
+    sub "я" "i\u0361a"
+  }
+
+  compose
+}
+}

@@ -1,0 +1,139 @@
+system "ALA-LC:ara-Arab:Latn:2012" {
+
+metadata {
+  authority_id alalc
+  id 2012
+  language iso-639-2:ara
+  source_script Arab
+  destination_script Latn
+  name "Romanization Table -- Arabic (2012)"
+  url https://www.loc.gov/catdir/cpso/romanization/arabic.pdf
+  creation_date 2012
+  description {    ALA-LC Romanization table for Arabic (2012 version; earlier
+    versions: 2011, 1997). The 2012 print's letter table, vowel table, non-Arabic
+    letters and Rules 1-26 agree with the archived 1997 edition scan; this map
+    is the 1997 table (alalc-ara-Arab-Latn-1997) with Rule 26 (مائة -> mi’ah)
+    added. Transcribed in full from the held loc.gov document.
+  }
+
+  notes {
+    note "Table notes: 1. For the use of alif to support hamzah, see rule 2. For the romanization of hamzah by the consonantal sign ’ (alif), see rule 8(a). For other orthographic uses of alif see rules 3-5. 2. The Maghribī variations ڢ and ڧ are romanized f and q respectively. 3. ة in a word in the construct state is romanized t. See rule 7(b)."
+    note "Rule 1: As indicated in the table, و and ي may represent: (a) the consonants romanized w and y, respectively (waḍ‘, ‘iwaḍ, dalw, yad, ḥiyal, ṭahy); (b) the long vowels romanized ū, ī, and ā respectively (ūlá, ṣūrah, dhū, īmān, jīl, fī, kitāb, saḥāb, jumān; see rules 11(a) and 11(b)(1-2)); (c) the diphthongs romanized aw and ay, respectively (awj, nawm, law, aysar, shaykh, ‘aynay; see rules 11(a)(2) and 11(b)(3))."
+    note "Rule 2: ا (alif), و and ى when used to support ء (hamzah) are not represented in romanization. See rule 8(a)."
+    note "Rule 3: ا (alif) when used to support waṣlah ( ٱ ) and maddah ( آ ) is not represented in romanization. See rules 9 and 10."
+    note "Rule 4: ا (alif) and و when used as orthographic signs without phonetic significance are not represented in romanization (fa‘alū, ulā’ika, ūqīyah). See also rule 12 and examples cited in rules 23-26."
+    note "Rule 5: ا (alif) is used to represent the long vowel romanized ā, as indicated in the table (fā‘il, riḍā). This alif, when medial, is sometimes omitted in Arabic; it is always indicated in romanization. See rule 19."
+    note "Rule 6: Final ى appears in the following special cases: (a) as ◌َ ى (alif maqṣūrah) used in place of ◌َا to represent the long vowel romanized ā (ḥattá, maḍá, kubrá, Yaḥyá, musammá, Muṣṭafá); (b) as ◌ِ ىّ in nouns and adjectives of the form fā‘īl which are derived from defective roots; this ending is romanized ī, not īy, without regard to the presence of shaddah (Raḍī al-Dīn; compare al-Raḍī; see rule 11(b)(2)); (c) as ◌ِ ىّ in the relative adjective (nisbah); the ending, like (b) above, is romanized ī, not īy (al-Miṣrī; compare al-Miṣrīyah and see rule 11(b)(1))."
+    note "Rule 7: ة (tā’ marbūṭah): (a) when the noun or adjective ending in ة is indefinite, or is preceded by the definite article, ة is romanized h; the ة in such positions is often replaced by ه (ṣalāh, al-Risālah al-bahīyah, mir’āh, Urjūzah fī al-ṭibb); (b) when the word ending in ة is in the construct state [muḍāf wa-muḍāf ilayh], ة is romanized t (Wizārat al-Tarbiyah, Mir’āt al-zamān); (c) when the word ending in ة is used adverbially, ة (vocalized ةً) is romanized tan. See rule 12(b)."
+    note "Rule 8: ء (hamzah): (a) in initial position, whether at the beginning of a word, following a prefixed preposition or conjunction, or following the definite article, ء is not represented in romanization; when medial or final, ء is romanized as ’ (alif) (asad, uns, idhā, mas’alah, mu’tamar, dā’im, mala’a, khaṭi’a); (b) ء, when replaced by the sign ٱ (waṣlah) and then known as hamzat al-waṣl, is not represented in romanization. See rule 9 below."
+    note "Rule 9: ٱ (waṣlah), like initial ء, is not represented in romanization. See also rule 8(b) above. When the alif which supports waṣlah belongs to the article ال, the initial vowel of the article is romanized a. See rule 17(b). In other words, beginning with hamzat al-waṣl, the initial vowel is romanized i (Riḥlat ibn Jubayr, al-istidrāk, kutub iqtanatʹhā, bi-ihtimām ‘Abd al-Majīd)."
+    note "Rule 10: ˜ (maddah): (a) initial آ is romanized ā (ālah, Kullīyat al-Ādāb); (b) medial آ, when it represents the phonetic combination ’ā, is so romanized (ta’ālīf, ma’āthir); (c) ˜ is otherwise not represented in romanization (khulafā’)."
+    note "Rule 11: ◌ّ (shaddah or tashdīd): (a) over و: (1) ◌ُوّ, representing the combination of long vowel plus consonant, is romanized ūw (‘adūw, qūwah); (2) ◌َوّ, representing the combination of diphthong plus consonant, is romanized aww (Shawwāl, ṣawwara, jaww); (b) over ى: (1) medial ◌ِىّ, representing the combination of long vowel plus consonant, is romanized īy (al-Miṣrīyah); (2) final ◌ِىّ is romanized ī (rules 6(b), 6(c)); (3) medial and final ◌َىّ, representing the combination of diphthong plus consonant, is romanized ayy (ayyām, sayyid, Quṣayy); (c) over other letters, ◌ّ is represented in romanization by doubling the letter or digraph concerned (al-Ghazzī, al-Kashshāf)."
+    note "Rule 12: Tanwīn may take the written form ◌ٌ, ◌ً (◌ًا), or ◌ٍ, romanized un, an, and in, respectively. Tanwīn is normally disregarded in romanization, however. It is indicated in the following cases: (a) when it occurs in indefinite nouns derived from defective roots (qāḍin, ma‘nan); (b) when it indicates the adverbial use of a noun or adjective (ṭab‘an, faj’atan, al-Mushtarik waḍ‘an, wa-al-muftariq ṣuq‘an)."
+    note "Rule 13: Final inflections of verbs are retained in romanization, except in pause (man waliya Miṣr, ma‘rifat mā yajibu la-hum, ṣallá Allāh ‘alayhi wa-sallam, al-Lu’lu’ al-maknūn fī ḥukm, al-ikhbār ‘ammā sa-yakūn)."
+    note "Rule 14: Final inflections of nouns and adjectives: (a) vocalic endings are not represented in romanization, except preceding pronominal suffixes, and except when the text being romanized is in verse (uṣūluhā al-nafsīyah wa-ṭuruq tadrīsihā, ilá yawminā hādhā); (b) tanwīn is not represented in romanization, except as specified in rule 12; (c) ة (tā’ marbūṭah) is romanized h or t as specified in rule 7; (d) for the romanization of the relative adjective (nisbah) see rule 6(c)."
+    note "Rule 15: Pronouns, pronominal suffixes, and demonstratives: (a) vocalic endings are retained in romanization (anā wa-anta, hādhihi al-ḥāl, mu’allafātuhu wa-shurūḥuhā); (b) at the close of a phrase or sentence, the ending is romanized in its pausal form (ḥayātuhu wa-‘aṣruh, Tawfīq al-Ḥakīm, afkāruh, āthāruh)."
+    note "Rule 16: Prepositions and conjunctions: (a) final vowels of separable prepositions and conjunctions are retained in romanization (anna, annahu, bayna yadayhi; note the special cases مما mimmā, ممن mimman); (b) inseparable prepositions, conjunctions, and other prefixes are connected with what follows by a hyphen (bi-hi, wa-ma‘ahu, lā-silkī)."
+    note "Rule 17: The definite article: (a) the romanized form al is connected with the following word by a hyphen (al-kitāb al-thānī, al-ittiḥād, al-aṣl, al-āthār); (b) when ال is initial in the word, and when it follows an inseparable preposition or conjunction, it is always romanized al regardless of whether the preceding word, as romanized, ends in a vowel or a consonant (ilá al-ān, Abū al-Wafā’, Maktabat al-Nahḍah al-Miṣrīyah, bi-al-tamām wa-al-kamāl; note the exceptional treatment of the preposition ل followed by the article: lil-Shirbīnī; see also rule 23); (c) the ل of the article is always romanized l, whether it is followed by a “sun letter” or not (al-ḥurūf al-abjadīyah, Abū al-Layth al-Samarqandī)."
+    note "Rule 18: Capitalization: (a) rules for the capitalization of English are followed, except that the definite article al is given in lower case in all positions; (b) diacritics are used with both upper and lower case letters (al-Ījī, al-Ālūsī)."
+    note "Rule 19: The macron or the acute accent, as appropriate, is used to indicate all long vowels, including those which in Arabic script are written defectively. The macron or the acute accent, as the case may be, is retained over final long vowels which are shortened in pronunciation before hamzat al-waṣl (Ibrāhīm, Dā’ūd, Abū al-Ḥasan, ru’ūs, dhālika, ‘alá al-‘ayn)."
+    note "Rule 20: The hyphen is used: (a) to connect the definite article al with the word to which it is attached (rule 17(a)); (b) between an inseparable prefix and what follows (rules 16(b) and 17(b)); (c) between bin and the following element in personal names when they are written in Arabic as a single word (rule 25)."
+    note "Rule 21: The prime ( ʹ ) is used: (a) to separate two letters representing two distinct consonantal sounds, when the combination might otherwise be read as a digraph (Adʹham, akramatʹhā); (b) to mark the use of a letter in its final form when it occurs in the middle of a word (Qal‘ahʹjī, Shaykhʹzādah)."
+    note "Rule 22: Foreign words which occur in an Arabic context and are written in Arabic letters are romanized according to the rules for romanizing Arabic (Jārmānūs, Lūrd Ghrānfīl, Īsāghūjī); for short vowels not indicated in the Arabic, the Arabic vowel nearest to the original pronunciation is supplied (Gharsiyā Khayin)."
+    note "Rule 23: Note the romanization of ﷲ, alone and in combination: Allāh, billāh, lillāh, bismillāh, al-Mustanṣir billāh."
+    note "Rule 24: Note the romanization of the following personal names: Ṭāhā, Yāsīn, ‘Amr, Bahjat."
+    note "Rule 25: ابن and بن are both romanized ibn in all positions (Aḥmad ibn Muḥammad ibn Abī al-Rabī‘; Sharḥ Ibn ‘Aqīl ‘alá Alfīyat Ibn Mālik). Exception is made in the case of modern names, typically North African, in which the element بن is pronounced bin (Bin Khiddah, Bin-‘Abd Allāh)."
+    note "Rule 26: Note the anomalous spelling مائة, romanized mi’ah."
+  }
+}
+
+tests {
+# Exhaustive per-row tests for alalc-ara-Arab-Latn-2012, generated from the source
+# document's table.
+# Source: ALA-LC Arabic Romanization Table, 2012 version, pp. 1-10; held
+# source interscript-private-references/alalc/alalc-arabic.pdf (sha256
+# 8e6e0614fe98e357eb318581a1eb07525ead5e833b138c3e9ac1a83c093241b3). Earlier
+# versions: 2011, 1997 (p. 1). The archived 1997 edition scan
+# (loc.gov/catdir/cpso/romanization/arabic.pdf, 2002 scan) carries the same
+# letter table, the same Vowels and Diphthongs table, the same 9 non-Arabic
+# letter entries and Rules 1-26 including Rule 26 (مائة mi’ah, scan page
+# 19), so the 2012 print is a re-typeset of the same table content. The 1997
+# map (alalc-ara-Arab-Latn-1997) implements Rules 1-25 and all letter rows
+# but omits Rule 26: it emits m’h for مائة (mi’ah for the vocalized مِائَة).
+# This 2012 map adds Rule 26 (pre-stage مائة -> mi’ah). Extraction: the PDF
+# text layer is real Unicode; every printed row was cross-checked against
+# the rendered page images. Testing frame: letter rows are the bare
+# standalone letters at word start (the table's Romanization column is
+# lowercase; the 1997 map has no capitalization postrule); the Vowels and
+# Diphthongs rows are tested in a ب<sign> frame because the printed key is a
+# combining vowel sign over a dotted-circle placeholder; the non-Arabic rows
+# are the bare letters. Findings (map-vs-source): the letter row ا prints
+# 'omit (see Note 1)' - context-dependent (alif supports hamza/waṣlah/maddah
+# or long ā; the base map emits a for an isolated alif), recorded not
+# tested; the letter چ is printed twice on p. 2 with two values (ch, zh) and
+# the base maps it as an unordered any([ch, zh]) - the two چ rows are
+# recorded, not tested; the uppercase definite article and other Rule 17-25
+# heuristics of the base are unchanged. All 44 rows verified byte-identical
+# at runtime on both the NativeEngine and the Regexp interpreter.
+# Provenance artifact: scripts/row-sources/alalc-ara-Arab-Latn-2012.json (44 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-31); regenerate from the artifact, do not hand-edit.
+  "ب" -> "b"
+  "ت" -> "t"
+  "ث" -> "th"
+  "ج" -> "j"
+  "ح" -> "ḥ"
+  "خ" -> "kh"
+  "د" -> "d"
+  "ذ" -> "dh"
+  "ر" -> "r"
+  "ز" -> "z"
+  "س" -> "s"
+  "ش" -> "sh"
+  "ص" -> "ṣ"
+  "ض" -> "ḍ"
+  "ط" -> "ṭ"
+  "ظ" -> "ẓ"
+  "ع" -> "‘"
+  "غ" -> "gh"
+  "ف" -> "f"
+  "ق" -> "q"
+  "ك" -> "k"
+  "ل" -> "l"
+  "م" -> "m"
+  "ن" -> "n"
+  "ه" -> "h"
+  "و" -> "w"
+  "ي" -> "y"
+  "گ" -> "g"
+  "ڴ" -> "ñ"
+  "پ" -> "p"
+  "ژ" -> "zh"
+  "ڤ" -> "v"
+  "ۋ" -> "v"
+  "ڥ" -> "v"
+  "بَ" -> "ba"
+  "بُ" -> "bu"
+  "بِ" -> "bi"
+  "بَا" -> "bā"
+  "بَى" -> "bá"
+  "بُو" -> "bū"
+  "بِي" -> "bī"
+  "بَوْ" -> "baw"
+  "بَيْ" -> "bay"
+  "مائة" -> "mi’ah"
+
+}
+
+dependency "alalc-ara-Arab-Latn-1997" as aralatn
+
+stage main {
+
+  # Rule 26 - the anomalous spelling مائة is romanized mi’ah. The 1997 base
+  # has no rule for it (it emits m’h for the unvocalized spelling and mi’ah
+  # only for the vocalized مِائَة).
+  sub "مائة" "mi’ah"
+
+  run  map.aralatn.stage.main
+
+}
+}

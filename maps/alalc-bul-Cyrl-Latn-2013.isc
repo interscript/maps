@@ -1,0 +1,138 @@
+system "ALA-LC:bul-Cyrl:Latn:2013" {
+
+metadata {
+  authority_id alalc
+  id 2013
+  language iso-639-2:bul
+  source_script Cyrl
+  destination_script Latn
+  name "Romanization Table -- Bulgarian (2013)"
+  url https://www.loc.gov/catdir/cpso/romanization/bulgarian.pdf
+  creation_date 2013
+  description {    ALA-LC Romanization table for Bulgarian (2013 version; earlier
+    versions: 2012, 2011, 1997). The 2013 print's table and notes are identical
+    to the 2012/1997 prints; this map is alalc-bul-Cyrl-Latn-1997 with Note 1
+    applied to the lower-case letter Ъ/ъ (the 1997 map's word-final rule keys
+    the literal string u044a, a missing backslash, so a word-final lower-case ъ
+    was romanized ŭ instead of ʺ).
+  }
+
+  notes {
+    note "1. The letter Ъ in the initial and medial position is a vowel in Bulgarian and is romanized as ŭ. It appears in the final position chiefly in texts published before 1945, in which it serves as a hard sign and is romanized as ʺ."
+    note "2. The letters Ѣ and Ѫ are found chiefly in texts published before the orthographic reform of 1945."
+  }
+}
+
+tests {
+# Exhaustive per-row tests for alalc-bul-Cyrl-Latn-2013, generated from the source
+# document's table.
+# Source: ALA-LC Bulgarian Romanization Table, 2013 version, pp. 1-2; held
+# source interscript-private-references/alalc/alalc-bulgarian.pdf (sha256
+# 80169f9050289dee6bd75261b2c4ed853ae74119c95bdb5e8356b16de0c044b6). Earlier
+# versions: 2012, 2011, 1997 (p. 1). The 2013 print is the same table and
+# the same two notes as the archived 2012 print
+# (loc.gov/catdir/cpso/romanization/bulgarian.pdf, snapshot 2012-11-04, PDF
+# dated 2012-03-28; content identical, notes moved from the table cells to a
+# numbered Notes list) and as the 1997 map (alalc-bul-Cyrl-Latn-1997, whose
+# 62 generated rows from this print all pass). The letter table is therefore
+# unchanged; this 2013 map carries the 2013 print's rows and fixes Note 1
+# for the lower-case letter: the 1997 map's word-final rule keys the literal
+# 'u044a' (a missing backslash in the escape) instead of U+044A, so a
+# word-final lower-case ъ was romanized ŭ (хлѣбъ -> khli͡ebŭ) instead of
+# the hard sign ʺ; the pre-stage here converts a word-final lower-case ъ to
+# U+042A before the 1997 base, which then emits ʺ. Extraction: the PDF text
+# layer, every value cell cross-checked against the rendered page image (the
+# 2013 print's tesh-ligature digraphs for Ц, Ю, Я, Ѣ and the upper Ѫ cell
+# follow the WO20 transcription carried in the 62 inherited rows). Testing
+# frame: each printed row is a single-letter cell (A/a, B/b, ...); the
+# descriptors '(hard sign)' and '(soft sign)' are stripped and the sign
+# characters transcribed; the Ъ/ъ rows are tested standalone (the word-final
+# reading ʺ), and the word-final lower-case context is tested on ъ. All 64
+# rows verified byte-identical at runtime on both the NativeEngine and the
+# Regexp interpreter.
+# Provenance artifact: scripts/row-sources/alalc-bul-Cyrl-Latn-2013.json (64 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-31); regenerate from the artifact, do not hand-edit.
+  "А" -> "A"
+  "Б" -> "B"
+  "В" -> "V"
+  "Г" -> "G"
+  "Д" -> "D"
+  "Е" -> "E"
+  "Ж" -> "Zh"
+  "З" -> "Z"
+  "И" -> "I"
+  "Й" -> "Ĭ"
+  "К" -> "K"
+  "Л" -> "L"
+  "М" -> "M"
+  "Н" -> "N"
+  "О" -> "O"
+  "П" -> "P"
+  "Р" -> "R"
+  "С" -> "S"
+  "Т" -> "T"
+  "У" -> "U"
+  "Ф" -> "F"
+  "Х" -> "Kh"
+  "Ц" -> "T͡S"
+  "Ч" -> "Ch"
+  "Ш" -> "Sh"
+  "Щ" -> "Sht"
+  "Ь" -> "ʹ"
+  "Ѣ" -> "I͡E"
+  "Ю" -> "I͡U"
+  "Я" -> "I͡A"
+  "Ѫ" -> "U̐"
+  "а" -> "a"
+  "б" -> "b"
+  "в" -> "v"
+  "г" -> "g"
+  "д" -> "d"
+  "е" -> "e"
+  "ж" -> "zh"
+  "з" -> "z"
+  "и" -> "i"
+  "й" -> "ĭ"
+  "к" -> "k"
+  "л" -> "l"
+  "м" -> "m"
+  "н" -> "n"
+  "о" -> "o"
+  "п" -> "p"
+  "р" -> "r"
+  "с" -> "s"
+  "т" -> "t"
+  "у" -> "u"
+  "ф" -> "f"
+  "х" -> "kh"
+  "ц" -> "t͡s"
+  "ч" -> "ch"
+  "ш" -> "sh"
+  "щ" -> "sht"
+  "ь" -> "ʹ"
+  "ѣ" -> "i͡e"
+  "ю" -> "i͡u"
+  "я" -> "i͡a"
+  "ѫ" -> "u̐"
+  "Ъ" -> "ʺ"
+  "ъ" -> "ʺ"
+
+  # Note 1 context strings:
+  "Ъгъл" -> "U\u0306gu\u0306l"
+  "България" -> "Bu\u0306lgarii\u0361a"
+  "хлѣбъ" -> "khli\u0361ebʺ"
+
+}
+
+dependency "alalc-bul-Cyrl-Latn-1997" as cyrllatn
+
+stage main {
+
+  # Note 1 - a word-final lower-case ъ is the hard sign ʺ (the 1997 base's
+  # word-final rule for the lower-case letter is mis-spelled "u044a").
+  sub { from "ъ" to "Ъ" after boundary }
+
+  run  map.cyrllatn.stage.main
+
+}
+}

@@ -184,6 +184,50 @@
   },
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "alalc-ara-Arab-Latn-2012": {
+  "system": "ALA-LC:ara-Arab:Latn:2012",
+  "file": "alalc-ara-Arab-Latn-2012.isc",
+  "pairs": 363,
+  "context_rules": 25,
+  "many_to_one": 38,
+  "many_to_one_examples": {
+   "": [
+    "؀",
+    "؁",
+    "؂",
+    "؃"
+   ],
+   "an": [
+    "اً",
+    "ىً",
+    "ً",
+    "ًا"
+   ],
+   "aw": [
+    "أو",
+    "َوْ"
+   ],
+   "ay": [
+    "أي",
+    "َيْ"
+   ],
+   "b": [
+    "ب",
+    "ﺐ",
+    "ﺑ",
+    "ﺒ"
+   ],
+   "d": [
+    "د",
+    "ﺪ"
+   ]
+  },
+  "one_to_many": 1,
+  "one_to_many_examples": {
+   "چ": 2
+  },
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "alalc-asm-Deva-Latn-1997": {
   "system": "ALA-LC:asm-Deva:Latn:1997",
   "file": "alalc-asm-Deva-Latn-1997.isc",
@@ -298,9 +342,71 @@
   },
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "alalc-aze-Arab-Latn-2017": {
+  "system": "ALA-LC:aze-Arab:Latn:2017",
+  "file": "alalc-aze-Arab-Latn-2017.isc",
+  "pairs": 107,
+  "context_rules": 25,
+  "many_to_one": 13,
+  "many_to_one_examples": {
+   "": [
+    "آ",
+    "أ"
+   ],
+   "an": [
+    "اً",
+    "ىً",
+    "ً",
+    "ًا"
+   ],
+   "aw": [
+    "َو",
+    "َوْ"
+   ],
+   "e": [
+    "ِء",
+    "ِأ",
+    "ِؤ",
+    "ِئ"
+   ],
+   "f": [
+    "́",
+    "ف"
+   ],
+   "k": [
+    "ك",
+    "ک"
+   ]
+  },
+  "one_to_many": 1,
+  "one_to_many_examples": {
+   "آ": 2
+  },
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "alalc-aze-Cyrl-Latn-1997": {
   "system": "ALA-LC:aze-Cyrl:Latn:1997",
   "file": "alalc-aze-Cyrl-Latn-1997.isc",
+  "pairs": 83,
+  "context_rules": 0,
+  "many_to_one": 2,
+  "many_to_one_examples": {
+   "ʹ": [
+    "Ь",
+    "ь"
+   ],
+   "ʺ": [
+    "Ъ",
+    "ъ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "alalc-aze-Cyrl-Latn-2017": {
+  "system": "ALA-LC:aze-Cyrl:Latn:2017",
+  "file": "alalc-aze-Cyrl-Latn-2017.isc",
   "pairs": 83,
   "context_rules": 0,
   "many_to_one": 2,
@@ -369,6 +475,26 @@
    "ʹ": [
     "Ь",
     "ь"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "alalc-bel-Cyrl-Latn-2013": {
+  "system": "ALA-LC:bel-Cyrl:Latn:2013",
+  "file": "alalc-bel-Cyrl-Latn-2013.isc",
+  "pairs": 76,
+  "context_rules": 0,
+  "many_to_one": 2,
+  "many_to_one_examples": {
+   "ʹ": [
+    "Ь",
+    "ь"
+   ],
+   "ʺ": [
+    "Ъ",
+    "ъ"
    ]
   },
   "one_to_many": 0,
@@ -534,6 +660,22 @@
   "file": "alalc-bul-Cyrl-Latn-1997.isc",
   "pairs": 64,
   "context_rules": 2,
+  "many_to_one": 1,
+  "many_to_one_examples": {
+   "ʹ": [
+    "Ь",
+    "ь"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "alalc-bul-Cyrl-Latn-2013": {
+  "system": "ALA-LC:bul-Cyrl:Latn:2013",
+  "file": "alalc-bul-Cyrl-Latn-2013.isc",
+  "pairs": 64,
+  "context_rules": 3,
   "many_to_one": 1,
   "many_to_one_examples": {
    "ʹ": [
@@ -752,6 +894,45 @@
   "system": "ALA-LC:fas-Arab:Latn:1997",
   "file": "alalc-fas-Arab-Latn-1997.isc",
   "pairs": 100,
+  "context_rules": 23,
+  "many_to_one": 11,
+  "many_to_one_examples": {
+   "": [
+    "أ",
+    "إ",
+    "ْ"
+   ],
+   "-’i": [
+    "|",
+    "ٔ",
+    "ٴ"
+   ],
+   "an": [
+    "ً",
+    "ًا"
+   ],
+   "k": [
+    "ك",
+    "ک"
+   ],
+   "kk": [
+    "كّ",
+    "کّ"
+   ],
+   "yy": [
+    "|ّ",
+    "ىّ",
+    "يّ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "alalc-fas-Arab-Latn-2012": {
+  "system": "ALA-LC:fas-Arab:Latn:2012",
+  "file": "alalc-fas-Arab-Latn-2012.isc",
+  "pairs": 102,
   "context_rules": 23,
   "many_to_one": 11,
   "many_to_one_examples": {
@@ -1736,6 +1917,44 @@
   "one_to_many_examples": {},
   "verdict": "LOSSY_MANY_TO_ONE"
  },
+ "alalc-mal-Mlym-Latn-2014": {
+  "system": "ALA-LC:mal-Mlym:Latn:2014",
+  "file": "alalc-mal-Mlym-Latn-2014.isc",
+  "pairs": 97,
+  "context_rules": 41,
+  "many_to_one": 16,
+  "many_to_one_examples": {
+   "": [
+    "़",
+    "्",
+    "ൗ",
+    "‌"
+   ],
+   "ai": [
+    "ഐ",
+    "ൈ"
+   ],
+   "au": [
+    "ഔ",
+    "ൌ"
+   ],
+   "ȧ": [
+    "ഉ്",
+    "്"
+   ],
+   "e": [
+    "എ",
+    "െ"
+   ],
+   "i": [
+    "ഇ",
+    "ി"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
  "alalc-man-Nkoo-Latn-2026": {
   "system": "ALA-LC:man-Nkoo:Latn:2026",
   "file": "alalc-man-Nkoo-Latn-2026.isc",
@@ -1860,6 +2079,17 @@
   "file": "alalc-mkd-Cyrl-Latn-2013.isc",
   "pairs": 64,
   "context_rules": 8,
+  "many_to_one": 0,
+  "many_to_one_examples": {},
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSLESS_ONE_TO_ONE"
+ },
+ "alalc-mkd-Cyrl-Latn-2021": {
+  "system": "ALA-LC:mkd-Cyrl:Latn:2021",
+  "file": "alalc-mkd-Cyrl-Latn-2021.isc",
+  "pairs": 62,
+  "context_rules": 4,
   "many_to_one": 0,
   "many_to_one_examples": {},
   "one_to_many": 0,
@@ -2124,6 +2354,44 @@
    "o": [
     "ଓ",
     "ୋ"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "alalc-ori-Orya-Latn-2024": {
+  "system": "ALA-LC:ori-Orya:Latn:2024",
+  "file": "alalc-ori-Orya-Latn-2024.isc",
+  "pairs": 87,
+  "context_rules": 44,
+  "many_to_one": 14,
+  "many_to_one_examples": {
+   "": [
+    "़",
+    "्",
+    "଼",
+    "୍"
+   ],
+   "ai": [
+    "ଐ",
+    "ୈ"
+   ],
+   "au": [
+    "ଔ",
+    "ୌ"
+   ],
+   "e": [
+    "ଏ",
+    "େ"
+   ],
+   "i": [
+    "ଇ",
+    "ି"
+   ],
+   "l̥": [
+    "ଌ",
+    "ୢ"
    ]
   },
   "one_to_many": 0,
@@ -2620,6 +2888,43 @@
    "o": [
     "ඔ",
     "ො"
+   ]
+  },
+  "one_to_many": 0,
+  "one_to_many_examples": {},
+  "verdict": "LOSSY_MANY_TO_ONE"
+ },
+ "alalc-sin-Sinh-Latn-2012": {
+  "system": "ALA-LC:sin-Sinh:Latn:2012",
+  "file": "alalc-sin-Sinh-Latn-2012.isc",
+  "pairs": 89,
+  "context_rules": 44,
+  "many_to_one": 18,
+  "many_to_one_examples": {
+   "": [
+    "්",
+    "‌",
+    "‍"
+   ],
+   "ai": [
+    "ඓ",
+    "ෛ"
+   ],
+   "au": [
+    "ඖ",
+    "ෞ"
+   ],
+   "e": [
+    "එ",
+    "ෙ"
+   ],
+   "i": [
+    "ඉ",
+    "ි"
+   ],
+   "l̥": [
+    "ඏ",
+    "ෟ"
    ]
   },
   "one_to_many": 0,
