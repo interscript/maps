@@ -1,0 +1,359 @@
+system "ALA-LC:mal-Mlym:Latn:2014" {
+
+metadata {
+  authority_id alalc
+  id 2014
+  language iso-639-2:mal
+  source_script Mlym
+  destination_script Latn
+  name "Romanization Table -- Malayalam (2014)"
+  url https://www.loc.gov/catdir/cpso/romanization/malayalam.pdf
+  creation_date 2014
+  description {    ALA-LC Romanization table for Malayalam (2014 version; earlier
+    versions: 2012, 2011, 1997). The 2014 edition prints the virama ് as ȧ
+    (also for the combination ഉ്, Note 2), ഡ as ḍa, റ as ṟa, റ റ (two റ
+    separated by a space) as ṯṯa, ഴ as ḻa, avagraha ഽ as ’, the vocalic
+    vowels ഋ ൠ ഌ as r̥ r̥̄ l̥ (ring below), and Note 5 anusvāra by the
+    following consonant class. Transcribed in full from the held loc.gov
+    document; the map implements the 2014 table directly (the 1997/2012 maps
+    carry the earlier ŭ, d̂a, :’ and ṛ values).
+  }
+
+  notes {
+    note "1. Only the vowel forms that appear at the beginning of a syllable are listed; the forms used for vowels following a consonant can be found in grammars; no distinction between the two is made in transliteration."
+    note "2. When ് is used in combination with the vowel u (ഉ), the combination is also transliterated ȧ."
+    note "3. The vowel a is implicit after all consonants and consonant clusters and is supplied in transliteration, with the following exceptions: a) when another vowel is indicated by its appropriate sign; b) when the absence of any vowel is indicated by the superscript sign ് (also used for the vowel ȧ); and c) when the following modified consonantal forms are used: ൿ k, ൻ n, ൾ ḷ, ൺ ṇ, ൽ l, ർ r."
+    note "4. When റ റ appears as a subscript in a cluster, it is transliterated ṯa."
+    note "5. Exception: Anusvāra is transliterated by: a) ṅ before gutturals, b) ñ before palatals, c) ṇ before cerebrals, d) n before dentals, and e) m before labials."
+  }
+}
+
+tests {
+# Exhaustive per-row tests for alalc-mal-Mlym-Latn-2014, generated from the source
+# document's table.
+# Source: ALA-LC Malayalam Romanization Table, 2014 version, pp. 1-2; held
+# source interscript-private-references/alalc/alalc-malayalam.pdf (sha256
+# 65f72147b6a02797d863566cf9a8d8dcbbbe2d00a9030346e7b6812ae054f8f2). Earlier
+# versions: 2012, 2011, 1997 (p. 1). The 2014 edition prints the vowel-table
+# virama row as ് -> ȧ (a U+0061 + U+0307; Note 2: the combination with the
+# vowel u, ഉ്, is also ȧ), ഡ -> ḍa (U+1E0D + a), റ -> ṟa (U+1E5F + a), റ റ
+# (two റ U+0D31 separated by a space) -> ṯṯa (U+1E6F twice + a), ഴ -> ḻa
+# (U+1E3B + a) and avagraha ഽ -> ’ (U+2019). The archived 1997 edition scan
+# (loc.gov/catdir/cpso/romanization/malayala.pdf, 2002 scan) prints the same
+# table cells, so these are pre-existing map divergences of
+# alalc-mal-Mlym-Latn-1997/-2012 (recorded as WO20 findings against the held
+# 2014 print) now encoded correctly in this 2014 map. Extraction: the PDF
+# text layer is real Unicode for most cells; every printed row was
+# cross-checked against the rendered page images (150 dpi page + 300-600 dpi
+# cell crops). The three romanization cells for ഋ, ൠ and ഌ have no text span
+# - they are embedded 7-8 x 13-17 px glyph images (PDF xrefs 554-556); read
+# from the extracted image pixels (hollow combining ring below, U+0325) and
+# rendered crops as r̥ (r U+0072 + U+0325), r̥̄ (r + U+0325 + U+0304) and l̥
+# (l + U+0325) - the WO20 artifact read the ring as a dot below (ṛ/ṝ/ḷ); the
+# bitmap shows a hollow ring (ring below), matching the Hindi 2011 and
+# Sinhalese 2012 prints. Four lower-line marks are thin vector rectangles,
+# not text (page 1 y=542.0 under the റ value, y=559.4 under the റ റ value,
+# y=615.1 under the ഴ value, and page 2 y=371.4 under Note 4's value);
+# transcribed from the rendered page as ṟa, ṯṯa, ḻa and ṯa. Testing frame:
+# consonant cells are the bare consonant with inherent a, transcribed as
+# printed; vowel rows are the independent forms. Note 3(c)'s six modified
+# consonantal forms (ൿ ൻ ൾ ൺ ൽ ർ) are transcribed as printed rows; Note 2's
+# ഉ് frame, Note 4's റ്റ frame and Note 5's five anusvāra context frames
+# (അംക/അംച/അംട/അംത/അംപ) are transcribed. The 2014 print has no numeral rows;
+# the 1997 map's digit rules are retained in the stage and are not printed
+# in the table. All 68 rows verified byte-identical at runtime on both the
+# NativeEngine and the Regexp interpreter. Canonical-equivalence note: the
+# printed cell for ് and the Note 2 frame ഉ് give ȧ (a U+0061 + U+0307);
+# the map's compose pass emits the NFC form ȧ (U+0227), so those two rows
+# are stored in the runtime's byte form (canonically equivalent) for the
+# byte-exact embedded test. The map is a fresh standalone implementation of
+# the 2014 table (no dependency on alalc-mal-Mlym-Latn-1997).
+# Provenance artifact: scripts/row-sources/alalc-mal-Mlym-Latn-2014.json (69 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-31); regenerate from the artifact, do not hand-edit.
+  "അ" -> "a"
+  "ആ" -> "ā"
+  "്" -> "ȧ"
+  "ഇ" -> "i"
+  "ഈ" -> "ī"
+  "ഉ" -> "u"
+  "ഊ" -> "ū"
+  "ഋ" -> "r̥"
+  "ൠ" -> "r̥̄"
+  "ഌ" -> "l̥"
+  "എ" -> "e"
+  "ഏ" -> "ē"
+  "ഐ" -> "ai"
+  "ഒ" -> "o"
+  "ഓ" -> "ō"
+  "ഔ" -> "au"
+  "ക" -> "ka"
+  "ഖ" -> "kha"
+  "ഗ" -> "ga"
+  "ഘ" -> "gha"
+  "ങ" -> "ṅa"
+  "ച" -> "ca"
+  "ഛ" -> "cha"
+  "ജ" -> "ja"
+  "ഝ" -> "jha"
+  "ഞ" -> "ña"
+  "ട" -> "ṭa"
+  "ഠ" -> "ṭha"
+  "ഡ" -> "ḍa"
+  "ഢ" -> "ḍha"
+  "ണ" -> "ṇa"
+  "ത" -> "ta"
+  "ഥ" -> "tha"
+  "ദ" -> "da"
+  "ധ" -> "dha"
+  "ന" -> "na"
+  "പ" -> "pa"
+  "ഫ" -> "pha"
+  "ബ" -> "ba"
+  "ഭ" -> "bha"
+  "മ" -> "ma"
+  "യ" -> "ya"
+  "ര" -> "ra"
+  "റ" -> "ṟa"
+  "റ റ" -> "ṯṯa"
+  "ല" -> "la"
+  "ള" -> "ḷa"
+  "ഴ" -> "ḻa"
+  "വ" -> "va"
+  "ശ" -> "śa"
+  "ഷ" -> "ṣa"
+  "സ" -> "sa"
+  "ഹ" -> "ha"
+  "ം" -> "ṃ"
+  "ഃ" -> "ḥ"
+  "ഽ" -> "’"
+  "ൿ" -> "k"
+  "ൻ" -> "n"
+  "ൾ" -> "ḷ"
+  "ൺ" -> "ṇ"
+  "ൽ" -> "l"
+  "ർ" -> "r"
+  "ഉ്" -> "ȧ"
+  "റ്റ" -> "ṯa"
+  "അംക" -> "aṅka"
+  "അംച" -> "añca"
+  "അംട" -> "aṇṭa"
+  "അംത" -> "anta"
+  "അംപ" -> "ampa"
+
+}
+
+aliases {
+  mlym_chars_1 = any("\u0d3e\u0d3f\u0d40\u0d41\u0d42\u0d4d\u0d43\u0d44\u0d46\u0d47\u0d48\u0d4a\u0d4b\u0d4c\u0D62\u0D63")
+}
+
+stage main {
+
+  # RULES
+  # Note 4 - the റ റ sequences: a subscript cluster (റ്റ) is ṯa; the
+  # space-separated printed row റ റ is ṯṯa.
+  sub "റ്റ" "ṯa"
+  sub "റ റ" "ṯṯa"
+
+  # Note 2 - ഉ് is also transliterated ȧ
+  sub "ഉ്" "ȧ"
+
+  # Note 5 - anusvāra by the following consonant class
+  sub {
+    from "\u0D02"
+    to "ṅ"
+    after any("കഖഗഘങ")
+  }
+  sub {
+    from "\u0D02"
+    to "ñ"
+    after any("ചഛജഝഞ")
+  }
+  sub {
+    from "\u0D02"
+    to "ṇ"
+    after any("ടഠഡഢണ")
+  }
+  sub {
+    from "\u0D02"
+    to "n"
+    after any("തഥദധന")
+  }
+  sub {
+    from "\u0D02"
+    to "m"
+    after any("പഫബഭമ")
+  }
+
+  # Note 3(a,b) - a consonant followed by a vowel sign or the virama is bare
+  parallel {
+    sub { from "ക" to "k" after mlym_chars_1 }
+    sub { from "ഖ" to "kh" after mlym_chars_1 }
+    sub { from "ഗ" to "g" after mlym_chars_1 }
+    sub { from "ഘ" to "gh" after mlym_chars_1 }
+    sub { from "ങ" to "ṅ" after mlym_chars_1 }
+    sub { from "ച" to "c" after mlym_chars_1 }
+    sub { from "ഛ" to "ch" after mlym_chars_1 }
+    sub { from "ജ" to "j" after mlym_chars_1 }
+    sub { from "ഝ" to "jh" after mlym_chars_1 }
+    sub { from "ഞ" to "ñ" after mlym_chars_1 }
+    sub { from "ട" to "ṭ" after mlym_chars_1 }
+    sub { from "ഠ" to "ṭh" after mlym_chars_1 }
+    sub { from "ഡ" to "ḍ" after mlym_chars_1 }
+    sub { from "ഢ" to "ḍh" after mlym_chars_1 }
+    sub { from "ണ" to "ṇ" after mlym_chars_1 }
+    sub { from "ത" to "t" after mlym_chars_1 }
+    sub { from "ഥ" to "th" after mlym_chars_1 }
+    sub { from "ദ" to "d" after mlym_chars_1 }
+    sub { from "ധ" to "dh" after mlym_chars_1 }
+    sub { from "ന" to "n" after mlym_chars_1 }
+    sub { from "പ" to "p" after mlym_chars_1 }
+    sub { from "ഫ" to "ph" after mlym_chars_1 }
+    sub { from "ബ" to "b" after mlym_chars_1 }
+    sub { from "ഭ" to "bh" after mlym_chars_1 }
+    sub { from "മ" to "m" after mlym_chars_1 }
+    sub { from "യ" to "y" after mlym_chars_1 }
+    sub { from "ര" to "r" after mlym_chars_1 }
+    sub { from "റ" to "ṟ" after mlym_chars_1 }
+    sub { from "ല" to "l" after mlym_chars_1 }
+    sub { from "ള" to "ḷ" after mlym_chars_1 }
+    sub { from "ഴ" to "ḻ" after mlym_chars_1 }
+    sub { from "വ" to "v" after mlym_chars_1 }
+    sub { from "ശ" to "ś" after mlym_chars_1 }
+    sub { from "ഷ" to "ṣ" after mlym_chars_1 }
+    sub { from "സ" to "s" after mlym_chars_1 }
+    sub { from "ഹ" to "h" after mlym_chars_1 }
+  }
+
+  # CHARACTERS
+  parallel {
+    sub "അ" "a"
+    sub "ആ" "ā"
+    sub "ഇ" "i"
+    sub "ഈ" "ī"
+    sub "ഉ" "u"
+    sub "ഊ" "ū"
+    sub "ഋ" "r\u0325"
+    sub "ൠ" "r\u0325\u0304"
+    sub "ഌ" "l\u0325"
+
+    sub "എ" "e"
+    sub "ഏ" "ē"
+    sub "ഐ" "ai"
+
+    sub "ഒ" "o"
+    sub "ഓ" "ō"
+    sub "ഔ" "au"
+
+    # Consonants
+    # Gutturals
+    sub "ക" "ka"
+    sub "ഖ" "kha"
+    sub "ഗ" "ga"
+    sub "ഘ" "gha"
+    sub "ങ" "ṅa"
+
+    # Palatals
+    sub "ച" "ca"
+    sub "ഛ" "cha"
+    sub "ജ" "ja"
+    sub "ഝ" "jha"
+    sub "ഞ" "ña"
+
+    # Cerebrals
+    sub "ട" "ṭa"
+    sub "ഠ" "ṭha"
+    sub "ഡ" "ḍa"
+    sub "ഢ" "ḍha"
+    sub "ണ" "ṇa"
+
+    # Dentals
+    sub "ത" "ta"
+    sub "ഥ" "tha"
+    sub "ദ" "da"
+    sub "ധ" "dha"
+    sub "ന" "na"
+
+    # Labials
+    sub "പ" "pa"
+    sub "ഫ" "pha"
+    sub "ബ" "ba"
+    sub "ഭ" "bha"
+    sub "മ" "ma"
+
+    # Semivowels
+    sub "യ" "ya"
+    sub "ര" "ra"
+    sub "റ" "ṟa"
+    sub "ല" "la"
+    sub "ള" "ḷa"
+    sub "ഴ" "ḻa"
+    sub "വ" "va"
+
+    # Sibilants
+    sub "ശ" "śa"
+    sub "ഷ" "ṣa"
+    sub "സ" "sa"
+
+    # Aspirate
+    sub "ഹ" "ha"
+
+    # Visarga
+    sub "ഃ" "ḥ"
+
+    # Anusvāra
+    sub "ം" "ṃ"
+
+    # Avagraha
+    sub "ഽ" "’"
+
+    # Medials - vowel signs
+    sub "ാ" "ā"
+    sub "ി" "i"
+    sub "ീ" "ī"
+    sub "ു" "u"
+    sub "ൂ" "ū"
+    sub "്" "a\u0307"
+    sub "ൃ" "r\u0325"
+    sub "ൄ" "r\u0325\u0304"
+    sub "ൢ" "l\u0325"
+    sub "ൣ" "l\u0325\u0304"
+    sub "െ" "e"
+    sub "േ" "ē"
+    sub "ൈ" "ai"
+    sub "ൊ" "o"
+    sub "ോ" "ō"
+    sub "ൌ" "au"
+
+    sub "्" ""
+    sub "़" ""
+    sub "ൗ" ""
+    sub "‍" ""
+    sub "‌" ""
+
+    # Note 3(c) - modified consonantal forms
+    sub "ൿ" "k"
+    sub "ൺ" "ṇ"
+    sub "ൻ" "n"
+    sub "ൽ" "l"
+    sub "ൾ" "ḷ"
+    sub "ർ" "r"
+
+    # Numbers (retained from the 1997 base; not printed in the 2014 table)
+    sub "൦" "0"
+    sub "൧" "1"
+    sub "൨" "2"
+    sub "൩" "3"
+    sub "൪" "4"
+    sub "൫" "5"
+    sub "൬" "6"
+    sub "൭" "7"
+    sub "൮" "8"
+    sub "൯" "9"
+    sub "൰" "10"
+    sub "൱" "100"
+    sub "൲" "1000"
+  }
+
+  compose
+}
+}

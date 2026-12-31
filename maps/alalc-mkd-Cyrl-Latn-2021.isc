@@ -1,0 +1,207 @@
+system "ALA-LC:mkd-Cyrl:Latn:2021" {
+
+metadata {
+  authority_id alalc
+  id 2021
+  language iso-639-2:mkd
+  source_script Cyrl
+  destination_script Latn
+  name "Romanization Table -- Macedonian (2021)"
+  url https://www.loc.gov/catdir/cpso/romanization/macedonian.pdf
+  creation_date 2021
+  description {    ALA-LC Romanization table for Macedonian (2021 version; earlier
+    version: 2013). The 2021 edition prints the ligature half-marks
+    U+FE20/U+FE21 around the second letter of Ѕ (D︠Z︡), ѕ (d︠z︡), Џ (D︠Ž︡)
+    and џ (d︠ž︡); the 2013 edition printed Dz/dz/Dž/dž without them. The
+    table has 31 letters in upper and lower case and no notes or signs.
+  }
+}
+
+tests {
+# Exhaustive per-row tests for alalc-mkd-Cyrl-Latn-2021, generated from the source
+# document's table.
+# Source: ALA-LC Macedonian Romanization Table, 2021 version, pp. 1-2; held
+# source interscript-private-references/alalc/alalc-macedonian.pdf (sha256
+# 53a26a32ebaf4415d4b58ee1b1962df0813fa6e4a80f1773bedbd0893fc2df15). Earlier
+# versions: 2013 (p. 1). The 2021 edition is a substantive revision of the
+# 2013 table on four rows: Ѕ and џ carry the ligature half-marks
+# U+FE20/U+FE21 around the second letter: Ѕ D︠Z︡ (D U+FE20 Z U+FE21), ѕ
+# d︠z︡, Џ D︠Ž︡ (D U+FE20 Ž U+FE21), џ d︠ž︡. The 2013 map
+# (alalc-mkd-Cyrl-Latn-2013) emits Dz/dz/Dž/dž without the half-marks and
+# records those four rows as WO20 findings; the 1997/2011 prints gave the
+# same unmarked values. Extraction: the PDF text layer is real Unicode
+# throughout; every printed row was cross-checked against the rendered page
+# images (150 dpi page + 600 dpi cell crops). Testing frame: bare upper-case
+# and lower-case letters, transcribed as printed (each printed row is a
+# single-letter cell: A/a, B/b, ...). All 31 letters x 2 cases = 62 rows are
+# transcribed; the embedded block is the complete table. All 62 rows
+# verified byte-identical at runtime on both the NativeEngine and the Regexp
+# interpreter. The 2021 map is a fresh standalone implementation (no
+# dependency on alalc-mkd-Cyrl-Latn-2013).
+# Provenance artifact: scripts/row-sources/alalc-mkd-Cyrl-Latn-2021.json (62 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-31); regenerate from the artifact, do not hand-edit.
+  "А" -> "A"
+  "Б" -> "B"
+  "В" -> "V"
+  "Г" -> "G"
+  "Ѓ" -> "Ǵ"
+  "Д" -> "D"
+  "Е" -> "E"
+  "Ж" -> "Ž"
+  "З" -> "Z"
+  "Ѕ" -> "D︠Z︡"
+  "И" -> "I"
+  "Ј" -> "J"
+  "К" -> "K"
+  "Ќ" -> "Ḱ"
+  "Л" -> "L"
+  "Љ" -> "Lj"
+  "М" -> "M"
+  "Н" -> "N"
+  "Њ" -> "Nj"
+  "О" -> "O"
+  "П" -> "P"
+  "Р" -> "R"
+  "С" -> "S"
+  "Т" -> "T"
+  "У" -> "U"
+  "Ф" -> "F"
+  "Х" -> "H"
+  "Ц" -> "C"
+  "Ч" -> "Č"
+  "Џ" -> "D︠Ž︡"
+  "Ш" -> "Š"
+  "а" -> "a"
+  "б" -> "b"
+  "в" -> "v"
+  "г" -> "g"
+  "ѓ" -> "ǵ"
+  "д" -> "d"
+  "е" -> "e"
+  "ж" -> "ž"
+  "з" -> "z"
+  "ѕ" -> "d︠z︡"
+  "и" -> "i"
+  "ј" -> "j"
+  "к" -> "k"
+  "ќ" -> "ḱ"
+  "л" -> "l"
+  "љ" -> "lj"
+  "м" -> "m"
+  "н" -> "n"
+  "њ" -> "nj"
+  "о" -> "o"
+  "п" -> "p"
+  "р" -> "r"
+  "с" -> "s"
+  "т" -> "t"
+  "у" -> "u"
+  "ф" -> "f"
+  "х" -> "h"
+  "ц" -> "c"
+  "ч" -> "č"
+  "џ" -> "d︠ž︡"
+  "ш" -> "š"
+  # Example strings carried by the 2013 map (adapted to the 2021 half-mark cells):
+  "Општина Ердут" -> "Opština Erdut"
+  "Општина Двор" -> "Opština Dvor"
+  "ЛУЃЕ луѓе" -> "LUǴE luǵe"
+  "ЅВЕЗДА ѕвезда Ѕвезда" -> "D\uFE20Z\uFE21VEZDA d\uFE20z\uFE21vezda D\uFE20Z\uFE21vezda"
+  "ЌАРУВАЊЕ ќарување" -> "ḰARUVANJE ḱaruvanje"
+}
+
+dependency "posix"
+
+stage main {
+
+  # CHARACTERS
+  parallel {
+    sub "А" "A"
+    sub "Б" "B"
+    sub "В" "V"
+    sub "Г" "G"
+    sub "Ѓ" "Ǵ"
+    sub "Д" "D"
+    sub "Е" "E"
+    sub "Ж" "Ž"
+    sub "З" "Z"
+    sub "Ѕ" "D\uFE20Z\uFE21"
+    sub "И" "I"
+    sub "Ј" "J"
+    sub "К" "K"
+    sub "Ќ" "Ḱ"
+    sub "Л" "L"
+    sub "Љ" "Lj"
+    sub "М" "M"
+    sub "Н" "N"
+    sub "Њ" "Nj"
+    sub "О" "O"
+    sub "П" "P"
+    sub "Р" "R"
+    sub "С" "S"
+    sub "Т" "T"
+    sub "У" "U"
+    sub "Ф" "F"
+    sub "Х" "H"
+    sub "Ц" "C"
+    sub "Ч" "Č"
+    sub "Џ" "D\uFE20Ž\uFE21"
+    sub "Ш" "Š"
+
+    sub "а" "a"
+    sub "б" "b"
+    sub "в" "v"
+    sub "г" "g"
+    sub "ѓ" "ǵ"
+    sub "д" "d"
+    sub "е" "e"
+    sub "ж" "ž"
+    sub "з" "z"
+    sub "ѕ" "d\uFE20z\uFE21"
+    sub "и" "i"
+    sub "ј" "j"
+    sub "к" "k"
+    sub "ќ" "ḱ"
+    sub "л" "l"
+    sub "љ" "lj"
+    sub "м" "m"
+    sub "н" "n"
+    sub "њ" "nj"
+    sub "о" "o"
+    sub "п" "p"
+    sub "р" "r"
+    sub "с" "s"
+    sub "т" "t"
+    sub "у" "u"
+    sub "ф" "f"
+    sub "х" "h"
+    sub "ц" "c"
+    sub "ч" "č"
+    sub "џ" "d\uFE20ž\uFE21"
+    sub "ш" "š"
+  }
+
+  # POSTRULES
+  # All-caps digraphs (carried from alalc-mkd-Cyrl-Latn-2013): the printed
+  # upper-case values Lj/Nj keep a lower-case j; in an all-caps word the
+  # digraph is written LJ/NJ.
+  sub {
+    from capture(upper) + "Lj" + capture(maybe(upper))
+    to ref(1) + "LJ" + ref(2)
+  }
+  sub {
+    from capture(maybe(upper)) + "Lj" + capture(upper)
+    to ref(1) + "LJ" + ref(2)
+  }
+  sub {
+    from capture(upper) + "Nj" + capture(maybe(upper))
+    to ref(1) + "NJ" + ref(2)
+  }
+  sub {
+    from capture(maybe(upper)) + "Nj" + capture(upper)
+    to ref(1) + "NJ" + ref(2)
+  }
+
+  compose
+}
+}

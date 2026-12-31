@@ -1,0 +1,146 @@
+system "ALA-LC:aze-Arab:Latn:2017" {
+
+metadata {
+  authority_id alalc
+  id 2017
+  language iso-639-2:aze
+  source_script Arab
+  destination_script Latn
+  name "Romanization Table -- Azerbaijani (2017)"
+  url https://www.loc.gov/catdir/cpso/romanization/azerbaijani.pdf
+  creation_date 2017
+  description {    ALA-LC Romanization table for Azerbaijani, 2017 version
+    (earlier versions: 2011, 1997). Perso-Arabic script, pp. 1-5: the 32
+    letters of the alphabet (presentation forms in the Initial/Medial/Final
+    columns, base forms in the Alone column), the Vowels and Digraphs table
+    (a, i, ı, u, ā, ā, ū, ü, o, ö, e, ī, ı, ey, aw), Notes 1-4, and Rules
+    1-10 (hamzah, maddah, shaddah, tanvīn, tā’ marbūṭah, iz̤āfah, affixes,
+    compounds, capitalization, foreign words). The same 2017 document also
+    carries the Cyrillic script table (pp. 6-7; matching
+    alalc-aze-Cyrl-Latn-1997 on all 83 rows) and the Roman-script note
+    (ә -> ä per LC-PCC PS 1.4). Transcribed in full from the held loc.gov
+    document; implemented as a pre-stage over the 1997 Perso-Arabic table
+    (alalc-aze-Arab-Latn-1997), fixing the letter ف and the 2017 sign forms
+    ◌ِى and ◌َىْ (see the provenance artifact's findings).
+  }
+
+  notes {
+    note "Vowels and Digraphs: a ◌َ, i ◌ِ, ı ◌ِ (vowel harmony, Note 2), u ◌ُ, ā ◌َا, ā آ, ū ◌ُو, ü ◌ُو, o ◌ُو, ö ◌ُؤ, e ◌ِئ, ī ◌ِى, ı ◌ِى, ey ◌َىْ, aw ◌َو. Examples: barakat, sāḥil, bādımcān, qudrat, qārdāş, ārām, būğā, üzüm, son, söz, tel, dalīl, qārānlıq, eyvān, dawlat."
+    note "Note 1: In initial position, vowels are preceded by an alif. This alif is not represented in romanization: avval, īş, on."
+    note "Note 2: Vowel harmony applies to Azerbaijani as well. When romanizing vowels represented by ◌ِ or ◌ِى, ı is used rather than i or ī when required by vowel harmony. However, vowels represented by ◌ُ alone without a following و are always romanized as u."
+    note "Note 3: The letter ى in final position may represent the long vowel romanized á, in addition to the vowels romanized ī and ı (Arabic names: Muṣṭafá, al-Musanná)."
+    note "Note 4: Vowel points are used sparingly in Azerbaijani publications, and additional diacritics used to differentiate between some vowels may vary or be omitted. For romanization, they must be supplied from a dictionary."
+    note "Rule 1 (hamzah): (a) when initial, ء is not represented in romanization (üzdah); (b) when medial or final in words of Perso-Arabic origin, ء is romanized as ’ (alif), except when it represents the phonetic sound e (as in men), in which case it is romanized by e (mas’alah; but gecah, neçah)."
+    note "Rule 2 (maddah): (a) initial آ is romanized ā (ādām); (b) medial آ, when it represents the phonetic combination ’ā, is so romanized (Ḥeydar’ābād)."
+    note "Rule 3 (shaddah or tashdīd): represented by doubling the letter or digraph concerned (sāqqāl); note the exceptional case where shaddah is written over و and ى to represent the combination of long vowel plus consonant (madanīyat)."
+    note "Rule 4: Tanvīn (written ◌ٌ, ◌ٍ, ◌ً, ◌ًا), which occurs chiefly in Arabic words, is romanized un, in, an, and an, respectively."
+    note "Rule 5: The consonant letter ة at the end of Arabic words in the genitive construction (iz̤āfah) is romanized by t (takmilat al-axbār)."
+    note "Rule 6 (iz̤āfah): the muz̤āf is followed by (a) -i with no mark (Sāzmān-i Tablīğāt-i Islāmī); (b) -’i with ء (Nābiğah-’i dahr); (c) -yi with ى (daryā-yi nūr); (d) iz̤āfah is represented in romanization of personal names when implied in the Perso-Arabic script (Mucīr-i Beylaqānī, Maktabī-i Şīrāzī)."
+    note "Rule 7 (Affixes): (a) when the affix and the word with which it is connected grammatically are written separately, they are separated in romanization by a single prime ʹ (gecahʹlar, ‘ālimʹlar, Nacafʹzādah, Vahābzādahʹnīn, yāzıçıʹīdī, o ādāmlārʹīdīlār, ḥayaṭdahʹkī); (b) the Arabic article al is separated by a hyphen (maqbarat al-şu‘arā, ‘Abd al-Karīm)."
+    note "Rule 8 (Compounds): the elements of a compound (except a compound personal name) written separately are separated by a single prime ʹ (Islāmʹşinās; but Naqd ‘Alī, ‘Avaz̤ ‘Alī)."
+    note "Rule 9 (Capitalization): (a) English capitalization rules are followed, except that the Arabic article al is lowercased in all positions; (b) diacritics are used with both upper and lower case letters."
+    note "Rule 10 (Foreign words): foreign words in an Azerbaijani context, including Persian and Arabic words, are romanized according to the rules for Azerbaijani; for short vowels not indicated in the script, the Azerbaijani vowels nearest the original pronunciation are supplied (safīnat al-nacāt, şāhanşāhī, kāpītālāsyon)."
+  }
+}
+
+tests {
+# Exhaustive per-row tests for alalc-aze-Arab-Latn-2017, generated from the source
+# document's table.
+# Source: ALA-LC Azerbaijani Romanization Table, 2017 version, pp. 1-5
+# (Perso-Arabic script); held source
+# interscript-private-references/alalc/alalc-azerbaijani.pdf (sha256
+# ea3cfb5a4661d7deeb9e38c3a38b8ebcac9a3f6052907204b3b564af1b88e0e9). Earlier
+# versions: 2011, 1997 (p. 1). The 2017 print is the third edition of the
+# Perso-Arabic table; the archived 1997 edition scan
+# (loc.gov/catdir/cpso/romanization/azerbaij.pdf, 2002 scan) prints the same
+# 32 letters and the same 15 vowel/digraph values, with examples refreshed
+# and the Cyrillic script and Roman-script note added to the same document
+# (pp. 6-7) - see alalc-aze-Cyrl-Latn-1997 for the Cyrillic table, which
+# matches this print's Cyrillic section on all 83 rows. Extraction: the PDF
+# text layer carries the letter keys and values with every value cell
+# cross-checked against the rendered page images (the under-line marks on ث
+# and ذ are thin vector rectangles at page 1 y=275.4 and y=379.9;
+# transcribed as s̱ and ẕ). Testing frame: the printed values are
+# lower-case; the 1997 base map's initial-capitalization postrule uppercases
+# the first letter, so each letter row is tested in the frame ب<X> (expected
+# B<value>) and each vowel/digraph row in a ب<sign> frame (expected
+# B<value>) where the printed value is lower-case. Findings (map-vs-source
+# against the 1997 base, alalc-aze-Arab-Latn-1997): the 2017 print's letter
+# row ف is fixed by this map (the 1997 map keys combining acute U+0341
+# instead of ف U+0641, so ف passed through unchanged); the 2017 sign forms
+# ◌ِى (ī) and ◌َىْ (ey) use U+0649 (alif maqsura) where the base keys U+064A
+# - normalised in this map's pre-stage. Open base gaps recorded, not forced:
+# ı vs i (same ◌ِ sign; vowel harmony, Note 2 - position-dependent), ü and o
+# vs ū (same ◌ُو sign - lexical, Note 4 requires dictionary vowel supply), ö
+# ◌ُؤ vs hamza-on-waw (the base's ö rule expects ◌ُااؤ; mapping ◌ُؤ to ö
+# would corrupt Arabic-origin words such as مُؤَثِّر where ؤ is a consonant
+# hamza, Rule 1(b)), and Rules 5-10 (tā’ marbūṭah in iz̤āfah, iz̤āfah
+# -i/-’i/-yi, affixes and compounds prime ʹ, the Arabic article hyphen,
+# foreign words) which the base does not implement. Canonical-equivalence
+# note: ذ: the print shows z with the under-line (z U+007A + U+0331); the
+# runtime composes it to ẕ (U+1E95), so the row is stored in the runtime's
+# byte form for the byte-exact embedded test. 41 rows verified
+# byte-identical at runtime on both the NativeEngine and the Regexp
+# interpreter.
+# Provenance artifact: scripts/row-sources/alalc-aze-Arab-Latn-2017.json (41 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-31); regenerate from the artifact, do not hand-edit.
+  "بب" -> "Bb"
+  "بپ" -> "Bp"
+  "بت" -> "Bt"
+  "بث" -> "Bs̱"
+  "بج" -> "Bc"
+  "بچ" -> "Bç"
+  "بح" -> "Bḥ"
+  "بخ" -> "Bx"
+  "بد" -> "Bd"
+  "بذ" -> "Bẕ"
+  "بر" -> "Br"
+  "بز" -> "Bz"
+  "بژ" -> "Bj"
+  "بس" -> "Bs"
+  "بش" -> "Bş"
+  "بص" -> "Bṣ"
+  "بض" -> "Bz̤"
+  "بط" -> "Bṭ"
+  "بظ" -> "Bẓ"
+  "بع" -> "B‘"
+  "بغ" -> "Bğ"
+  "بف" -> "Bf"
+  "بق" -> "Bq"
+  "بك" -> "Bk"
+  "بگ" -> "Bg"
+  "بل" -> "Bl"
+  "بم" -> "Bm"
+  "بن" -> "Bn"
+  "بو" -> "Bv"
+  "به" -> "Bh"
+  "بي" -> "By"
+  "بَ" -> "Ba"
+  "بِ" -> "Bi"
+  "بُ" -> "Bu"
+  "بَا" -> "Bā"
+  "بآ" -> "Bā"
+  "بُو" -> "Bū"
+  "بِئ" -> "Be"
+  "بِى" -> "Bī"
+  "بَىْ" -> "Bey"
+  "بَو" -> "Baw"
+
+}
+
+dependency "alalc-aze-Arab-Latn-1997" as azelatn
+
+stage main {
+
+  # 2017 table letter and sign forms (see the provenance artifact's findings)
+  # The 1997 base keys combining acute U+0341 instead of ف U+0641.
+  sub "ف" "f"
+  # The 2017 print keys ī (◌ِى) and ey (◌َىْ) with alif maqsura U+0649;
+  # the 1997 base keys U+064A.
+  sub "\u0650\u0649" "\u0650\u064a"
+  sub "\u064e\u0649\u0652" "\u064e\u064a\u0652"
+
+  run  map.azelatn.stage.main
+
+}
+}

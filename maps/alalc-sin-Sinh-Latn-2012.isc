@@ -1,0 +1,343 @@
+system "ALA-LC:sin-Sinh:Latn:2012" {
+
+metadata {
+  authority_id alalc
+  id 2012
+  language iso-639-2:sin
+  source_script Sinh
+  destination_script Latn
+  name "Romanization Table -- Sinhalese (2012)"
+  url https://www.loc.gov/catdir/cpso/romanization/sinhalese.pdf
+  creation_date 2012
+  description {    ALA-LC Romanization table for Sinhalese (2012 version; earlier
+    versions: 2011, 1997). The 2012 print agrees cell for cell with the
+    archived 1997 edition scan: the table is unchanged; this map implements
+    the printed table correctly where the 1997/2011 maps diverge: the vocalic
+    vowels ඍ ඎ ඏ ඐ are r̥ r̥̄ l̥ l̥̄ (ring below), the Note 3 anusvāra
+    classes apply to the anusvāra sign ං (U+0D82) rather than to the virāma
+    ් (U+0DCA), and the prenasalized letter ඹ follows the anusvāra rule for
+    labials (mba). The Avagraha and Saññaka rows are printed as embedded
+    glyph images with no Unicode codepoint (see the notes).
+  }
+
+  notes {
+    note "1. Only the vowel forms that appear at the beginning of a syllable are listed; the forms used for vowels following a consonant can be found in grammars; no distinction between the two is made in transliteration."
+    note "2. The vowel a is implicit after all consonants and consonant clusters and is supplied in transliteration, with the following exceptions: a) when another vowel is indicated by its appropriate sign; and b) when the absence of any vowel is indicated by the sign ් called virāma."
+    note "3. Exceptions: Anusvāra is transliterated by: a) ṅ before gutturals, b) ñ before palatals, c) ṇ before cerebrals, d) n before dentals, and e) m before labials."
+    note "4. Exceptions: a) when saññaka represents a nasal, it is romanized according to the rule for anusvāra. b) when saññaka is combined with an aspirated consonant, the combination is romanized as a non-aspirated, followed by an aspirated consonant."
+    note "Avagraha: the printed key is an embedded glyph image with no Unicode codepoint (Unicode has no Sinhala avagraha character); its value is ’ (U+2019, apostrophe). The Saññaka key is likewise an embedded glyph image; the table gives no romanization for it apart from Note 4, which is applied to the five prenasalized letters ඟ ඦ ඬ ඳ ඹ."
+  }
+}
+
+tests {
+# Exhaustive per-row tests for alalc-sin-Sinh-Latn-2012, generated from the source
+# document's table.
+# Source: ALA-LC Sinhalese Romanization Table, 2012 version, pp. 1-2; held
+# source interscript-private-references/alalc/alalc-sinhalese.pdf (sha256
+# d08e18ad61bd15e06c72f4e70abc9da65f28c3cd672dda7e4ffe44e03134274f). Earlier
+# versions: 2011, 1997 (p. 1). The 2012 print's table was checked row by row
+# against the archived 1997 edition scan
+# (loc.gov/catdir/cpso/romanization/sinhales.pdf, 2002 scan): the printed
+# cells agree (same vowels, consonants, signs and prenasalized letters), so
+# the edition change is a re-typeset; the divergences are errors in the
+# 1997/2011 maps: (1) the four vocalic vowels ඍ ඎ ඏ ඐ print r̥, r̥̄, l̥, l̥̄
+# (r/l + combining ring below U+0325; + macron U+0304 for the long forms);
+# the 1997/2011 maps key ṛ/ṝ/ḷ/ḹ (dot below) - the vocalic cells are
+# embedded 7-8 x 11-19 px glyph images (PDF xrefs 480-483) whose bitmap
+# shows a hollow ring; (2) the Note 3 anusvāra context rules are keyed from
+# U+0DCA (virāma) in the 1997/2011 maps instead of the Sinhalese anusvāra
+# U+0D82, so they never fired on ං and wrongly fired on the virāma (ක්ක ->
+# kaṅka); this map keys them on U+0D82; (3) Note 4(a) makes the prenasalized
+# letters follow the anusvāra rule: ඹ with labial බ is mba (the 1997/2011
+# maps emit ṃba). Extraction: the PDF text layer is real Unicode for the
+# letters and signs; the four vocalic cells are the embedded images above,
+# and the Avagraha key and the Saññaka heading key are also embedded glyph
+# images (PDF xrefs 484, 485) with no Unicode codepoint (Unicode has no
+# Sinhala avagraha character; the Sinhala block has only candrabindu 0D81,
+# anusvaraya 0D82, visargaya 0D83 and kunddaliya 0DF4), so the avagraha
+# row's key cannot be keyed to a codepoint and its value ’ (U+2019) is
+# recorded here without a rule; the Saññaka row is represented by the five
+# prenasalized letters ඟ ඦ ඬ ඳ ඹ (Note 4). Every printed row was
+# cross-checked against the rendered page images (150-600 dpi). Testing
+# frame: each letter row is the bare independent form; consonant cells are
+# the bare consonant with its inherent a, transcribed as printed. All 66
+# rows verified byte-identical at runtime on both the NativeEngine and the
+# Regexp interpreter. The 2012 print has no numeral rows; the 1997 map's
+# digit rules are retained in the stage and are not printed in the table.
+# The map is a fresh standalone implementation of the 2012 table (no
+# dependency on alalc-sin-Sinh-Latn-1997).
+# Provenance artifact: scripts/row-sources/alalc-sin-Sinh-Latn-2012.json (66 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-31); regenerate from the artifact, do not hand-edit.
+  "අ" -> "a"
+  "ආ" -> "ā"
+  "ඇ" -> "ă"
+  "ඈ" -> "â"
+  "ඉ" -> "i"
+  "ඊ" -> "ī"
+  "උ" -> "u"
+  "ඌ" -> "ū"
+  "ඍ" -> "r̥"
+  "ඎ" -> "r̥̄"
+  "ඏ" -> "l̥"
+  "ඐ" -> "l̥̄"
+  "එ" -> "e"
+  "ඒ" -> "ē"
+  "ඓ" -> "ai"
+  "ඔ" -> "o"
+  "ඕ" -> "ō"
+  "ඖ" -> "au"
+  "ක" -> "ka"
+  "ඛ" -> "kha"
+  "ග" -> "ga"
+  "ඝ" -> "gha"
+  "ඞ" -> "ṅa"
+  "ච" -> "ca"
+  "ඡ" -> "cha"
+  "ජ" -> "ja"
+  "ඣ" -> "jha"
+  "ඤ" -> "ña"
+  "ට" -> "ṭa"
+  "ඨ" -> "ṭha"
+  "ඩ" -> "ḍa"
+  "ඪ" -> "ḍha"
+  "ණ" -> "ṇa"
+  "ත" -> "ta"
+  "ථ" -> "tha"
+  "ද" -> "da"
+  "ධ" -> "dha"
+  "න" -> "na"
+  "ප" -> "pa"
+  "ඵ" -> "pha"
+  "බ" -> "ba"
+  "භ" -> "bha"
+  "ම" -> "ma"
+  "ය" -> "ya"
+  "ර" -> "ra"
+  "ල" -> "la"
+  "ළ" -> "ḷa"
+  "ව" -> "va"
+  "ශ" -> "śa"
+  "ෂ" -> "ṣa"
+  "ස" -> "sa"
+  "හ" -> "ha"
+  "ං" -> "ṃ"
+  "ඃ" -> "ḥ"
+  "අංක" -> "aṅka"
+  "අංච" -> "añca"
+  "අංට" -> "aṇṭa"
+  "අංත" -> "anta"
+  "අංප" -> "ampa"
+  "අංස" -> "aṃsa"
+  "ඟ" -> "ṅga"
+  "ඦ" -> "ñja"
+  "ඬ" -> "ṇḍa"
+  "ඳ" -> "nda"
+  "ඹ" -> "mba"
+  "අංඛ" -> "aṅkha"
+  # Example words (2012 cells):
+  "ශ්‍රී ලංකා" -> "śrī laṅkā"
+  "කොළඹ" -> "koḷamba"
+}
+
+aliases {
+  sinh_chars_1 = any("\u0dcf\u0dd0\u0dd1\u0dd2\u0dd3\u0dd4\u0dd6\u0dd8\u0df2\u0ddf\u0df3\u0dd9\u0dda\u0ddb\u0ddc\u0ddd\u0dde\u0dca")
+}
+
+stage main {
+
+  # RULES
+  # Note 3 - anusvāra (U+0D82) by the following consonant class
+  sub {
+    from "\u0D82"
+    to "ṅ"
+    after any("කඛගඝඞ")
+  }
+  sub {
+    from "\u0D82"
+    to "ñ"
+    after any("චඡජඣඤ")
+  }
+  sub {
+    from "\u0D82"
+    to "ṇ"
+    after any("ටඨඩඪණ")
+  }
+  sub {
+    from "\u0D82"
+    to "n"
+    after any("තථදධන")
+  }
+  sub {
+    from "\u0D82"
+    to "m"
+    after any("පඵබභම")
+  }
+
+  # Note 2(a,b) - a consonant followed by a vowel sign or the virāma is bare
+  parallel {
+    sub { from "ක" to "k" after sinh_chars_1 }
+    sub { from "ඛ" to "kh" after sinh_chars_1 }
+    sub { from "ග" to "g" after sinh_chars_1 }
+    sub { from "ඝ" to "gh" after sinh_chars_1 }
+    sub { from "ඞ" to "ṅ" after sinh_chars_1 }
+    sub { from "ච" to "c" after sinh_chars_1 }
+    sub { from "ඡ" to "ch" after sinh_chars_1 }
+    sub { from "ජ" to "j" after sinh_chars_1 }
+    sub { from "ඣ" to "jh" after sinh_chars_1 }
+    sub { from "ඤ" to "ñ" after sinh_chars_1 }
+    sub { from "ට" to "ṭ" after sinh_chars_1 }
+    sub { from "ඨ" to "ṭh" after sinh_chars_1 }
+    sub { from "ඩ" to "ḍ" after sinh_chars_1 }
+    sub { from "ඪ" to "ḍh" after sinh_chars_1 }
+    sub { from "ණ" to "ṇ" after sinh_chars_1 }
+    sub { from "ත" to "t" after sinh_chars_1 }
+    sub { from "ථ" to "th" after sinh_chars_1 }
+    sub { from "ද" to "d" after sinh_chars_1 }
+    sub { from "ධ" to "dh" after sinh_chars_1 }
+    sub { from "න" to "n" after sinh_chars_1 }
+    sub { from "ප" to "p" after sinh_chars_1 }
+    sub { from "ඵ" to "ph" after sinh_chars_1 }
+    sub { from "බ" to "b" after sinh_chars_1 }
+    sub { from "භ" to "bh" after sinh_chars_1 }
+    sub { from "ම" to "m" after sinh_chars_1 }
+    sub { from "ය" to "y" after sinh_chars_1 }
+    sub { from "ර" to "r" after sinh_chars_1 }
+    sub { from "ල" to "l" after sinh_chars_1 }
+    sub { from "ළ" to "ḷ" after sinh_chars_1 }
+    sub { from "ව" to "v" after sinh_chars_1 }
+    sub { from "ශ" to "ś" after sinh_chars_1 }
+    sub { from "ෂ" to "ṣ" after sinh_chars_1 }
+    sub { from "ස" to "s" after sinh_chars_1 }
+    sub { from "හ" to "h" after sinh_chars_1 }
+    # Note 4(a) - prenasalized (saññaka) letters: nasal per the anusvāra rule
+    sub { from "ඟ" to "ṅg" after sinh_chars_1 }
+    sub { from "ඦ" to "ñj" after sinh_chars_1 }
+    sub { from "ඬ" to "ṇḍ" after sinh_chars_1 }
+    sub { from "ඳ" to "nd" after sinh_chars_1 }
+    sub { from "ඹ" to "mb" after sinh_chars_1 }
+  }
+
+  # CHARACTERS
+  parallel {
+    # Vowels and Diphthongs (see Note 1)
+    sub "අ" "a"
+    sub "ආ" "ā"
+    sub "ඇ" "ă"
+    sub "ඈ" "â"
+    sub "ඉ" "i"
+    sub "ඊ" "ī"
+    sub "උ" "u"
+    sub "ඌ" "ū"
+    sub "ඍ" "r\u0325"
+    sub "ඎ" "r\u0325\u0304"
+    sub "ඏ" "l\u0325"
+    sub "ඐ" "l\u0325\u0304"
+    sub "එ" "e"
+    sub "ඒ" "ē"
+    sub "ඓ" "ai"
+    sub "ඔ" "o"
+    sub "ඕ" "ō"
+    sub "ඖ" "au"
+
+    sub "ා" "ā"
+    sub "ැ" "ă"
+    sub "ෑ" "â"
+    sub "ි" "i"
+    sub "ී" "ī"
+    sub "ු" "u"
+    sub "ූ" "ū"
+    sub "ෘ" "r\u0325"
+    sub "ෲ" "r\u0325\u0304"
+    sub "ෟ" "l\u0325"
+    sub "ෳ" "l\u0325\u0304"
+    sub "ෙ" "e"
+    sub "ේ" "ē"
+    sub "ෛ" "ai"
+    sub "ො" "o"
+    sub "ෝ" "ō"
+    sub "ෞ" "au"
+
+    # Consonants (see Note 2)
+    # Gutturals
+    sub "ක" "ka"
+    sub "ඛ" "kha"
+    sub "ග" "ga"
+    sub "ඝ" "gha"
+    sub "ඞ" "ṅa"
+
+    # Palatals
+    sub "ච" "ca"
+    sub "ඡ" "cha"
+    sub "ජ" "ja"
+    sub "ඣ" "jha"
+    sub "ඤ" "ña"
+
+    # Cerebrals
+    sub "ට" "ṭa"
+    sub "ඨ" "ṭha"
+    sub "ඩ" "ḍa"
+    sub "ඪ" "ḍha"
+    sub "ණ" "ṇa"
+
+    # Dentals
+    sub "ත" "ta"
+    sub "ථ" "tha"
+    sub "ද" "da"
+    sub "ධ" "dha"
+    sub "න" "na"
+
+    # Labials
+    sub "ප" "pa"
+    sub "ඵ" "pha"
+    sub "බ" "ba"
+    sub "භ" "bha"
+    sub "ම" "ma"
+
+    # Semivowels
+    sub "ය" "ya"
+    sub "ර" "ra"
+    sub "ල" "la"
+    sub "ළ" "ḷa"
+    sub "ව" "va"
+
+    # Sibilants
+    sub "ශ" "śa"
+    sub "ෂ" "ṣa"
+    sub "ස" "sa"
+
+    # Aspirate
+    sub "හ" "ha"
+
+    # Visarga
+    sub "ඃ" "ḥ"
+
+    # Anusvāra (see Note 3) - default
+    sub "ං" "ṃ"
+
+    # Note 4(a) - prenasalized (saññaka) letters
+    sub "ඟ" "ṅga"
+    sub "ඦ" "ñja"
+    sub "ඬ" "ṇḍa"
+    sub "ඳ" "nda"
+    sub "ඹ" "mba"
+
+    # Numbers (retained from the 1997 base; not printed in the 2012 table)
+    sub "෦" "0"
+    sub "෧" "1"
+    sub "෨" "2"
+    sub "෩" "3"
+    sub "෪" "4"
+    sub "෫" "5"
+    sub "෬" "6"
+    sub "෭" "7"
+    sub "෮" "8"
+    sub "෯" "9"
+
+    sub "‍" ""
+    sub "‌" ""
+    sub "්" ""
+  }
+
+  compose
+}
+}

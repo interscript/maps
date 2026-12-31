@@ -1,12 +1,15 @@
 = Invertibility ledger (A2, phase 1)
 
-Static ledger: ../coverage/invertibility-ledger.json, regenerated 2026-12-30
-(HKT) by tools/invertibility_ledger.py over the current corpus (481
+Static ledger: ../coverage/invertibility-ledger.json, regenerated 2027-01-01
+(HKT) by tools/invertibility_ledger.py over the current corpus (491
 systems: maps 3.3.3 plus the five BGN/PCGN maps, the nine ALA-LC maps,
-the Mandekan N'ko map, and the seven maps added 2026-12-30: ALA-LC
+the Mandekan N'ko map, the seven maps added 2026-12-30: ALA-LC
 Classical Mongolian, ODNI Uyghur Arabic, ODNI Chechen Arabic, ODNI
 Kurdish Cyrillic, DIN 31635 Pashto, BGN/PCGN 1963 Thai, and QazAqparat
-Kazakh). Probe ledger: ledger.json, generated 2026-11-21T03:33:32Z by
+Kazakh, and the ten ALA-LC current-edition maps added 2027-01-01:
+Arabic 2012, Azerbaijani 2017 (Perso-Arabic and Cyrillic), Belarusian
+2013, Bulgarian 2013, Macedonian 2021, Malayalam 2014, Odia 2024,
+Persian 2012, and Sinhalese 2012). Probe ledger: ledger.json, generated 2026-11-21T03:33:32Z by
 scripts/invertibility_probe.rb against runtime 3.7.4 over 454 maps measured
 with embedded tests.
 
@@ -26,20 +29,21 @@ including `override`), and unions each system's effective rules:
 Stage and sequence order is not simulated: the analysis is an
 order-insensitive static union.
 
-Tally over 481 systems:
+Tally over 491 systems:
 
 [cols="2,1"]
 |===
 |verdict |systems
-|LOSSLESS_ONE_TO_ONE |64
-|LOSSY_MANY_TO_ONE |414
+|LOSSLESS_ONE_TO_ONE |65
+|LOSSY_MANY_TO_ONE |423
 |CONTEXT_ONLY |3
 |===
 
-679,305 literal pairs and 8,462 context rules were extracted; 252 systems
+680,435 literal pairs and 8,671 context rules were extracted; 260 systems
 carry at least one context rule. Examples:
 
 * LOSSLESS_ONE_TO_ONE: alalc-mkd-Cyrl-Latn-2013 (64 pairs, 8 context rules),
+  alalc-mkd-Cyrl-Latn-2021 (62 pairs, 4 context rules),
   bgnpcgn-isl-Latn-Latn-1964 (4 pairs, 2 context rules),
   din-hye-Armn-Latn-32706-2010 (77 pairs).
 * LOSSY_MANY_TO_ONE: alalc-amh-Ethi-Latn-1997 (`h` from both ህ and ኅ),

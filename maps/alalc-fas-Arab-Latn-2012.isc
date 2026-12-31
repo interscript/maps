@@ -1,0 +1,185 @@
+system "ALA-LC:fas-Arab:Latn:2012" {
+
+metadata {
+  authority_id alalc
+  id 2012
+  language iso-639-2:fas
+  source_script Arab
+  destination_script Latn
+  name "Romanization Table -- Persian (2012)"
+  url https://www.loc.gov/catdir/cpso/romanization/persian.pdf
+  creation_date 2012
+  description {    ALA-LC Romanization table for Persian (2012 version; earlier
+    versions: 2011, 1997). The 2012 print's letter table and Rules 1-14 agree
+    with the archived 1997 edition scan; this map is the 1997 table
+    (alalc-fas-Arab-Latn-1997) with the 2012 print's prefixed vowel-sign forms
+    ◌ِ ى (ī) and ◌َ ىْ (ay) normalised from alif maqsura U+0649 to U+064A.
+    Transcribed in full from the held loc.gov document.
+  }
+
+  notes {
+    note "1. For the use of ا (alif) to support ء (hamzah) and آ (maddah), see rule 1(a). For the romanization of ء and آ, see rules 4 and 5 respectively. For the use of ا (alif) to represent the long vowel romanized ā, see the table of vowels and diphthongs, and rule 1(b)."
+    note "2. Final ک and گ (often written ک and گ) may have the form ك, without the distinguishing upper stroke or strokes. The two letters are always distinguished in romanization."
+    note "3. For other values of و and ی, see the table of vowels and diphthongs, and rules 2, 3, and 7."
+    note "4. ة (dotted ه) when used as an alternative to ت is romanized t."
+    note "5. Vowel points are not printed on Library of Congress cards."
+    note "6. See rules 1(b) and 5."
+    note "7. See rule 3(d)."
+    note "Rule 1: ا (alif) is used: (a) as a support for ء (hamzah) and آ (maddah); in these cases it is not represented in romanization (rules 4, 5); (b) to indicate the long vowel romanized ā (dānā); for the use of ا in tanvīn see rule 6."
+    note "Rule 2: و is used to represent: (a) the consonant romanized v (varzish, davā, sarv); silent و following خ is retained in romanization (khvāstan, khvud); (b) the long ū-vowel (and short u-vowel in some monosyllables) romanized ū (dūr, chūn, tū); (c) the diphthong romanized aw (Firdawsī); when the diphthong precedes a consonantal و, the combination is romanized avv (rule 7); و may be used as a support for ء (hamzah), in which case it is not represented in romanization (rule 4)."
+    note "Rule 3: ی is used to represent: (a) the consonant romanized y (yār, siyāh, pāy); (b) the long vowel romanized ī (Īrān, qālī); (c) the diphthong romanized ay (ayvān, ray); (d) the final long vowel romanized á (Muṣṭafá); for the use of ی as a mark of iz̤āfah see rule 8(c); ی in the medial forms ﯨ ﯩ, without dots, may be used as a support for ء (hamzah), in which case ی is not represented in romanization (rule 4)."
+    note "Rule 4: ء (hamzah): (a) when initial, ء is not represented in romanization; (b) when medial or final, ء is romanized ʼ (alif) except as noted in (c) and (d) (muʼassir, khulafāʼ, pāʼīn); (c) when used as a mark of iz̤āfah, ء is romanized -ʼi (āstānah-ʼi dar); (d) when used to mark the indefinite article, ء is romanized ʼi (khānahʼi)."
+    note "Rule 5: آ (maddah): (a) initial آ is romanized ā (āb, Kullīyat al-Ādāb); (b) medial آ, when it represents the phonetic combination ʼā, is so romanized (maʼāsir, Daryāʼābādī); (c) آ is otherwise not represented in romanization (girdāvarandah)."
+    note "Rule 6: Tanvīn (written ◌ٌ, ◌ٍ, ◌ً, ◌ًا), which occurs chiefly in Arabic words, is romanized un, in, an, and an, respectively."
+    note "Rule 7: ◌ّ (shaddah or tashdīd) is represented by doubling the letter or digraph concerned (khurram, avval, bachchah, Khayyām); note the exceptional case where shaddah is written over و and ی to represent the combination of long vowel plus consonant (nashrīyāt, qūvah)."
+    note "Rule 8: Iz̤āfah: (a) when the muz̤āf bears no special mark of iz̤āfah, it is followed by -i (dar-i bāgh, qālī-i Īrān, khānah-i buzurg); (b) when marked by the addition of ء, it is followed by -ʼi (qālī-ʼi Īrān, khānah-ʼi buzurg); (c) when marked by the addition of ی, it is followed by -yi (rū-yi zamīn, Daryā-yi Khazar, khānah-yi buzurg); (d) iz̤āfah is represented in romanization of personal names only when expressly identified in the Persian script."
+    note "Rule 9: Affixes: (a) when the affix and the word with which it is connected grammatically are written separately, they are separated by a single prime ( ʹ ) (khānahʹhā, khānahʹam, khānahʹī, mīʹravam; but mīravam, bihʹgū, barʹrasīhā, Kāẓimʹzādah; but Kāẓimzādah); (b) the Arabic article al is separated by a hyphen (dār al-muʻallimīn, ʻAbd al-Ḥusayn)."
+    note "Rule 10: Compounds: the elements of a compound (except a compound personal name) written separately are separated by a single prime ( ʹ ) (marīz̤ʹkhānah; but marīz̤khānah, Shāhʹnāmah; but Shāhnāmah); compound personal names: Ghulām ʻAlī, Shāh Jahān, Ibn Abī Ṭālib."
+    note "Rule 11: Capitalization: (a) rules for the capitalization of English are followed, except that the Arabic article al is lowercased in all positions; (b) diacritics are used with both capital and lowercase letters."
+    note "Rule 12: The single prime ( ʹ ) is used: (a) to separate two letters representing two distinct consonantal sounds, when the combination might otherwise be read as a digraph (marzʹhā); (b) to mark the use of a letter in its final form when it occurs in the middle of a word (rāhʹhā, Qāyimʹmaqāmī, Bihʹāzīn); see also rules 9(a) and 10."
+    note "Rule 13: Foreign words in a Persian context, including Arabic words, are romanized according to the rules for Persian; for short vowels not indicated in the script, the Persian vowels nearest the original pronunciation of the word are supplied."
+    note "Rule 14: Dictionaries: In romanizing Persian, the Library of Congress has found it necessary to consult dictionaries as an appendage to the romanization tables, primarily for the purpose of supplying vowels; the principal dictionary consulted is M. Muʼīn, Farhang-i Fārsī-i mutavassit."
+  }
+}
+
+tests {
+# Exhaustive per-row tests for alalc-fas-Arab-Latn-2012, generated from the source
+# document's table.
+# Source: ALA-LC Persian Romanization Table, 2012 version, pp. 1-6; held
+# source interscript-private-references/alalc/alalc-persian.pdf (sha256
+# 0b2b7f5fe200215f5647be88b329d50c289459149a5bca14ff406df13fd17949). Earlier
+# versions: 2011, 1997 (p. 1). The archived 1997 edition scan
+# (loc.gov/catdir/cpso/romanization/persian.pdf, 2002 scan) carries the same
+# 32-letter table (p. 1) and the same Rules 1-14 (pp. 2-6), so the 2012
+# print is a re-typeset of the same content. The 2012 print's Vowels and
+# Diphthongs table keys ī (◌ِ ى) and ay (◌َ ىْ) with alif maqsura U+0649
+# where the 1997 map (alalc-fas-Arab-Latn-1997) keys U+064A; this 2012 map
+# normalises those two sign forms in a pre-stage. Extraction: the PDF text
+# layer is real Unicode for the letter and vowel keys; the under-line marks
+# on ث and ذ are thin vector rectangles (page 1 y=260.2 and y=364.7)
+# transcribed as s̱ and ẕ; the letter table's y row prints the presentation
+# forms ﻳ ﻴ ﻰ ﻯ (YEH initial/medial, ALEF MAKSURA final/isolated) and the
+# vowel table prints ى; every printed row was cross-checked against the
+# rendered page images. Testing frame: the printed Romanization column is
+# lower-case and the 1997 base map's initial-capitalization postrule
+# uppercases the first letter of a word, so each letter row is tested in the
+# frame ب<X> (expected B<value>) and each vowel/diphthong row in a ب<sign>
+# frame (a CVC frame where a word-final kasra would otherwise take the
+# base's izafah -e rule). Findings (map-vs-source): the letter ا prints
+# 'omit (see Note 1)' - context-dependent (the base maps word-initial ا to
+# nothing and medial ا to ā), recorded not tested; ذ is printed z with the
+# under-line and the runtime composes it to ẕ (U+1E95) - stored in the
+# runtime byte form; the two prefixed ى sign forms are fixed in this map's
+# pre-stage; Rules 8-12 and 14 (iz̤āfah -i/-ʼi/-yi, the single prime ʹ for
+# affixes/compounds, the Arabic article hyphen, final-form prime) are prose
+# examples of the 2012 print that the 1997 base does not implement (the
+# base's hamza-izafah rule emits -’i and its word-final kasra rule emits -e,
+# and the print's ʼ (U+02BC) vs the base's ’ (U+2019) differs) - recorded as
+# open base gaps. All 41 rows verified byte-identical at runtime on both the
+# NativeEngine and the Regexp interpreter.
+# Provenance artifact: scripts/row-sources/alalc-fas-Arab-Latn-2012.json (41 rows).
+# generated-by: maps/scripts/gen-row-tests.mjs (2026-12-31); regenerate from the artifact, do not hand-edit.
+  "بب" -> "Bb"
+  "بپ" -> "Bp"
+  "بت" -> "Bt"
+  "بث" -> "Bs̱"
+  "بج" -> "Bj"
+  "بچ" -> "Bch"
+  "بح" -> "Bḥ"
+  "بخ" -> "Bkh"
+  "بد" -> "Bd"
+  "بذ" -> "Bẕ"
+  "بر" -> "Br"
+  "بز" -> "Bz"
+  "بژ" -> "Bzh"
+  "بس" -> "Bs"
+  "بش" -> "Bsh"
+  "بص" -> "Bṣ"
+  "بض" -> "Bz̤"
+  "بط" -> "Bṭ"
+  "بظ" -> "Bẓ"
+  "بع" -> "B‘"
+  "بغ" -> "Bgh"
+  "بف" -> "Bf"
+  "بق" -> "Bq"
+  "بك" -> "Bk"
+  "بگ" -> "Bg"
+  "بل" -> "Bl"
+  "بم" -> "Bm"
+  "بن" -> "Bn"
+  "بو" -> "Bv"
+  "به" -> "Bh"
+  "بي" -> "By"
+  "بَب" -> "Bab"
+  "بُب" -> "Bub"
+  "بِب" -> "Bib"
+  "بَاب" -> "Bāb"
+  "آب" -> "Āb"
+  "بُوب" -> "Būb"
+  "بِىب" -> "Bīb"
+  "بَى" -> "Bá"
+  "بَوْب" -> "Bawb"
+  "بَىْب" -> "Bayb"
+
+  # Rule examples carried from alalc-fas-Arab-Latn-1997 (all pass through the 2012 wrapper):
+  # 1(b)
+   "دَانَا" ->  "Dānā"
+  # 2(a)
+   "وَرزِش" ->  "Varzish"
+   "دَوَا" ->  "Davā"
+   "سَرو" ->  "Sarv"
+   "خوَاستَن" ->  "Khvāstan"
+   "خوُد" ->  "Khvud"
+  # 2(b)
+   "دُور" ->  "Dūr"
+   "چُون" ->  "Chūn"
+   "تُو" ->  "Tū"
+  # 2(c)
+   "فِردَوْسِي" ->  "Firdawsī"
+  # 3(a)
+   "يَار" ->  "Yār"
+   "سِيَاه" ->  "Siyāh"
+   "پَاي" ->  "Pāy"
+  # 3(b)
+   "اِيرَان" ->  "Īrān"
+   "قَالِي" ->  "Qālī"
+  # 3(c)
+   "اَيوَان" ->  "Ayvān"
+   "رَي" ->  "Ray"
+  # 3(d)
+   "مُصطَفَى" ->  "Muṣṭafá"
+  # 4(a)
+   "مُؤَثِّر" ->  "Mu’as̱s̱ir"
+   "خُلَفَاء" ->  "Khulafā’"
+   "پَائِين" ->  "Pā’īn"
+  # 4(c)
+   "اَستَانَهٔ دَر" ->  "Astānah-’i Dar"
+  # 5(a)
+   "آب" ->  "Āb"
+   "كُلِّيَّة الآدَاب" ->  "Kullīyat al-Ādāb"
+  # 5(b)
+   "مَآثِر" ->  "Ma’ās̱ir"
+   "دَريَاآبَادِي" ->  "Daryā’ābādī"
+  # 7
+   "خُرَّم" ->  "Khurram"
+   "اَوَّل" ->  "Avval"
+   "بَچّة" ->  "Bachchah"
+   "خَيَّام" ->  "Khayyām"
+   "نَشرِيَّات" ->  "Nashrīyāt"
+   "قُوَّة" ->  "Qūvah"
+   "قُوَّة" ->  "Qūvah"
+
+}
+
+dependency "alalc-fas-Arab-Latn-1997" as faslatn
+
+stage main {
+
+  # 2012 print vowel-sign forms (alif maqsura U+0649 -> yeh U+064A)
+  sub "\u0650\u0649" "\u0650\u064a"
+  sub "\u064e\u0649\u0652" "\u064e\u064a\u0652"
+
+  run  map.faslatn.stage.main
+
+}
+}

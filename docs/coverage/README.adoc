@@ -388,7 +388,7 @@ The official catalogue of 78 ALA-LC romanization tables is captured in
 `alalc-diff.txt`. The public collection contains one table document,
 `alalc/1997/mongolia.pdf`; the private-references collection holds 93
 ALA-LC guide PDFs (`alalc/alalc-<lang>.pdf`), from which the newer
-batches were encoded. The corpus contains 104 ALA-LC maps covering 74 of
+batches were encoded. The corpus contains 114 ALA-LC maps covering 74 of
 the 78 catalogued tables (the Mongolian table is encoded by
 `alalc-mon-Mong-Latn-1997`, the Classical Mongolian vertical-script table;
 the earlier `alalc-mon-Cyrl-Latn-1997` is the Cyrillic Khalkha scheme from
@@ -415,12 +415,27 @@ the seven LC Script Expansion tables (Sindhi 2024, Burmese 2011, Lao
 2012, Khmer 2013, Balinese 2025, Kashmiri 2012, N'Ko 2026).
 
 The same audit found ten encoded tables whose held PDF is the
-catalogue's current edition while the corpus's newest map is an
+catalogue's current edition while the corpus's newest map was an
 earlier edition (Arabic 2012, Azerbaijani 2017, Belarusian 2013,
 Bulgarian 2013, Korean 2009/2025, Macedonian 2021, Malayalam 2014,
 Odia 2024, Persian 2012, Sinhalese 2012): held-source encoding work
-items recorded with their PDF sha256 values in `alalc-diff.txt`. With
-the Hindi 2026 edition, 63 of the 74 encoded tables have a map of the
+items recorded with their PDF sha256 values in `alalc-diff.txt`. Nine
+of the ten are now encoded from the held PDFs (2027-01-01):
+`alalc-ara-Arab-Latn-2012`, `alalc-aze-Arab-Latn-2017`,
+`alalc-aze-Cyrl-Latn-2017`, `alalc-bel-Cyrl-Latn-2013`,
+`alalc-bul-Cyrl-Latn-2013`, `alalc-mkd-Cyrl-Latn-2021`,
+`alalc-mal-Mlym-Latn-2014`, `alalc-ori-Orya-Latn-2024`,
+`alalc-fas-Arab-Latn-2012` and `alalc-sin-Sinh-Latn-2012` (ten new
+maps; the superseded maps are kept). The Belarusian and Odia editions
+add letters and the Macedonian edition prints the ligature half-marks
+U+FE20/U+FE21; the Malayalam and Sinhalese maps implement the printed
+cells that the older maps diverged on (their 1997 prints are archived
+for comparison). Korean 2009 is not encoded: the held
+69-page manual is the 1997 content with layout and example corrections,
+its word-division and Appendices 1-6 rules are lexical, and the 1997 map
+(McCune-Reischauer grammar) fails 18 of the 115 Appendix 7 examples -
+recorded as a blocker in `alalc-diff.txt`. With the Hindi 2026 edition
+(source not held), 72 of the 74 encoded tables now have a map of the
 catalogue's current edition.
 
 == ICAO
