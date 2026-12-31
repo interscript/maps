@@ -107,3 +107,100 @@ Each gap row without a map is an encoding work item: transcribe the
 ALA-LC table document in full, encode as `alalc-<code>-<Src>-Latn-<year>`,
 embed the table's own test rows, and note script requirements beyond
 the basic Latin target.
+
+== 2026 intake verification (checked 2026-12-31)
+
+The catalogue capture (`alalc-roman.html`, Last Updated 07/24/2026)
+was re-checked against the live loc.gov page on 2026-12-31 and is
+unchanged: the 78-table list and every table link are identical. The
+private-references ALA-LC PDFs were hashed and compared with the
+current loc.gov files for every 2026 movement item; the held copies
+are byte-identical to the live files.
+
+* Mandekan languages (in N'ko script) 2026 -> held and encoded as
+  `alalc-man-Nkoo-Latn-2026`. The held `alalc-mandekan-nko.pdf` (4 pp.,
+  revision/update history 6/19/2026) matches loc.gov
+  `mandekan-nko-2026.pdf` byte for byte (sha256
+  `85157a5e267ac311991ad273ea9345c6c9083d433be200574c8644b836b49a02`).
+* Balinese -> the catalogue's current edition is the 2025 table
+  (`balinese.pdf`; earlier versions 2012, 1997); there is no 2026
+  Balinese table. The held `alalc-balinese.pdf` (2025 version, 6 pp.)
+  matches loc.gov byte for byte (sha256
+  `e295f80d77009ac240fbfc926bf3a1292ea2a185542cdb9a5332f4d51044b535`)
+  and is encoded as `alalc-ban-Bali-Latn-2025`.
+* LC Script Expansion phases I-III -> every one of the seven tables'
+  current catalogue edition is held and encoded: Sindhi 2024
+  (`alalc-snd-Arab-Latn-2024`, held sha256 `cb97f333...`), Burmese 2011
+  (`alalc-mya-Mymr-Latn-2011`, `1392a751...`), Lao 2012
+  (`alalc-lao-Laoo-Latn-2012`, `16859712...`), Khmer 2013
+  (`alalc-khm-Khmr-Latn-2013`, `f715ec33...`), Balinese 2025
+  (`alalc-ban-Bali-Latn-2025`, `e295f80d...`), Kashmiri 2012
+  (`alalc-kas-Arab-Latn-2012`, `d611d3c3...`), and N'Ko 2026
+  (`alalc-man-Nkoo-Latn-2026`, `85157a5e...`).
+* Hindi -> the catalogue's current edition is the 2026 table
+  (`hindi-2026.pdf`, 2026 version, 3 pp., PDF dated 2026-04-17, sha256
+  `f1c48db7dee661f1ed6ccebe9dbaa94f98e87f65374dea3bbe522f507122b189`).
+  The corpus encodes the 1997 and 2011 editions only
+  (`alalc-hin-Deva-Latn-1997`, `alalc-hin-Deva-Latn-2011`). No Hindi
+  table PDF is held in the private-references collection (neither
+  `hindi-2026.pdf` nor the edition-specific `hindi-2011.pdf` /
+  `hindi-1997.pdf`), so the 2026 edition is an **owner-gated source
+  acquisition**. The catalogue's generic `hindi.pdf` link now serves a
+  superseded 2025 version (2 pp., PDF dated 2025-12-29, sha256
+  `c208906f2ceceea342ea4f51e8e0250003fc92cb10a3678e95a25ab9ff217379`)
+  that the catalogue no longer lists and the corpus does not encode;
+  the two encoded Hindi maps still cite that generic URL.
+* UNGEGN -> there is no 2025 UNGEGN WGRS report. The UNGEGN WGRS
+  current-status table (`unstats.un.org/unsd/ungegn/working_groups/wg5.cshtml`,
+  retrieved 2026-12-31) is unchanged: Kazakh is WGRS 4.0 (2016-03-30),
+  Lao 4.0 (2013-09-24), Sinhala 5.0 (2021-10-21), all under other
+  languages/scripts with no UN-recommended romanization system, and
+  there is no WGRS report for Uzbek. The corpus's Kazakh, Lao, Uzbek
+  and Sinhala maps are therefore unaffected. The Sri Lanka Survey
+  Department system approved in 2018 (amended 2021) described in the
+  WGRS Sinhala 5.0 report remains unencoded, as recorded in the
+  `un-sin-Sinh-Latn-1972` notes.
+
+=== Current-edition lag (held-source work items)
+
+The same diff compared every held PDF's in-document edition header
+with the corpus maps. Ten of the 74 encoded tables have only
+earlier-edition maps in the corpus while the held private-references
+PDF is the catalogue's current edition (byte-identical to the current
+loc.gov file, verified 2026-12-31):
+
+[cols="1,1,2,2",options="header"]
+|===
+|Table |Current edition |Held PDF sha256 |Corpus maps
+
+|Arabic |2012 |`8e6e0614fe98e357eb318581a1eb07525ead5e833b138c3e9ac1a83c093241b3` |`alalc-ara-Arab-Latn-1997`
+|Azerbaijani |2017 |`ea3cfb5a4661d7deeb9e38c3a38b8ebcac9a3f6052907204b3b564af1b88e0e9` |`alalc-aze-Arab-Latn-1997`, `alalc-aze-Cyrl-Latn-1997`
+|Belarusian |2013 |`fd8487a3c79cae175a9d44c4195d3c099343af31410dc8123af1cc0eb8ff2de4` |`alalc-bel-Cyrl-Latn-1997`
+|Bulgarian |2013 |`80169f9050289dee6bd75261b2c4ed853ae74119c95bdb5e8356b16de0c044b6` |`alalc-bul-Cyrl-Latn-1997`
+|Korean |2009 (minor revision 2025) |`33b0fa603121f3fd103978d64791b3576bf1dd6893926a78054968124ecc99af` |`alalc-kor-Hang-Latn-1997`
+|Macedonian |2021 |`53a26a32ebaf4415d4b58ee1b1962df0813fa6e4a80f1773bedbd0893fc2df15` |`alalc-mkd-Cyrl-Latn-1997`, `alalc-mkd-Cyrl-Latn-2013`
+|Malayalam |2014 |`65f72147b6a02797d863566cf9a8d8dcbbbe2d00a9030346e7b6812ae054f8f2` |`alalc-mal-Mlym-Latn-1997`, `alalc-mal-Mlym-Latn-2012`
+|Odia (Oriya) |2024 |`0658b1af501bc7a2b681f7bd5c860840dda055059b1a0d385188342f0492d327` |`alalc-ori-Orya-Latn-1997`, `alalc-ori-Orya-Latn-2011`
+|Persian |2012 |`0b2b7f5fe200215f5647be88b329d50c289459149a5bca14ff406df13fd17949` |`alalc-fas-Arab-Latn-1997`
+|Sinhalese |2012 |`d08e18ad61bd15e06c72f4e70abc9da65f28c3cd672dda7e4ffe44e03134274f` |`alalc-sin-Sinh-Latn-1997`, `alalc-sin-Sinh-Latn-2011`
+|===
+
+These are held-source current-edition encoding work items (new
+edition maps to encode from the held PDFs). Some edition differences
+are already recorded in the older maps' WO20 findings (e.g.
+`alalc-mkd-Cyrl-Latn-2013` against the 2021 print,
+`alalc-mal-Mlym-Latn-2012` against the 2014 print,
+`alalc-aze-Cyrl-Latn-1997` against the 2017 print, and
+`alalc-bul-Cyrl-Latn-1997` against the 2013 print, whose letter table
+matches the map). With the Hindi 2026 edition (source not held), 63
+of the 74 encoded tables have a map of the catalogue's current edition.
+
+Three catalogue-display discrepancies were found, each resolved by the
+held file: the Ladino entry is labelled (2011) but its linked current
+file is the 2025 version (`alalc-lad-Hebr-Latn-2025`); Javanese is
+labelled (2011) while the linked file carries no in-document version
+date and the encoded map is `alalc-jav-Java-Latn-2012` (PDF metadata
+conversion date 2012-01-10); Ottoman Turkish is labelled (2011) while
+the linked file carries no edition date and the encoded map is
+`alalc-ota-Arab-Latn-1997` (the 1997 system edition; its content
+matches the held file).

@@ -399,6 +399,30 @@ script) table is a collective table of language-specific rules with no
 single romanization. One table remains without a map: Tod-Oirat-Old
 Kalmyk (2012), listed in `alalc-diff.txt`.
 
+=== 2026 intake
+
+The catalogue capture was re-checked against the live loc.gov page on
+2026-12-31 (Last Updated 07/24/2026; unchanged). The 2026 movement
+items are settled except the new Hindi table: the catalogue's current
+Hindi edition is the 2026 table (`hindi-2026.pdf`), whose PDF is not in
+the reference collection (the corpus encodes the 1997 and 2011 Hindi
+tables), so acquiring it is an owner-gated source acquisition. The
+other 2026 items are held in the private-references collection,
+byte-identical to the loc.gov current files, and encoded: Mandekan
+languages in N'ko script 2026 (`alalc-man-Nkoo-Latn-2026`), Balinese
+2025 (`alalc-ban-Bali-Latn-2025`; no 2026 Balinese table exists), and
+the seven LC Script Expansion tables (Sindhi 2024, Burmese 2011, Lao
+2012, Khmer 2013, Balinese 2025, Kashmiri 2012, N'Ko 2026).
+
+The same audit found ten encoded tables whose held PDF is the
+catalogue's current edition while the corpus's newest map is an
+earlier edition (Arabic 2012, Azerbaijani 2017, Belarusian 2013,
+Bulgarian 2013, Korean 2009/2025, Macedonian 2021, Malayalam 2014,
+Odia 2024, Persian 2012, Sinhalese 2012): held-source encoding work
+items recorded with their PDF sha256 values in `alalc-diff.txt`. With
+the Hindi 2026 edition, 63 of the 74 encoded tables have a map of the
+catalogue's current edition.
+
 == ICAO
 
 The collection contains ICAO 9303 Part 3 (Amendment 1) and the 9303
@@ -411,15 +435,23 @@ are published in another part or edition of 9303.
 * The two BAS documents have maps: `bas-rus-Cyrl-Latn-2017-bss` and
   `bas-rus-Cyrl-Latn-2017-oss`.
 * The corpus contains 32 UN maps, and the UNGEGN schedules are not in
-  the collection.
+  the collection. The public collection holds the UNGEGN Working Group
+  on Romanization Systems library (`ungegn/`: the WGRS current-status
+  reports and the EKI WGRS editions). There is no 2025 WGRS report; the
+  WGRS current-status table (checked 2026-12-31) is unchanged: Kazakh
+  (WGRS 4.0, 2016), Lao (4.0, 2013) and Sinhala (5.0, 2021) are listed
+  under other languages/scripts with no UN-recommended romanization
+  system, and there is no WGRS report for Uzbek. The Sri Lanka Survey
+  Department Sinhala system approved in 2018 (amended 2021) described
+  in the Sinhala 5.0 report remains unencoded, as recorded in the
+  `un-sin-Sinh-Latn-1972` notes.
 * The remaining single-system authorities, including ELOT, MVD, GOST,
   MEXT, MOCT, LSHK, ACADSIN, SAC, HK, and KP, have verified maps in the
   corpus and no source document in the collection.
 * The QazAqparat (Kazinform) Roman Kazakh system (2004), a de facto
   standard recorded in the UNGEGN Working Group on Romanization Systems
-  report (Version 4.0, March 2016, Kazakh pp. 1-2), is encoded as
-  `kazi-kaz-Cyrl-Latn-2004`; the UNGEGN report is cited by URL and is
-  not in the held reference collection.
+  report (Version 4.0, March 2016, Kazakh pp. 1-2; public collection
+  `ungegn/wgrr4kazakh.pdf`), is encoded as `kazi-kaz-Cyrl-Latn-2004`.
 
 == Academic sources
 
