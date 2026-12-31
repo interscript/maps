@@ -85,6 +85,14 @@ https://github.com/interscript/interscript[project monorepo].
 Alias/dependency declarations must be explicit; generated artifacts
 are never edited by hand.
 
+Languages whose authority table underdetermines the output
+(vocalization, diacritization, grapheme-to-phoneme) take a neural model
+beside the deterministic map. Models live in
+https://github.com/interscript/interscript-models[interscript-models];
+the community onboarding, provenance rules, and two-YAML contribution
+path are documented in
+https://github.com/interscript/interscript-models/blob/main/docs/contributing-language.md[docs/contributing-language.md].
+
 == Copyright and license
 
 This is a Ribose project. Copyright Ribose.
