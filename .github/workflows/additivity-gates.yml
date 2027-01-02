@@ -123,7 +123,7 @@ jobs:
           path: interscript-rs
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.4"
+          ruby-version: "4.1"
           bundler-cache: true
           working-directory: interscript-ruby
       - name: Golden additivity (ruby)

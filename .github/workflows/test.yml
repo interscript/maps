@@ -99,7 +99,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.4"
+          ruby-version: "4.1"
       - name: Generate and compare the JSON projection
         run: |
           ruby scripts/maps-yaml-to-json.rb
